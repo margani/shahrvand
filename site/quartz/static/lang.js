@@ -10,14 +10,14 @@
 ;(function () {
   var FA = /\.fa$/
   var KEY = "shahrvand.lang"
-  var FOLDERS = { paths: "مسیرها", foundations: "مبانی", institutions: "نهادها", rights: "حقوق", media: "سواد رسانه‌ای", economy: "اقتصاد سیاسی", world: "سیاست جهانی", history: "تاریخ" }
+  var FOLDERS = { paths: "مسیرها", foundations: "مبانی", institutions: "نهادها", rights: "حقوق", media: "سواد رسانه‌ای", economy: "اقتصاد سیاسی", world: "سیاست جهانی", history: "تاریخ", about: "درباره" }
   // Interface strings Quartz renders in English. An unknown string is left as it is.
   var UI = {
     Explorer: "فهرست",
     "Graph View": "نمای گراف",
     "Table of Contents": "فهرست مطالب",
     Backlinks: "پیوندهای ورودی",
-    "Documents version": "نسخهٔ مستندات",
+    "What's new": "تازه‌ها",
     "Learning paths": "مسیرهای یادگیری",
   }
   function stored() {
@@ -166,6 +166,11 @@
     document.documentElement.lang = toFa ? "fa" : "en"
     ensureSwitch(d, L)
     toTwins(d, toFa)
+    // The footer link has no data-slug, so the twin logic above skips it.
+    document.querySelectorAll('footer a[href^="/about/updates"]').forEach(function (a) {
+      setAttr(a, "href", toFa ? "/about/updates.fa" : "/about/updates")
+      setText(a, toFa ? UI["What's new"] : "What's new")
+    })
     if (toFa) translateUi(d)
   }
 

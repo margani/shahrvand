@@ -1,0 +1,19 @@
+---
+title: What's new
+description: The version of the documents you are reading and what changed in each release.
+---
+
+The box above shows which version of the documents this page was built from. Below, each change links to the pull request that made it.
+
+## 2 December 2026
+
+- Persian twin of the learning path "Politics from zero", so the path is no longer English-only when the site is read in Persian. ([#9](https://github.com/margani/shahrvand/pull/9))
+- Nine new topics with Persian twins: ancient political thought, the Enlightenment and revolutions, twentieth-century politics, constitutional movements in Iran, the political system of modern Iran, colonialism and decolonisation, democratisation and revolution, regional organisations, and war, peace and security. ([#9](https://github.com/margani/shahrvand/pull/9))
+- This page. The version box moved here from the sidebar of every page.
+
+## 24 November 2026
+
+- 28 more topics, each with a Persian twin. ([#7](https://github.com/margani/shahrvand/pull/7))
+- A content audit and a coverage map, so a missing twin or a broken link is caught before release. ([#6](https://github.com/margani/shahrvand/pull/6))
+- Reader accounts, a layout that mirrors for Persian, and the first batch of content. ([#5](https://github.com/margani/shahrvand/pull/5))
+- The Quartz site and placeholder content. ([#3](https://github.com/margani/shahrvand/pull/3))
