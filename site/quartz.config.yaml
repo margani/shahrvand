@@ -245,6 +245,7 @@ plugins:
     enabled: true
     options:
       links:
+        What's new: /about/updates
         GitHub: https://github.com/margani/shahrvand
         Quartz: https://quartz.jzhao.xyz
     layout:

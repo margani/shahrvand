@@ -80,8 +80,9 @@ const built = new Date().toISOString()
 const version = {
   version: content,
   built,
-  documents: docs.filter((d) => d.endsWith(".md") && !d.endsWith(".fa.md")).length,
-  persian: docs.filter((d) => d.endsWith(".fa.md")).length,
+  // about/ holds site pages (what's new), not topics.
+  documents: docs.filter((d) => d.endsWith(".md") && !d.endsWith(".fa.md") && !d.startsWith("about/")).length,
+  persian: docs.filter((d) => d.endsWith(".fa.md") && !d.startsWith("about/")).length,
   cache: cacheKey,
 }
 writeFileSync(join(publicDir, "version.json"), JSON.stringify(version) + "\n")

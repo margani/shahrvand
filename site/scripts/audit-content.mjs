@@ -26,7 +26,7 @@ if (!entries.length) { console.error("audit: no coverage entries parsed"); proce
 const listed = new Set(entries.map((e) => e.slug))
 
 const pages = walk(root).filter((p) => p.endsWith(".md")).map((p) => relative(root, p).replaceAll("\\", "/"))
-  .filter((p) => !p.startsWith("_") && !p.startsWith("index") && !p.startsWith("paths/"))
+  .filter((p) => !p.startsWith("_") && !p.startsWith("index") && !p.startsWith("paths/") && !p.startsWith("about/"))
 if (!pages.length) { console.error("audit: no pages found"); process.exit(2) }
 
 for (const e of entries) {

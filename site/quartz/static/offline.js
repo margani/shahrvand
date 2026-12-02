@@ -1,5 +1,5 @@
-// Offline copy of the whole site (service worker /sw.js, generated at build time), a footer
-// line saying which version of the documents is on screen, and an "Update" notice that shows
+// Offline copy of the whole site (service worker /sw.js, generated at build time), the
+// documents version on the "What's new" page, and an "Update" notice that shows
 // only when a newer version has been downloaded and is waiting.
 ;(function () {
   if (!("serviceWorker" in navigator)) return
@@ -11,35 +11,41 @@
     return e
   }
 
-  // ---- footer: which documents am I reading? ----
+  // ---- version box: only on the "What's new" page (about/updates), never on every page ----
   // /version.json is answered by the installed copy, so this is the version that is on screen,
-  // even offline and even if a newer one is already waiting.
+  // even offline and even if a newer one is already waiting. A sidebar box on every page was
+  // noise for readers and stayed English in the Persian UI.
+  var T = {
+    en: { h: "Documents version", topics: " topics", fa: " in Persian", built: "built ", utc: " UTC" },
+    fa: { h: "نسخهٔ مستندات", topics: " موضوع", fa: " ترجمهٔ فارسی", built: "ساخت ", utc: " UTC" },
+  }
   function stamp() {
-    // Right sidebar, straight after the graph; the footer is only the fallback for a page with no graph.
-    var graph = document.querySelector(".right.sidebar .graph")
-    var host = graph ? graph.parentNode : document.querySelector("footer")
-    if (!host || host.querySelector(".ps-version")) return
+    var slug = document.body.dataset.slug || ""
+    if (!/^about\/updates(\.fa)?$/.test(slug)) return
+    var article = document.querySelector("article")
+    if (!article || article.querySelector(".ps-version")) return
+    var t = /\.fa$/.test(slug) ? T.fa : T.en
     fetch("/version.json")
       .then(function (r) {
         return r.json()
       })
       .then(function (v) {
-        if (host.querySelector(".ps-version")) return
+        if (article.querySelector(".ps-version")) return
         var d = new Date(v.built)
         var box = el("div", "ps-version")
-        box.appendChild(el("h3", null, "Documents version"))
+        box.appendChild(el("h3", null, t.h))
         var ul = el("ul")
         ;[
           v.version,
-          v.documents + " topics",
-          v.persian ? v.persian + " in Persian" : null,
-          "built " + (isNaN(d) ? v.built : d.toISOString().slice(0, 16).replace("T", " ") + " UTC"),
-        ].forEach(function (t) {
-          if (t) ul.appendChild(el("li", null, t))
+          v.documents + t.topics,
+          v.persian ? v.persian + t.fa : null,
+          // The isolate keeps the left-to-right date in one piece inside a right-to-left line.
+          t.built + "\u2066" + (isNaN(d) ? v.built : d.toISOString().slice(0, 16).replace("T", " ") + t.utc) + "\u2069",
+        ].forEach(function (x) {
+          if (x) ul.appendChild(el("li", null, x))
         })
         box.appendChild(ul)
-        if (graph) graph.parentNode.insertBefore(box, graph.nextSibling)
-        else host.insertBefore(box, host.firstChild)
+        article.insertBefore(box, article.firstChild)
       })
       .catch(function () {})
   }
