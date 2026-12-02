@@ -82,25 +82,25 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] economy/political-economy: Political economy / اقتصاد سیاسی
 - [x] economy/capitalism-and-markets: Capitalism and markets / سرمایه‌داری و بازار
 - [x] economy/welfare-state: The welfare state / دولت رفاه
-- [ ] economy/inequality: Inequality / نابرابری
-- [ ] economy/inflation-and-unemployment: Inflation, unemployment and politics / تورم، بیکاری و سیاست
-- [ ] economy/globalisation-and-trade: Globalisation and trade / جهانی‌شدن و تجارت
-- [ ] economy/sanctions: Sanctions / تحریم‌ها
+- [x] economy/inequality: Inequality / نابرابری
+- [x] economy/inflation-and-unemployment: Inflation, unemployment and politics / تورم، بیکاری و سیاست
+- [x] economy/globalisation-and-trade: Globalisation and trade / جهانی‌شدن و تجارت
+- [x] economy/sanctions: Sanctions / تحریم‌ها
 
 ## world
 
-- [ ] world/international-relations: International relations / روابط بین‌الملل
-- [ ] world/diplomacy: Diplomacy / دیپلماسی
-- [ ] world/united-nations: The United Nations / سازمان ملل متحد
-- [ ] world/war-peace-and-security: War, peace and security / جنگ، صلح و امنیت
-- [ ] world/regional-organisations: Regional organisations / سازمان‌های منطقه‌ای
-- [ ] world/democratisation-and-revolution: Democratisation, revolution and regime change / دموکراتیزاسیون، انقلاب و تغییر رژیم
-- [ ] world/colonialism-and-decolonisation: Colonialism and decolonisation / استعمار و استعمارزدایی
+- [x] world/international-relations: International relations / روابط بین‌الملل
+- [x] world/diplomacy: Diplomacy / دیپلماسی
+- [x] world/united-nations: The United Nations / سازمان ملل متحد
+- [x] world/war-peace-and-security: War, peace and security / جنگ، صلح و امنیت
+- [x] world/regional-organisations: Regional organisations / سازمان‌های منطقه‌ای
+- [x] world/democratisation-and-revolution: Democratisation, revolution and regime change / دموکراتیزاسیون، انقلاب و تغییر رژیم
+- [x] world/colonialism-and-decolonisation: Colonialism and decolonisation / استعمار و استعمارزدایی
 
 ## history
 
-- [ ] history/ancient-political-thought: Ancient political thought / اندیشهٔ سیاسی باستان
-- [ ] history/enlightenment-and-revolutions: The Enlightenment and the great revolutions / روشنگری و انقلاب‌های بزرگ
-- [ ] history/twentieth-century-politics: Politics in the twentieth century / سیاست در قرن بیستم
-- [ ] history/constitutional-movements-in-iran: Constitutional movements in Iran / جنبش‌های مشروطه‌خواهی در ایران
-- [ ] history/modern-iran-political-system: Iran's political system today / نظام سیاسی ایران امروز
+- [x] history/ancient-political-thought: Ancient political thought / اندیشهٔ سیاسی باستان
+- [x] history/enlightenment-and-revolutions: The Enlightenment and the great revolutions / روشنگری و انقلاب‌های بزرگ
+- [x] history/twentieth-century-politics: Politics in the twentieth century / سیاست در قرن بیستم
+- [x] history/constitutional-movements-in-iran: Constitutional movements in Iran / جنبش‌های مشروطه‌خواهی در ایران
+- [x] history/modern-iran-political-system: Iran's political system today / نظام سیاسی ایران امروز
