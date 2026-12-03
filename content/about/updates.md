@@ -5,6 +5,10 @@ description: The version of the documents you are reading and what changed in ea
 
 The box above shows which version of the documents this page was built from. Below, each change links to the pull request that made it.
 
+## 3 December 2026
+
+- Pages no longer open already scrolled down, and the title row no longer covers the full graph. ([#13](https://github.com/margani/shahrvand/pull/13))
+
 ## 2 December 2026
 
 - Persian twin of the learning path "Politics from zero", so the path is no longer English-only when the site is read in Persian. ([#9](https://github.com/margani/shahrvand/pull/9))
