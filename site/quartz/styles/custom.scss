@@ -350,6 +350,12 @@ article table {
   }
 }
 
+// The full-site graph is fixed with a high z-index, but it lives inside the sticky right sidebar's
+// stacking context, so the title row (z-index 20) painted over it (#12).
+body:has(.global-graph-outer.active) .page-header {
+  z-index: 0;
+}
+
 // ---- Reader mode (static/reader.js) ----
 // Colours replace the site's variables only while the mode is on; "site" keeps the current light/dark.
 html.ps-reader[data-ps-theme="warm"] {

@@ -52,6 +52,25 @@ for (const r of docs)
     .update("\0")
 const content = sha(contentHash).slice(0, 8)
 
+// The Explorer comes from npm and, with no saved position, calls scrollIntoView on the current
+// entry. That also scrolls the window, so pages opened already scrolled down (#12). Only the list
+// may move. Patched before the cache key is computed, so installed copies get the update.
+const reveal =
+  /if\(([\w$]+)\)([\w$]+)\.scrollTop=parseInt\(\1,10\);else\{let ([\w$]+)=\2\.querySelector\("\.active"\);\3&&\3\.scrollIntoView\(\{behavior:"smooth"\}\)\}/g
+let patched = 0
+for (const p of walk(publicDir).filter((p) => p.endsWith(".js"))) {
+  const source = readFileSync(p, "utf8")
+  const next = source.replace(reveal, (_, saved, list, item) => {
+    patched++
+    return `if(${saved})${list}.scrollTop=parseInt(${saved},10);else{let ${item}=${list}.querySelector(".active");${item}&&(${list}.scrollTop+=${item}.getBoundingClientRect().top-${list}.getBoundingClientRect().top)}`
+  })
+  if (next !== source) writeFileSync(p, next)
+}
+if (patched !== 1) {
+  console.error(`postbuild: expected one Explorer scrollIntoView to patch, found ${patched}`)
+  process.exit(1)
+}
+
 // sitemap and RSS carry build dates, sw.js and version.json are generated here, _headers is
 // not content. Everything else is part of the offline copy.
 const SKIP = new Set(["sw.js", "version.json", "_headers", "sitemap.xml", "index.xml"])
