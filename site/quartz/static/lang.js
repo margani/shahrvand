@@ -133,13 +133,24 @@
       var on = a.getAttribute("href") === here
       if (a.classList.contains("active") === on) return
       a.classList.toggle("active", on)
-      var list = a.closest(".explorer-ul")
-      if (!on || !list) return
-      var r = a.getBoundingClientRect(),
-        l = list.getBoundingClientRect()
-      if (r.top < l.top || r.bottom > l.bottom) list.scrollTop += r.top - l.top
+      if (on) reveal(a.closest(".explorer-ul"))
     })
   }
+  // Scrolls only the Explorer list, and only when the current page is outside what it shows.
+  function reveal(list) {
+    var a = list && list.querySelector(".active")
+    if (!a) return
+    var r = a.getBoundingClientRect(),
+      l = list.getBoundingClientRect()
+    if (r.top < l.top || r.bottom > Math.min(l.bottom, window.innerHeight)) list.scrollTop += r.top - l.top
+  }
+  // The phone drawer has its final size only once it is open (#18).
+  document.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest(".explorer-toggle"))
+      setTimeout(function () {
+        document.querySelectorAll(".explorer-ul").forEach(reveal)
+      }, 400)
+  })
   function translateUi(d) {
     document.querySelectorAll(".explorer .folder-title").forEach(function (sp) {
       var a = sp.closest("a")
@@ -237,6 +248,35 @@
     settling.forEach(clearTimeout)
     settling = []
   }
+  // Set by the reader's first move, even one made before "load": the page is never scrolled for them
+  // after that. On reload or Back the browser restores their own place, so that is left alone too.
+  // "prenav" is an in-site move to another page, where both start over.
+  var touched = false
+  var entry = performance.getEntriesByType("navigation")[0]
+  var restored = !!entry && entry.type !== "navigate"
+  // Back and Forward restore a place too: Quartz raises "popstate" before its "prenav". A new hash
+  // raises it as well, but only with an empty history.state; every entry seen before is marked.
+  var back = false
+  function seen() {
+    if (history.state === null) history.replaceState({}, "")
+  }
+  seen()
+  window.addEventListener("popstate", function () {
+    back = history.state !== null
+    seen()
+  })
+  document.addEventListener("prenav", function () {
+    // Quartz does not restore the place on an in-site Back, so keep it on the entry being left.
+    // (On Back itself the address already belongs to the other entry.)
+    // "manual", or the browser then glides on to the entry's #hash over the restored place.
+    if (!back) {
+      history.replaceState(Object.assign({}, history.state, { psY: window.scrollY }), "")
+      history.scrollRestoration = "manual"
+    }
+    touched = false
+    restored = back
+    back = false
+  })
   function place() {
     var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)))
     if (!t) return
@@ -247,7 +287,7 @@
   }
   function reanchor() {
     stopSettling()
-    if (!location.hash) return
+    if (!location.hash || touched || restored) return
     var run = (settling = [600, 1200, 2400].map(function (ms) {
       return setTimeout(place, ms)
     }))
@@ -258,16 +298,52 @@
       })
   }
   ;["wheel", "touchstart", "pointerdown", "keydown"].forEach(function (e) {
-    window.addEventListener(e, stopSettling, { passive: true, capture: true })
+    window.addEventListener(
+      e,
+      function () {
+        touched = true
+        // "manual" is only for the script's own placing. Kept while the reader acts, a hash
+        // link followed now would leave an entry the browser cannot restore.
+        history.scrollRestoration = "auto"
+        stopSettling()
+      },
+      { passive: true, capture: true },
+    )
   })
   apply()
   stick()
   document.addEventListener("nav", function () {
     apply()
     stick()
+    // A popstate the router ignored (it was busy) must not mark the next move as Back.
+    back = false
+    var y = history.state && history.state.psY
+    if (typeof y === "number") {
+      // Used once: left on the entry, it overrode the reader's later place on the next reload.
+      var rest = Object.assign({}, history.state)
+      delete rest.psY
+      history.replaceState(rest, "")
+      // After the other "nav" handlers, some of which scroll (reader mode).
+      // Again shortly after: the new page's styles can still shift it. Not once the reader has acted.
+      if (restored)
+        [0, 400].forEach(function (ms) {
+          setTimeout(function () {
+            if (!touched) window.scrollTo({ top: y, behavior: "instant" })
+          }, ms)
+        })
+    }
+    setTimeout(function () {
+      history.scrollRestoration = "auto"
+    }, 1500)
     reanchor()
   })
+  // The same for a reload or a full load within that time: the place was lost (#18).
+  window.addEventListener("pagehide", function () {
+    history.scrollRestoration = "auto"
+  })
   window.addEventListener("resize", stick)
+  // Reader mode takes the stuck rows away and brings them back, with a class on <html> (#18).
+  new MutationObserver(stick).observe(document.documentElement, { attributeFilter: ["class"] })
   window.addEventListener("load", function () {
     stick()
     reanchor()
