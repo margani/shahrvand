@@ -302,8 +302,6 @@
       e,
       function () {
         touched = true
-        // The reader acts on the page again, so the next move is not the Back button's.
-        back = false
         stopSettling()
       },
       { passive: true, capture: true },
@@ -315,13 +313,28 @@
     apply()
     stick()
     var y = history.state && history.state.psY
-    if (restored && typeof y === "number") window.scrollTo({ top: y, behavior: "instant" })
+    if (typeof y === "number") {
+      // Used once: left on the entry, it overrode the reader's later place on the next reload.
+      var rest = Object.assign({}, history.state)
+      delete rest.psY
+      history.replaceState(rest, "")
+      // After the other "nav" handlers, some of which scroll (reader mode).
+      // Again shortly after: the new page's styles can still shift it. Not once the reader has acted.
+      if (restored)
+        [0, 400].forEach(function (ms) {
+          setTimeout(function () {
+            if (!touched) window.scrollTo({ top: y, behavior: "instant" })
+          }, ms)
+        })
+    }
     setTimeout(function () {
       history.scrollRestoration = "auto"
     }, 1500)
     reanchor()
   })
   window.addEventListener("resize", stick)
+  // Reader mode takes the stuck rows away and brings them back, with a class on <html> (#18).
+  new MutationObserver(stick).observe(document.documentElement, { attributeFilter: ["class"] })
   window.addEventListener("load", function () {
     stick()
     reanchor()
