@@ -366,11 +366,14 @@ body:has(.global-graph-outer.active) .page-header {
   z-index: 0;
 }
 
-// An anchored heading stops below the stuck title row, not under it (--ps-cover: static/lang.js).
-@media all and (min-width: 801px) {
-  article [id] {
-    scroll-margin-top: calc(var(--ps-cover, 4rem) + 0.5rem);
-  }
+// An anchored heading stops below what is stuck at the top (title row, or the phone's top bar), not
+// under it (--ps-cover: static/lang.js).
+article [id] {
+  scroll-margin-top: calc(var(--ps-cover, 4rem) + 0.5rem);
+}
+// The theme adds its own 4rem on a phone, which would stack on top of the margin above.
+html {
+  scroll-padding-top: 0;
 }
 
 // ---- Reader mode (static/reader.js) ----
