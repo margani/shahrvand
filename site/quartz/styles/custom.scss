@@ -286,11 +286,21 @@ a.ps-item {
   }
 }
 
-// Persian pages mirror the header row (renderPage.tsx sets dir="rtl" on it). The date and reading
-// time are English text with a comma between them, so they stay left-to-right inside the row. The
+// Persian pages mirror the header row (renderPage.tsx sets dir="rtl" on it). lang.js puts the date
+// and reading time into Persian, so they need the Persian comma, on the right side of the gap. The
 // breadcrumb arrow is a bidi-mirrored character: the browser already flips it, a CSS flip undoes that.
 .popover-hint[dir="rtl"] {
-  > .content-meta { direction: ltr; unicode-bidi: isolate; }
+  > .content-meta {
+    direction: rtl;
+    unicode-bidi: isolate;
+    // Each part on its own: otherwise the year and the minutes join into one number, "۲۰۲۶،۵".
+    > * { unicode-bidi: isolate; }
+    > :not(:last-child) {
+      margin-right: 0;
+      margin-left: 8px;
+      &::after { content: "،"; }
+    }
+  }
 }
 
 // Language switch on a topic page (quartz/static/lang.js): sized like the Read and Favorite buttons.
@@ -354,6 +364,13 @@ article table {
 // stacking context, so the title row (z-index 20) painted over it (#12).
 body:has(.global-graph-outer.active) .page-header {
   z-index: 0;
+}
+
+// An anchored heading stops below the stuck title row, not under it (--ps-cover: static/lang.js).
+@media all and (min-width: 801px) {
+  article [id] {
+    scroll-margin-top: calc(var(--ps-cover, 4rem) + 0.5rem);
+  }
 }
 
 // ---- Reader mode (static/reader.js) ----

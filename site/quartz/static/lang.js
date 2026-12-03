@@ -137,7 +137,10 @@
     document.querySelectorAll(".breadcrumb-element a").forEach(function (a) {
       var h = a.getAttribute("href") || ""
       var seg = h.replace(/^[./]+|\/$/g, "")
-      if (/^(\.\.?\/)*$/.test(h) || h === "/") setText(a, "خانه")
+      // The current page has href="": it keeps its own title, or the Persian name of a folder.
+      if (!h) {
+        if (FOLDERS[a.textContent.trim()]) setText(a, FOLDERS[a.textContent.trim()])
+      } else if (/^(\.\.?\/)+$/.test(h) || h === "/") setText(a, "خانه")
       else if (FOLDERS[seg]) setText(a, FOLDERS[seg])
     })
     var q = document.querySelector(".search input, input.search-bar")
@@ -201,13 +204,32 @@
     if (!h || !t) return
     var off = t.getBoundingClientRect().top - h.getBoundingClientRect().top
     document.documentElement.style.setProperty("--ps-stick", -off + "px")
+    // How much of the window the stuck row covers, so anchored headings can stop below it.
+    var s = getComputedStyle(h)
+    var cover = s.position === "sticky" ? h.offsetHeight + parseFloat(s.top) : 0
+    document.documentElement.style.setProperty("--ps-cover", cover + "px")
+  }
+  // The browser jumps to an anchor before the row is measured; a two-line title then hides the
+  // heading, so jump again when it landed under the row.
+  function reanchor() {
+    var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)))
+    var cover = parseFloat(document.documentElement.style.getPropertyValue("--ps-cover")) || 0
+    if (!t) return
+    var top = t.getBoundingClientRect().top
+    if (top > -cover && top < cover) t.scrollIntoView()
+    // Still on its way: the jump is a smooth scroll aimed before the fonts set the row's height.
+    else if (top >= cover + 16) window.addEventListener("scrollend", reanchor, { once: true })
   }
   apply()
   stick()
   document.addEventListener("nav", function () {
     apply()
     stick()
+    reanchor()
   })
   window.addEventListener("resize", stick)
-  window.addEventListener("load", stick)
+  window.addEventListener("load", function () {
+    stick()
+    reanchor()
+  })
 })()
