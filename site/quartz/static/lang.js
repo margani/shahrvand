@@ -302,6 +302,9 @@
       e,
       function () {
         touched = true
+        // "manual" is only for the script's own placing. Kept while the reader acts, a hash
+        // link followed now would leave an entry the browser cannot restore.
+        history.scrollRestoration = "auto"
         stopSettling()
       },
       { passive: true, capture: true },
@@ -312,6 +315,8 @@
   document.addEventListener("nav", function () {
     apply()
     stick()
+    // A popstate the router ignored (it was busy) must not mark the next move as Back.
+    back = false
     var y = history.state && history.state.psY
     if (typeof y === "number") {
       // Used once: left on the entry, it overrode the reader's later place on the next reload.
@@ -331,6 +336,10 @@
       history.scrollRestoration = "auto"
     }, 1500)
     reanchor()
+  })
+  // The same for a reload or a full load within that time: the place was lost (#18).
+  window.addEventListener("pagehide", function () {
+    history.scrollRestoration = "auto"
   })
   window.addEventListener("resize", stick)
   // Reader mode takes the stuck rows away and brings them back, with a class on <html> (#18).
