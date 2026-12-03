@@ -7,6 +7,7 @@ The box above shows which version of the documents this page was built from. Bel
 
 ## 3 December 2026
 
+- On a phone, a link to a section no longer lands under the top bar; jumps no longer stop short; Persian pages show the current page in the Explorer. ([#17](https://github.com/margani/shahrvand/pull/17))
 - A link to a section now stops below the title row, and the Explorer keeps the current page in view. In Persian, the breadcrumb shows the page title and the date line reads correctly. ([#15](https://github.com/margani/shahrvand/pull/15))
 - Pages no longer open already scrolled down, and the title row no longer covers the full graph. ([#13](https://github.com/margani/shahrvand/pull/13))
 

@@ -123,6 +123,22 @@
       setAttr(a, "href", "/" + want)
       setAttr(a, "lang", toFa ? "fa" : "en")
     })
+    markCurrent()
+  }
+  // The Explorer knows only the English slugs, so on a Persian page it marks no current entry (#16).
+  function markCurrent() {
+    if (!pageIsFa()) return
+    var here = "/" + document.body.dataset.slug
+    document.querySelectorAll(".explorer-ul a.nav-file-title").forEach(function (a) {
+      var on = a.getAttribute("href") === here
+      if (a.classList.contains("active") === on) return
+      a.classList.toggle("active", on)
+      var list = a.closest(".explorer-ul")
+      if (!on || !list) return
+      var r = a.getBoundingClientRect(),
+        l = list.getBoundingClientRect()
+      if (r.top < l.top || r.bottom > l.bottom) list.scrollTop += r.top - l.top
+    })
   }
   function translateUi(d) {
     document.querySelectorAll(".explorer .folder-title").forEach(function (sp) {
@@ -204,22 +220,46 @@
     if (!h || !t) return
     var off = t.getBoundingClientRect().top - h.getBoundingClientRect().top
     document.documentElement.style.setProperty("--ps-stick", -off + "px")
-    // How much of the window the stuck row covers, so anchored headings can stop below it.
-    var s = getComputedStyle(h)
-    var cover = s.position === "sticky" ? h.offsetHeight + parseFloat(s.top) : 0
+    // How much of the window is covered at the top, so anchored headings can stop below it: the
+    // stuck title row on a wide screen, the full-width top bar on a phone.
+    var cs = getComputedStyle(h)
+    var cover = cs.position === "sticky" ? h.offsetHeight + parseFloat(cs.top) : 0
+    var bar = document.querySelector(".sidebar.left")
+    if (bar && getComputedStyle(bar).position === "sticky" && bar.offsetWidth > window.innerWidth * 0.8)
+      cover = bar.offsetHeight
     document.documentElement.style.setProperty("--ps-cover", cover + "px")
   }
-  // The browser jumps to an anchor before the row is measured; a two-line title then hides the
-  // heading, so jump again when it landed under the row.
-  function reanchor() {
-    var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)))
-    var cover = parseFloat(document.documentElement.style.getPropertyValue("--ps-cover")) || 0
-    if (!t) return
-    var top = t.getBoundingClientRect().top
-    if (top > -cover && top < cover) t.scrollIntoView()
-    // Still on its way: the jump is a smooth scroll aimed before the fonts set the row's height.
-    else if (top >= cover + 16) window.addEventListener("scrollend", reanchor, { once: true })
+  // The browser aims an anchor jump before the fonts and the title row have their final size, so the
+  // heading ends under the top of the window or far below it. Put it in place while the page settles,
+  // and stop for good as soon as the reader touches the page, so nobody is pulled back.
+  var settling = []
+  function stopSettling() {
+    settling.forEach(clearTimeout)
+    settling = []
   }
+  function place() {
+    var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)))
+    if (!t) return
+    stick()
+    var off = t.getBoundingClientRect().top - parseFloat(getComputedStyle(t).scrollMarginTop)
+    var end = window.scrollY >= document.documentElement.scrollHeight - window.innerHeight - 1
+    if (off < -4 || (off > 4 && !end)) t.scrollIntoView({ behavior: "instant" })
+  }
+  function reanchor() {
+    stopSettling()
+    if (!location.hash) return
+    var run = (settling = [600, 1200, 2400].map(function (ms) {
+      return setTimeout(place, ms)
+    }))
+    if (document.fonts)
+      document.fonts.ready.then(function () {
+        // Not if the reader has taken over, or another page has started its own run.
+        if (settling === run) run.push(setTimeout(place, 300))
+      })
+  }
+  ;["wheel", "touchstart", "pointerdown", "keydown"].forEach(function (e) {
+    window.addEventListener(e, stopSettling, { passive: true, capture: true })
+  })
   apply()
   stick()
   document.addEventListener("nav", function () {
