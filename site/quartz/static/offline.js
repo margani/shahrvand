@@ -1,6 +1,5 @@
 // Offline copy of the whole site (service worker /sw.js, generated at build time), the
-// documents version on the "What's new" page, and an "Update" notice that shows
-// only when a newer version has been downloaded and is waiting.
+// documents version on the "What's new" page, and the switch to a newer version.
 ;(function () {
   if (!("serviceWorker" in navigator)) return
 
@@ -52,48 +51,44 @@
   stamp()
   document.addEventListener("nav", stamp)
 
-  // ---- update notice ----
-  var wanted = false // reload only when the owner pressed Update, not on the first install
-  function offer(worker) {
+  // ---- a newer version ----
+  // The new worker takes over by itself. A page that has only just been opened reloads into it; one
+  // somebody is already reading is left alone and gets a button, so nothing typed or selected is lost.
+  var touched = false
+  ;["pointerdown", "keydown", "wheel", "touchstart"].forEach(function (type) {
+    addEventListener(type, function () { touched = true }, { passive: true, capture: true })
+  })
+  function offer() {
     if (document.getElementById("ps-update")) return
+    var fa = document.documentElement.lang === "fa"
     var box = el("div", "ps-update")
     box.id = "ps-update"
     box.setAttribute("role", "status")
-    box.appendChild(el("span", null, "A new version of the documents is available."))
-    var go = el("button", "ps-update-go", "Update")
+    box.dir = fa ? "rtl" : "ltr"
+    box.appendChild(el("span", null, fa ? "نسخهٔ تازه‌ی سایت آماده است." : "A new version of the site is ready."))
+    var go = el("button", "ps-update-go", fa ? "به‌روزرسانی" : "Update")
     go.type = "button"
-    go.addEventListener("click", function () {
-      wanted = true
-      go.disabled = true
-      go.textContent = "Updating…"
-      worker.postMessage({ type: "SKIP_WAITING" })
-    })
+    go.addEventListener("click", function () { location.reload() })
     var later = el("button", "ps-update-later", "×")
     later.type = "button"
-    later.title = later.ariaLabel = "Not now"
-    later.addEventListener("click", function () {
-      box.remove()
-    })
+    later.title = later.ariaLabel = fa ? "فعلاً نه" : "Not now"
+    later.addEventListener("click", function () { box.remove() })
     box.appendChild(go)
     box.appendChild(later)
     document.body.appendChild(box)
   }
 
+  // On a first visit there is no earlier worker, so taking control is not an update.
+  var had = !!navigator.serviceWorker.controller
   navigator.serviceWorker.addEventListener("controllerchange", function () {
-    if (wanted) location.reload()
+    if (!had) { had = true; return }
+    if (touched) offer()
+    else location.reload()
   })
 
   navigator.serviceWorker
     .register("/sw.js")
     .then(function (reg) {
-      if (reg.waiting && navigator.serviceWorker.controller) offer(reg.waiting)
-      reg.addEventListener("updatefound", function () {
-        var w = reg.installing
-        if (!w) return
-        w.addEventListener("statechange", function () {
-          if (w.state === "installed" && navigator.serviceWorker.controller) offer(w)
-        })
-      })
       // A tab left open for days never navigates, so the browser would not look for an update.
       var last = Date.now()
       document.addEventListener("visibilitychange", function () {
