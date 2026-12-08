@@ -5,8 +5,8 @@
 //    document is added, edited or removed. That is what the footer shows.
 //  - the CACHE key hashes every file the service worker precaches (pages, CSS, JS, the
 //    topic index), but not the build date. A rebuild that changes nothing therefore yields a
-//    byte-identical sw.js and the browser offers no "Update"; any real change yields a new
-//    one. Hashing the build date in would prompt an update on every deploy.
+//    byte-identical sw.js and the browser installs nothing; any real change yields a new
+//    one. Hashing the build date in would reinstall the whole site on every deploy.
 import { createHash } from "node:crypto"
 import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs"
 import { join, relative, sep } from "node:path"
@@ -104,9 +104,16 @@ self.addEventListener("install", (event) => {
         await cache.put(url, res)
       }))
     }
-    // First visit: nothing to protect, so take over at once. An update waits for the Update button.
-    if (!self.registration.active) await self.skipWaiting()
+    // Never wait: waiting for an Update button left readers on the old site through any number of
+    // refreshes. Only a new sw.js can rescue them, since their pages still run the old offline.js.
+    await self.skipWaiting()
   })())
+})
+
+// Pages from the earlier build still show an "Update" button that sends this and then waits for a
+// takeover that has already happened. Reload the page that asked, or the button hangs for ever.
+self.addEventListener("message", (event) => {
+  if (event.data && event.data.type === "SKIP_WAITING" && event.source) event.source.navigate(event.source.url)
 })
 
 self.addEventListener("activate", (event) => {
@@ -114,10 +121,6 @@ self.addEventListener("activate", (event) => {
     for (const k of await caches.keys()) if (k !== CACHE && k !== FONTS) await caches.delete(k)
     await self.clients.claim()
   })())
-})
-
-self.addEventListener("message", (event) => {
-  if (event.data && event.data.type === "SKIP_WAITING") self.skipWaiting()
 })
 
 self.addEventListener("fetch", (event) => {
