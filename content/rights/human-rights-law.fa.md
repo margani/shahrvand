@@ -18,8 +18,8 @@ description: حقوق بین‌الملل بشر معاهدات، هنجارها
 شالوده‌ی حقوق بین‌الملل بشر بر سه سند کلیدی استوار است که «منشور بین‌المللی حقوق بشر» نامیده می‌شوند:
 
 - **اعلامیه‌ی جهانی حقوق بشر (UDHR، ۱۹۴۸)**: مصوب مجمع عمومی سازمان ملل بدون رأی مخالف؛ سندی آرمانی در ۳۰ ماده که جهان‌شمولی حقوق مدنی، سیاسی، اقتصادی، اجتماعی و فرهنگی را تعریف کرد. گرچه در آغاز بیانیه‌ای توصیه‌ای بود، امروزه بخش‌های اعظم آن حقوق بین‌الملل عرفی لازم‌الاجرا شناخته می‌شود.
-- **میثاق بین‌المللی حقوق مدنی و سیاسی (ICCPR، ۱۹۶۶)**: معاهده‌ای الزام‌آور برای حفاظت از حق حیات، منع شکنجه، دادرسی عادلانه و آزادی بیان و تجمعات (با ۱۷۳ عضو تا نوامبر ۲۰۲۶).
-- **میثاق بین‌المللی حقوق اقتصادی، اجتماعی و فرهنگی (ICESCR، ۱۹۶۶)**: معاهده‌ای الزام‌آور برای تضمین حق کار منصفانه، بهداشت، مسکن و آموزش رایگان (با ۱۷۱ عضو).
+- **میثاق بین‌المللی حقوق مدنی و سیاسی (ICCPR، ۱۹۶۶)**: معاهده‌ای الزام‌آور برای حفاظت از حق حیات، منع شکنجه، دادرسی عادلانه و آزادی بیان و تجمعات (با ۱۷۵ دولت عضو تا دسامبر ۲۰۲۶).
+- **میثاق بین‌المللی حقوق اقتصادی، اجتماعی و فرهنگی (ICESCR، ۱۹۶۶)**: معاهده‌ای الزام‌آور برای تضمین حق کار منصفانه، بهداشت، مسکن و آموزش رایگان (با ۱۷۴ دولت عضو تا دسامبر ۲۰۲۶).
 
 ### سازوکارهای نظارت و اجرا
 
@@ -45,6 +45,8 @@ description: حقوق بین‌الملل بشر معاهدات، هنجارها
 - Donnelly, Jack. *Universal Human Rights in Theory and Practice*. 3rd ed. Cornell University Press, 2013.
 - United Nations. *Universal Declaration of Human Rights*. 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights. Accessed 24 November 2026.
 - United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
+- United Nations Treaty Collection. Status of the International Covenant on Civil and Political Rights (chapter IV.4). https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-4&chapter=4&clang=_en. Accessed 8 December 2026.
+- United Nations Treaty Collection. Status of the International Covenant on Economic, Social and Cultural Rights (chapter IV.3). https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-3&chapter=4&clang=_en. Accessed 8 December 2026.
 - Vienna Declaration and Programme of Action. 1993. https://www.ohchr.org/en/instruments-mechanisms/instruments/vienna-declaration-and-programme-action. Accessed 24 November 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge University Press, 2008.
 

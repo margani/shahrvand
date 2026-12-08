@@ -44,8 +44,8 @@ description: محیط‌زیست‌گرایی ایدئولوژی و جنبشی �
 
 - Dobson, Andrew. *Green Political Thought*. 4th ed. London: Routledge, 2007.
 - Naess, Arne. "The Shallow and the Deep, Long-Range Ecology Movement: A Summary." *Inquiry* 16, no. 1–4 (1973): 95–100.
-- Bookchin, Murray. *The Ecology of Freedom*. Palo Alto: Cheshire Books, 1982.
-- UNFCCC. *The Paris Agreement*. 2015. https://unfccc.int/process-and-meetings/the-paris-agreement. Accessed 24 November 2026.
+- Bookchin, Murray. *The Ecology of Freedom: The Emergence and Dissolution of Hierarchy*. Palo Alto: Cheshire Books, 1982.
+- United Nations Framework Convention on Climate Change (UNFCCC). *The Paris Agreement*. 2015. https://unfccc.int/process-and-meetings/the-paris-agreement. Accessed 24 November 2026.
 - United Nations General Assembly. Resolution 76/300: *The human right to a clean, healthy and sustainable environment*. 2022. https://undocs.org/A/RES/76/300. Accessed 24 November 2026.
 
 ## مطالعه‌ی بیشتر

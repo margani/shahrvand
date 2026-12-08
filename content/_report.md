@@ -409,3 +409,23 @@ Documented in previous revisions of this report.
 9. **paths/politics-from-zero.fa.md** & **foundations/what-is-politics.fa.md**
    - Created Persian path page `content/paths/politics-from-zero.fa.md` matching `content/paths/politics-from-zero.md`.
    - Fixed heading in `content/foundations/what-is-politics.fa.md` from `## سیاست چگونه کار می‌کند` to `## چگونه کار می‌کند`.
+
+### Comprehensive Review Fixes & Additional Core Topics (2 December 2026)
+
+- **Parity & Fact Updates on Existing Topics**:
+  - `rights/gender-equality-and-law`: Unified English and Persian twins to cover formal vs. substantive equality, four legal domains, and identical examples (CEDAW, *Frontiero v. Richardson*, Rwanda 2003 quotas, Iran) and sources.
+  - `rights/protest-and-civil-disobedience`: Unified English and Persian twins to cover Rawls's criteria, ICCPR Articles 19/21/22 + General Comment No. 37, and identical examples (India Salt March, US Civil Rights Movement, Iran including UNHRC Fact-Finding Mission 2024) and sources.
+  - `foundations/legitimacy.fa.md`: Added missing Weatherford (1992) reference under Further reading to match English twin.
+  - `rights/human-rights-law`: Updated treaty party counts to the UN Treaty Collection status of 8 December 2026 (ICCPR: 175 states parties; ICESCR: 174 states parties).
+  - `content/index.md` & `content/index.fa.md`: Updated home intro to reflect coverage across all seven content sections.
+  - Review (8 December 2026): replaced a dead, unverifiable HRW 2015 source with HRW's 2017 report; corrected the *Frontiero* example (four-justice plurality; *Craig v. Boren* set intermediate scrutiny); replaced an unsourced causal claim about Rwanda with the Parliament's 63.75% figure and Law No. 59/2008; restored the Arendt and Chenoweth & Stephan readings, the ICCPR source and the 2022 Iran protest details that the rewrite had dropped.
+
+- **New Topics Added (4 topics / 8 bilingual files)**:
+  1. **rights/labour-rights-and-unions** / **حقوق کار و اتحادیه‌های کارگری**
+     - ILO 1998 Declaration on Fundamental Principles and Rights at Work, UDHR Art. 23, Freeman & Medoff (1984), HRW Iran labour crackdown (2022), Nomani & Behdad (2006).
+  2. **rights/asylum-migration-and-refugees** / **مهاجرت، پناهندگی و آوارگان**
+     - 1951 Refugee Convention & 1967 Protocol (149 states parties), UDHR Art. 14, UNHCR Global Trends (2025) & Iran Afghan displacement/2025 returns data, Betts & Collier (2017), Miller (2016).
+  3. **economy/resource-curse-and-rentier-states** / **نفرین منابع و دولت رانتیر**
+     - Hossein Mahdavy (1970), Michael Ross (2012), Terry Lynn Karl (1997), Natural Resource Governance Institute (2015), Richard Auty (1993).
+  4. **world/international-law-and-courts** / **حقوق بین‌الملل و دادگاه‌های جهانی**
+     - Statute of the ICJ (Art. 38), Rome Statute of the ICC (1998), Malcolm Shaw (2021), Goldsmith & Posner (2005), Philippe Sands (2016).

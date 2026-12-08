@@ -1,0 +1,52 @@
+---
+title: International law and courts
+description: How treaties, customary norms, and global courts govern relations between states and prosecute atrocity crimes.
+---
+
+## Definition
+International law is the body of treaties, customary rules, and general legal principles recognised as binding in relations among sovereign states—and increasingly governing how states treat individuals and corporations. Unlike domestic law enacted by a single parliament and enforced by national police, international law operates horizontally among formally equal sovereign nations without an overarching world government.
+
+Global courts, notably the International Court of Justice (ICJ) and the International Criminal Court (ICC), adjudicate interstate legal disputes and prosecute individuals accused of the gravest international crimes.
+
+## Why it matters
+Without shared legal rules governing borders, diplomatic immunity, maritime navigation, trade disputes, and the laws of war, international interactions would collapse entirely into raw military coercion. International law provides predictable frameworks for resolving disputes peacefully and sets universal thresholds—such as the prohibition of genocide, torture, and aggression—that empower citizens and human rights monitors to hold states accountable.
+
+Understanding how global courts differ in jurisdiction and enforcement capacity clarifies both their real legal authority and why powerful states frequently evade accountability.
+
+## How it works
+Public international law operates through distinct legal sources and judicial institutions:
+
+1. **Sources of international law (ICJ Statute, Article 38)**: The ICJ applies (a) international conventions recognised by the states in dispute; (b) international custom, "as evidence of a general practice accepted as law" (*opinio juris*); (c) general principles of law; and (d), as subsidiary means for determining the rules, judicial decisions and the teachings of the most highly qualified publicists. Peremptory norms (*jus cogens*), such as prohibitions on genocide and slavery, override conflicting treaties.
+2. **The International Court of Justice (ICJ)**: Based in The Hague as the UN's principal judicial organ, the ICJ hears legal disputes submitted *by states* (contentious cases) and issues advisory opinions to UN organs. States must consent to its jurisdiction, though treaties often include dispute clauses.
+3. **The International Criminal Court (ICC)**: Established under the 1998 Rome Statute (operational 2002), the ICC prosecutes *individuals*—including heads of state—for genocide, crimes against humanity, war crimes, and aggression when national courts are unwilling or unable to act (principle of complementarity).
+4. **Universal jurisdiction**: Some national legal systems allow domestic courts to prosecute atrocity crimes committed abroad by foreign officials regardless of nationality, notably applied in European trials concerning Syrian and Iranian abuses.
+5. **Enforcement limits**: International courts lack independent police forces; compliance relies on UN Security Council backing, domestic judicial cooperation, diplomatic pressure, and reputational costs.
+
+## Contested points
+The legitimacy, impartiality, and enforceability of international courts remain fiercely contested.
+
+Realist critics and sovereign nationalists argue that international law is largely epiphenomenal—powerful states obey treaties when convenient and ignore rulings when core security interests are threatened, citing the US refusal to take part in the merits phase of *Nicaragua v. United States* and to comply with the 1986 judgment, China's dismissal of the 2016 South China Sea arbitral award, or Russia's defiance of ICC arrest warrants. Critics also contend that unelected international judges lack democratic accountability to national electorates.
+
+Additionally, critics from the Global South—particularly African governments during the ICC's first two decades—charged that international criminal justice targeted weaker African leaders selectively while shielding great powers (such as the US, Russia, and China, none of which are Rome Statute parties) and their allies. Defenders of international courts counter that recent ICC investigations into Ukraine, Palestine, and Myanmar demonstrate expanding universal reach, and argue that imperfect accountability remains far superior to total impunity.
+
+## Examples
+In *Nicaragua v. United States*, the ICJ ruled in 1986 that by mining Nicaraguan harbours and supporting the Contra rebels, the United States had breached customary international law, including the prohibition on the use of force—even though Washington had walked out of the case after losing on jurisdiction in 1984 and had ended its general acceptance of the Court's compulsory jurisdiction.
+
+At the ICC, the 2012 conviction of Congolese warlord Thomas Lubanga marked the court's first verdict, while later arrest warrants against sitting heads of state—including Sudanese President Omar al-Bashir (2009), Russian President Vladimir Putin (2023), and Israeli Prime Minister Benjamin Netanyahu (November 2024, together with former defence minister Yoav Gallant and Hamas military commander Mohammed Deif, whose warrant was later withdrawn after his death)—tested member states' willingness to execute warrants.
+
+Iran is not a party to the ICC's Rome Statute, yet has often used the ICJ. Its case over the 1988 shooting down of Iran Air Flight 655 by a US warship ended in 1996, when the two states settled and the case was withdrawn. In *Certain Iranian Assets* (judgment of 30 March 2023), the Court found that the United States had breached the 1955 Treaty of Amity in several respects and owed Iran compensation, but held that it had no jurisdiction over the claims concerning about $1.75 billion of Iranian central bank (Bank Markazi) assets; both governments claimed victory. In a separate case brought in 2018 over renewed US sanctions, Iran obtained provisional measures. Meanwhile, Sweden used universal jurisdiction to try former Iranian prison official Hamid Noury for his role in the 1988 mass executions of prisoners: he was sentenced to life imprisonment in 2022, the conviction was upheld on appeal in December 2023, and in June 2024 he was released to Iran in a prisoner exchange—showing both the reach and the limits of such trials.
+
+## Sources
+- International Court of Justice. *Statute of the International Court of Justice*. San Francisco: United Nations, 1945. https://www.icj-cij.org/statute (Accessed 8 December 2026).
+- International Criminal Court. *Rome Statute of the International Criminal Court*. Rome, 1998. https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf (Accessed 8 December 2026).
+- Lawfare. *ICC Issues Arrest Warrants for Netanyahu, Gallant, and Deif*. https://www.lawfaremedia.org/article/icc-issues-arrest-warrants-for-netanyahu--gallant--and-deif (Accessed 8 December 2026).
+- International Court of Justice. *Certain Iranian Assets (Islamic Republic of Iran v. United States of America)*, case page. https://www.icj-cij.org/case/164
+- Just Security. *After ICJ's Certain Iranian Assets Judgment, Iran and the United States Both Claim Victory*. 2023. https://justsecurity.org/85982/after-icjs-certain-iranian-assets-judgment-iran-and-united-states-both-claim-victory (Accessed 8 December 2026).
+- Shaw, Malcolm N. *International Law*. 9th ed. Cambridge: Cambridge University Press, 2021.
+- Goldsmith, Jack L., and Eric A. Posner. *The Limits of International Law*. Oxford: Oxford University Press, 2005.
+- Sands, Philippe. *East West Street: On the Origins of "Genocide" and "Crimes Against Humanity"*. New York: Alfred A. Knopf, 2016.
+
+## Further reading
+- Hathaway, Oona A., and Scott J. Shapiro. *The Internationalists: How a Radical Plan to Outlaw War Remade the World*. New York: Simon & Schuster, 2017.
+- Bosco, David. *Rough Justice: The International Criminal Court in a World of Power Politics*. Oxford: Oxford University Press, 2014.
+- Related topics: [The United Nations](united-nations), [Human rights and international law](../rights/human-rights-law).
