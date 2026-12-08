@@ -29,9 +29,22 @@
   function pageIsFa() {
     return FA.test(document.body.dataset.slug || "")
   }
+  // Section lists, tag lists and the 404 page exist once, so their address says nothing about the
+  // reader: a Persian reader following the breadcrumb got the whole page in English.
+  var LAST = "shahrvand.lastlang"
+  function oneForBoth() {
+    return /(^|\/)index$|^404$|^tags(\/|$)/.test(document.body.dataset.slug || "") && document.body.dataset.slug !== "index"
+  }
+  function lastRead() {
+    try {
+      return sessionStorage.getItem(LAST) === "fa" ? "fa" : "en"
+    } catch (e) {
+      return "en"
+    }
+  }
   // Language the reader chose, or failing that the language of this page.
   function lang() {
-    return stored() || (pageIsFa() ? "fa" : "en")
+    return stored() || (oneForBoth() ? lastRead() : pageIsFa() ? "fa" : "en")
   }
   function index() {
     return Promise.resolve(typeof fetchData !== "undefined" ? fetchData : {}).then(function (d) {
@@ -140,7 +153,7 @@
       var m = /^(\d+) min read$/.exec(sp.textContent.trim())
       if (m) setText(sp, Number(m[1]).toLocaleString("fa-IR") + " دقیقه مطالعه")
     })
-    document.querySelectorAll(".content-meta time").forEach(function (t) {
+    document.querySelectorAll(".content-meta time, .page-listing .meta time").forEach(function (t) {
       var dt = new Date(t.getAttribute("datetime"))
       if (!isNaN(dt)) setText(t, dt.toLocaleDateString("fa-IR-u-ca-gregory", { year: "numeric", month: "long", day: "numeric" }))
     })
@@ -153,6 +166,10 @@
   function sync(d) {
     var L = lang()
     var toFa = L === "fa"
+    if (!oneForBoth())
+      try {
+        sessionStorage.setItem(LAST, L)
+      } catch (e) {}
     document.documentElement.lang = toFa ? "fa" : "en"
     ensureSwitch(d, L)
     toTwins(d, toFa)

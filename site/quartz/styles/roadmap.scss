@@ -16,6 +16,9 @@
 // Reader mode brings its own paper colour; a white card on it would undo that.
 html.ps-reader:not([data-ps-theme="site"]) {
   --card: transparent;
+  // The paper themes are light whatever the system says; the dark scheme's dark button text was
+  // unreadable on their brown and blue.
+  --on-primary: #ffffff;
 }
 // The bottom bar covers text as it scrolls, so it can never be transparent.
 html.ps-reader nav.rm-pager {
@@ -523,9 +526,20 @@ body[data-slug$="/index"] .article-title::first-letter {
 }
 // The arrow's own spaces collapse unevenly in a right-to-left row.
 .breadcrumb-container .breadcrumb-element p {
-  margin-inline: 8px;
+  // The row's own gap already adds 8px after the arrow.
+  margin-inline: 8px 0;
 }
 // The title row ends flush with its buttons; without this they sit on the path strip.
 .rm-topic-head {
   padding-top: 14px;
+}
+
+// Section lists: the theme pads one fixed side and leaves no gap, which in Persian glued each date
+// to its title and indented the whole list.
+.page-listing ul.section-ul {
+  margin-inline: 0;
+  padding-inline: 0;
+}
+.page-listing .section-li > .section {
+  column-gap: 12px;
 }
