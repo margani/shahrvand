@@ -5,6 +5,10 @@ description: The version of the documents you are reading and what changed in ea
 
 The box above shows which version of the documents this page was built from. Below, each change links to the pull request that made it.
 
+## 8 December 2026
+
+- A new design built around the learning path: the home page shows its stations and your progress, each topic shows where it sits and what to read next, and read marks work without an account. The file tree and the graph are gone. ([#21](https://github.com/margani/shahrvand/pull/21))
+
 ## 3 December 2026
 
 - Reloading or going back keeps your place; the phone menu shows the current page; the table of contents can be clicked in a short window. ([#19](https://github.com/margani/shahrvand/pull/19))
