@@ -8,10 +8,10 @@ The box above shows which version of the documents this page was built from. Bel
 ## 8 December 2026
 
 - A new design built around the learning path: the home page shows its stations and your progress, each topic shows where it sits and what to read next, and read marks work without an account. The file tree and the graph are gone. ([#21](https://github.com/margani/shahrvand/pull/21))
+- Reloading or going back keeps your place; the phone menu shows the current page; the table of contents can be clicked in a short window. ([#19](https://github.com/margani/shahrvand/pull/19))
 
 ## 3 December 2026
 
-- Reloading or going back keeps your place; the phone menu shows the current page; the table of contents can be clicked in a short window. ([#19](https://github.com/margani/shahrvand/pull/19))
 - On a phone, a link to a section no longer lands under the top bar; jumps no longer stop short; Persian pages show the current page in the Explorer. ([#17](https://github.com/margani/shahrvand/pull/17))
 - A link to a section now stops below the title row, and the Explorer keeps the current page in view. In Persian, the breadcrumb shows the page title and the date line reads correctly. ([#15](https://github.com/margani/shahrvand/pull/15))
 - Pages no longer open already scrolled down, and the title row no longer covers the full graph. ([#13](https://github.com/margani/shahrvand/pull/13))
