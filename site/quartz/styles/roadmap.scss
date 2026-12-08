@@ -475,12 +475,6 @@ body[data-slug$="/index"] .article-title::first-letter {
   text-transform: uppercase;
 }
 
-// The home page has no article, so the reader button there did nothing.
-body[data-slug="index"] .readermode,
-body[data-slug="index.fa"] .readermode {
-  display: none;
-}
-
 @media all and (max-width: 800px) {
   .rm-strip {
     background: var(--card);
@@ -493,4 +487,45 @@ body[data-slug="index.fa"] .readermode {
 .rm-progress-head,
 .rm-stations p {
   color: var(--muted);
+}
+
+// One height and one centre line for everything in the top bar.
+.page > #quartz-body > .sidebar.left > .flex-component {
+  > div {
+    display: flex;
+    align-items: center;
+  }
+  .darkmode,
+  .ps-sitelang {
+    width: 40px;
+    height: 40px;
+    margin: 0;
+    flex: none;
+  }
+  .darkmode svg {
+    // The theme places the icons for a 32px button.
+    top: calc(50% - 10px);
+    left: calc(50% - 10px);
+  }
+  .search,
+  .search > .search-button {
+    height: 40px;
+  }
+}
+@media all and (max-width: 800px) {
+  // The theme caps the search box at 14rem, which left a hole between it and the buttons.
+  .page > #quartz-body > .sidebar.left > .flex-component {
+    > div:first-child > .search {
+      flex: 1;
+      max-width: none;
+    }
+  }
+}
+// The arrow's own spaces collapse unevenly in a right-to-left row.
+.breadcrumb-container .breadcrumb-element p {
+  margin-inline: 8px;
+}
+// The title row ends flush with its buttons; without this they sit on the path strip.
+.rm-topic-head {
+  padding-top: 14px;
 }
