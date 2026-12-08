@@ -76,6 +76,19 @@
     try { return new Set(JSON.parse(localStorage.getItem(LOCAL) || "[]")) } catch (e) { return new Set() }
   }
   function readSet() { return state ? state.read : localRead() }
+  // Marks made before signing in move to the account; without this the path went back to 0 on sign-in.
+  // Each one leaves the browser only once the account has it.
+  function adoptLocalRead() {
+    var left = localRead()
+    Array.from(left).forEach(function (s) {
+      api("PUT", "/api/read", { slug: s, value: true }).then(function () {
+        state.read.add(s); left.delete(s)
+        if (left.size) localStorage.setItem(LOCAL, JSON.stringify(Array.from(left)))
+        else localStorage.removeItem(LOCAL)
+        paintProgress(); paintBar(); decorate()
+      }).catch(function () {})
+    })
+  }
   function setRead(s, value) {
     var set = readSet()
     if (set.has(s) === value) return
@@ -511,6 +524,7 @@
     document.documentElement.classList.add("ps-on")
     mountPanelButton()
     page(); authLinks(true)
+    adoptLocalRead()
     document.addEventListener("nav", function () { page(); authLinks(true) })
   }).catch(function (e) {
     // 401 = a visitor who is not signed in. A network error or a build with no Worker gets no link.

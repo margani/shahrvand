@@ -3,11 +3,15 @@
   --card: #ffffff;
   --accent: #c2410c;
   --on-primary: #ffffff;
+  --ring: #b9c2dc;
+  --muted: #3d4866;
 }
 :root[saved-theme="dark"] {
   --card: #1a2138;
   --accent: #fb8a4c;
   --on-primary: #0f1424;
+  --ring: #3d4866;
+  --muted: #b3bcd9;
 }
 // Reader mode brings its own paper colour; a white card on it would undo that.
 html.ps-reader:not([data-ps-theme="site"]) {
@@ -339,7 +343,7 @@ a.rm-btn.rm-btn-quiet.internal {
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  border: 3px solid var(--gray);
+  border: 3px solid var(--ring);
   font-weight: 700;
 }
 .rm-stations li.done .rm-dot {
@@ -469,4 +473,24 @@ html[lang="fa"] .page-listing li:has(h3 a:not([href$=".fa"])),
 
 body[data-slug$="/index"] .article-title::first-letter {
   text-transform: uppercase;
+}
+
+// The home page has no article, so the reader button there did nothing.
+body[data-slug="index"] .readermode,
+body[data-slug="index.fa"] .readermode {
+  display: none;
+}
+
+@media all and (max-width: 800px) {
+  .rm-strip {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 12px 16px;
+  }
+}
+
+.rm-intro,
+.rm-progress-head,
+.rm-stations p {
+  color: var(--muted);
 }

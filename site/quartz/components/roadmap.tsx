@@ -93,7 +93,7 @@ export function TopNav({ fileData }: QuartzComponentProps) {
   )
   return (
     <nav class="rm-nav">
-      {link("path", "Path", "مسیر")}
+      {link("path", "Paths", "مسیرها")}
       {link("topics", "Topics", "موضوع‌ها")}
     </nav>
   )
@@ -114,8 +114,8 @@ export function Home({ fileData, allFiles }: QuartzComponentProps) {
         <h1>{t("Understand politics, one step at a time", "سیاست را قدم به قدم بفهمید")}</h1>
         <p class="rm-intro">
           {t(
-            `The path “${path.title}” has ${n} stations. Read them in order, or step in wherever you like.`,
-            `مسیر «${path.title}» ${n} ایستگاه دارد. به ترتیب بخوانید، یا از هر ایستگاهی که خواستید وارد شوید.`,
+            `Political literacy in English and Persian. The path “${path.title}” has ${n} stations. Read them in order, or step in wherever you like.`,
+            `سواد سیاسی به فارسی و انگلیسی. مسیر «${path.title}» ${n} ایستگاه دارد. به ترتیب بخوانید، یا از هر ایستگاهی که خواستید وارد شوید.`,
           )}
         </p>
         <div class="rm-progress">
