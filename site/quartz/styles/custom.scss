@@ -758,3 +758,12 @@ html[lang="fa"] #quartz-body {
 html[lang="fa"] article ol {
   list-style-type: persian;
 }
+
+// The "not reviewed by a person" line under a topic's summary (components/roadmap.tsx).
+.rm-unreviewed {
+  margin: 0.75rem 0;
+  padding-inline-start: 0.75rem;
+  border-inline-start: 3px solid var(--tertiary);
+  color: var(--darkgray);
+  font-size: 0.85rem;
+}

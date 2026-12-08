@@ -7,6 +7,7 @@ The box above shows which version of the documents this page was built from. Bel
 
 ## 8 December 2026
 
+- Every topic now says that its text is machine-written and not yet reviewed by a person. ([#31](https://github.com/margani/shahrvand/pull/31))
 - Checked the sources of the earlier pages: fixed or removed dead, wrong and invented citations, corrected claims, and Persian numbered lists now show as lists. ([#29](https://github.com/margani/shahrvand/pull/29))
 - Four new topics with Persian twins: the resource curse and rentier states; migration, asylum and refugees; labour rights and trade unions; international law and courts. ([#27](https://github.com/margani/shahrvand/pull/27))
 - Corrected claims and sources on the pages about gender equality and the law, human rights law, and protest. ([#27](https://github.com/margani/shahrvand/pull/27))

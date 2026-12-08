@@ -1,7 +1,8 @@
 import test, { describe } from "node:test"
 import assert from "node:assert"
 import type { Root } from "hast"
-import { cardSections, pathsOf, sectionsOf } from "./roadmap"
+import { render } from "preact-render-to-string"
+import { TopicHead, cardSections, pathsOf, sectionsOf } from "./roadmap"
 
 const page = (slug: string, title: string, links: string[] = []) =>
   ({ slug, links, frontmatter: { title, description: title + " d" } }) as any
@@ -53,5 +54,15 @@ describe("roadmap", () => {
       out[1].children.map((n: any) => n.tagName),
       ["h2", "p"],
     )
+  })
+
+  test("every topic says it is unreviewed machine text, in its own language", () => {
+    const head = (slug: string) => {
+      const out = TopicHead({ fileData: page(slug, "T"), allFiles: files } as any)
+      return out ? render(out) : ""
+    }
+    assert.match(head("foundations/a"), /no person has reviewed it/)
+    assert.match(head("foundations/a.fa"), /هیچ انسانی/)
+    assert.strictEqual(head("about/updates"), "")
   })
 })
