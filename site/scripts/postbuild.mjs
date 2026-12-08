@@ -110,6 +110,12 @@ self.addEventListener("install", (event) => {
   })())
 })
 
+// Pages from the earlier build still show an "Update" button that sends this and then waits for a
+// takeover that has already happened. Reload the page that asked, or the button hangs for ever.
+self.addEventListener("message", (event) => {
+  if (event.data && event.data.type === "SKIP_WAITING" && event.source) event.source.navigate(event.source.url)
+})
+
 self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
     for (const k of await caches.keys()) if (k !== CACHE && k !== FONTS) await caches.delete(k)

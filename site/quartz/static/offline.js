@@ -65,7 +65,7 @@
     box.id = "ps-update"
     box.setAttribute("role", "status")
     box.dir = fa ? "rtl" : "ltr"
-    box.appendChild(el("span", null, fa ? "نسخهٔ تازه‌ی سایت آماده است." : "A new version of the site is ready."))
+    box.appendChild(el("span", null, fa ? "نسخه‌ی تازه‌ی سایت آماده است." : "A new version of the site is ready."))
     var go = el("button", "ps-update-go", fa ? "به‌روزرسانی" : "Update")
     go.type = "button"
     go.addEventListener("click", function () { location.reload() })
@@ -80,11 +80,27 @@
 
   // On a first visit there is no earlier worker, so taking control is not an update.
   var had = !!navigator.serviceWorker.controller
+  var waiting = false
+  // One automatic reload a minute at most: a server handing out two versions in turn (a deploy still
+  // spreading) would otherwise reload an untouched page over and over.
+  function mayReload() {
+    try {
+      var last = Number(sessionStorage.getItem("shahrvand.reloaded"))
+      if (Date.now() - last < 60000) return false
+      sessionStorage.setItem("shahrvand.reloaded", String(Date.now()))
+      return true
+    } catch (e) {
+      return false
+    }
+  }
   navigator.serviceWorker.addEventListener("controllerchange", function () {
     if (!had) { had = true; return }
-    if (touched) offer()
-    else location.reload()
+    if (!touched && mayReload()) return location.reload()
+    waiting = true
+    offer()
   })
+  // An in-site link swaps the body, which took the button away with it.
+  document.addEventListener("nav", function () { if (waiting) offer() })
 
   navigator.serviceWorker
     .register("/sw.js")
