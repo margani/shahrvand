@@ -21,14 +21,16 @@ export const DefaultFrame: PageFrame = {
     footer,
     sidebars,
   }: PageFrameProps) {
-    const home = isHome(componentData.fileData.slug as string)
+    // A render with no page data (the frame's own tests) gets the plain frame.
+    const slug = (componentData.fileData?.slug ?? "") as string
+    const home = isHome(slug)
     return (
       <>
         <div class="left sidebar" data-sidebar-mode={sidebars?.left ?? "fit"}>
           {left.map((BodyComponent) => (
             <BodyComponent {...componentData} />
           ))}
-          <TopNav {...componentData} />
+          {slug && <TopNav {...componentData} />}
         </div>
         <div class={home ? "center rm-is-home" : "center"}>
           {home ? (
@@ -47,9 +49,9 @@ export const DefaultFrame: PageFrame = {
                   ))}
                 </div>
               </div>
-              <TopicHead {...componentData} />
+              {slug && <TopicHead {...componentData} />}
               <Content {...componentData} />
-              <TopicNav {...componentData} />
+              {slug && <TopicNav {...componentData} />}
               <div class="page-footer">
                 {afterBody.map((BodyComponent) => (
                   <BodyComponent {...componentData} />
