@@ -238,6 +238,10 @@
     var bar = document.querySelector(".sidebar.left")
     if (bar && getComputedStyle(bar).position === "sticky" && bar.offsetWidth > window.innerWidth * 0.8)
       cover = bar.offsetHeight
+    // Reader mode on a phone has only its floating buttons up there, over the start of a Persian
+    // heading, so they count as cover too.
+    var tools = document.querySelector("#ps-reader-panel .ps-rd-top")
+    if (tools && window.innerWidth <= 800) cover = Math.max(cover, tools.getBoundingClientRect().bottom)
     document.documentElement.style.setProperty("--ps-cover", cover + "px")
   }
   // The browser aims an anchor jump before the fonts and the title row have their final size, so the
@@ -336,10 +340,6 @@
       history.scrollRestoration = "auto"
     }, 1500)
     reanchor()
-  })
-  // The same for a reload or a full load within that time: the place was lost (#18).
-  window.addEventListener("pagehide", function () {
-    history.scrollRestoration = "auto"
   })
   window.addEventListener("resize", stick)
   // Reader mode takes the stuck rows away and brings them back, with a class on <html> (#18).
