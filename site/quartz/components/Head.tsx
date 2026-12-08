@@ -101,8 +101,8 @@ export default (() => {
         {/* Installable app. */}
         <link rel="manifest" href="/static/manifest.webmanifest" />
         <link rel="apple-touch-icon" href="/static/apple-touch-icon.png" />
-        <meta name="theme-color" content="#faf8f8" media="(prefers-color-scheme: light)" />
-        <meta name="theme-color" content="#161618" media="(prefers-color-scheme: dark)" />
+        <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#1a2138" media="(prefers-color-scheme: dark)" />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-title" content="Learn" />

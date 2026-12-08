@@ -5,7 +5,7 @@
 // switch. Before that, the language of the page being read is the site language, so a shared Persian
 // link is never bounced to English by a browser default.
 //  - saved "fa" on an English page (or "en" on a Persian one) moves to the twin;
-//  - links, popovers, the Explorer and the learning-path box point at the twin of the chosen language;
+//  - links and popovers point at the twin of the chosen language;
 //  - a link whose twin does not exist falls back to the page that does, never to a 404.
 ;(function () {
   var FA = /\.fa$/
@@ -13,8 +13,6 @@
   var FOLDERS = { paths: "مسیرها", foundations: "مبانی", institutions: "نهادها", rights: "حقوق", media: "سواد رسانه‌ای", economy: "اقتصاد سیاسی", world: "سیاست جهانی", history: "تاریخ", about: "درباره" }
   // Interface strings Quartz renders in English. An unknown string is left as it is.
   var UI = {
-    Explorer: "فهرست",
-    "Graph View": "نمای گراف",
     "Table of Contents": "فهرست مطالب",
     Backlinks: "پیوندهای ورودی",
     "What's new": "تازه‌ها",
@@ -114,49 +112,8 @@
       var path = i >= 0 ? h.slice(0, i) : h
       setAttr(a, "href", toFa ? path + ".fa" + hash : path.replace(/\.fa$/, "") + hash)
     })
-    // Explorer entries.
-    document.querySelectorAll(".explorer a.nav-file-title").forEach(function (a) {
-      var t = slugOf(a)
-      var want = twinOf(d, t, toFa)
-      if (!want) return
-      setText(a, d[want].title)
-      setAttr(a, "href", "/" + want)
-      setAttr(a, "lang", toFa ? "fa" : "en")
-    })
-    markCurrent()
   }
-  // The Explorer knows only the English slugs, so on a Persian page it marks no current entry (#16).
-  function markCurrent() {
-    if (!pageIsFa()) return
-    var here = "/" + document.body.dataset.slug
-    document.querySelectorAll(".explorer-ul a.nav-file-title").forEach(function (a) {
-      var on = a.getAttribute("href") === here
-      if (a.classList.contains("active") === on) return
-      a.classList.toggle("active", on)
-      if (on) reveal(a.closest(".explorer-ul"))
-    })
-  }
-  // Scrolls only the Explorer list, and only when the current page is outside what it shows.
-  function reveal(list) {
-    var a = list && list.querySelector(".active")
-    if (!a) return
-    var r = a.getBoundingClientRect(),
-      l = list.getBoundingClientRect()
-    if (r.top < l.top || r.bottom > Math.min(l.bottom, window.innerHeight)) list.scrollTop += r.top - l.top
-  }
-  // The phone drawer has its final size only once it is open (#18).
-  document.addEventListener("click", function (e) {
-    if (e.target.closest && e.target.closest(".explorer-toggle"))
-      setTimeout(function () {
-        document.querySelectorAll(".explorer-ul").forEach(reveal)
-      }, 400)
-  })
   function translateUi(d) {
-    document.querySelectorAll(".explorer .folder-title").forEach(function (sp) {
-      var a = sp.closest("a")
-      var seg = ((a && a.getAttribute("href")) || "").replace(/^\/|\/$/g, "")
-      if (FOLDERS[seg]) setText(sp, FOLDERS[seg])
-    })
     document.querySelectorAll("h2, h3").forEach(function (h) {
       var t = h.textContent.trim()
       if (UI[t]) setText(h, UI[t])
@@ -170,6 +127,9 @@
       } else if (/^(\.\.?\/)+$/.test(h) || h === "/") setText(a, "خانه")
       else if (FOLDERS[seg]) setText(a, FOLDERS[seg])
     })
+    // A section list is titled with its folder name.
+    var heading = document.querySelector(".article-title")
+    if (heading && FOLDERS[heading.textContent.trim()]) setText(heading, FOLDERS[heading.textContent.trim()])
     var q = document.querySelector(".search input, input.search-bar")
     setAttr(q, "placeholder", "جستجو…")
     document.querySelectorAll(".search-button p").forEach(function (p) {
@@ -201,6 +161,16 @@
       setAttr(a, "href", toFa ? "/about/updates.fa" : "/about/updates")
       setText(a, toFa ? UI["What's new"] : "What's new")
     })
+    // The top bar's own words and home address, for pages that have no twin (folders, 404).
+    document.querySelectorAll("a.rm-nav-link").forEach(function (a) {
+      setText(a, a.getAttribute(toFa ? "data-fa" : "data-en"))
+      setAttr(a, "href", (toFa ? "/index.fa" : "/") + "#" + a.getAttribute("href").split("#")[1])
+    })
+    document.querySelectorAll(".page-title a").forEach(function (a) {
+      setText(a, toFa ? "شهروند" : "Shahrvand")
+      // The brand on a Persian page led to the English home.
+      setAttr(a, "href", toFa ? "/index.fa" : "/")
+    })
     if (toFa) translateUi(d)
   }
 
@@ -224,27 +194,17 @@
       watching.observe(document.body, { childList: true, subtree: true })
     })
   }
-  // Sticky title row: shift `top` up by the breadcrumb row so only the title row stays visible.
   function stick() {
-    var h = document.querySelector(".page-header"),
-      t = document.querySelector(".article-title")
-    if (!h || !t) return
-    var off = t.getBoundingClientRect().top - h.getBoundingClientRect().top
-    document.documentElement.style.setProperty("--ps-stick", -off + "px")
-    // How much of the window is covered at the top, so anchored headings can stop below it: the
-    // stuck title row on a wide screen, the full-width top bar on a phone.
-    var cs = getComputedStyle(h)
-    var cover = cs.position === "sticky" ? h.offsetHeight + parseFloat(cs.top) : 0
+    // How much of the window the sticky top bar covers, so anchored headings can stop below it.
     var bar = document.querySelector(".sidebar.left")
-    if (bar && getComputedStyle(bar).position === "sticky" && bar.offsetWidth > window.innerWidth * 0.8)
-      cover = bar.offsetHeight
+    var cover = bar && getComputedStyle(bar).position === "sticky" ? bar.offsetHeight : 0
     // Reader mode on a phone has only its floating buttons up there, over the start of a Persian
     // heading, so they count as cover too.
     var tools = document.querySelector("#ps-reader-panel .ps-rd-top")
     if (tools && window.innerWidth <= 800) cover = Math.max(cover, tools.getBoundingClientRect().bottom)
     document.documentElement.style.setProperty("--ps-cover", cover + "px")
   }
-  // The browser aims an anchor jump before the fonts and the title row have their final size, so the
+  // The browser aims an anchor jump before the fonts and the top bar have their final size, so the
   // heading ends under the top of the window or far below it. Put it in place while the page settles,
   // and stop for good as soon as the reader touches the page, so nobody is pulled back.
   var settling = []

@@ -1,4 +1,4 @@
-import { learningPathsScript } from "./learningPaths"
+import { SECTIONS, cardSections } from "./roadmap"
 import { render } from "preact-render-to-string"
 import { QuartzComponent, QuartzComponentProps } from "./types"
 import BodyConstructor from "./Body"
@@ -349,7 +349,9 @@ export function renderPage(
   }
 
   // set componentData.tree to the edited html that has transclusions rendered
-  componentData.tree = root
+  componentData.tree = SECTIONS.some(([folder]) => slug.startsWith(folder + "/"))
+    ? cardSections(root)
+    : root
 
   const {
     head: Head,
@@ -408,7 +410,6 @@ export function renderPage(
           </Body>
         </div>
         <script dangerouslySetInnerHTML={{ __html: autoDirScript }} />
-        <script dangerouslySetInnerHTML={{ __html: learningPathsScript }} />
         <script src="/static/personal.js" defer />
         <script src="/static/offline.js" defer />
         <script src="/static/lang.js" defer />

@@ -1,0 +1,496 @@
+// The path-first design (#20). Colours come from quartz.config.yaml; these two have no Quartz slot.
+:root {
+  --card: #ffffff;
+  --accent: #c2410c;
+  --on-primary: #ffffff;
+  --ring: #b9c2dc;
+  --muted: #3d4866;
+}
+:root[saved-theme="dark"] {
+  --card: #1a2138;
+  --accent: #fb8a4c;
+  --on-primary: #0f1424;
+  --ring: #3d4866;
+  --muted: #b3bcd9;
+}
+// Reader mode brings its own paper colour; a white card on it would undo that.
+html.ps-reader:not([data-ps-theme="site"]) {
+  --card: transparent;
+}
+// The bottom bar covers text as it scrolls, so it can never be transparent.
+html.ps-reader nav.rm-pager {
+  background: var(--light);
+}
+
+// One column under a top bar, instead of Quartz's three. `.sidebar.left` is the bar.
+.page {
+  max-width: none;
+  margin: 0;
+}
+.page > #quartz-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 720px) 240px minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr;
+  grid-template-areas:
+    "bar bar bar bar"
+    ". main side ."
+    ". foot foot .";
+  column-gap: 32px;
+  row-gap: 0;
+  padding: 0;
+
+  > .sidebar.left {
+    grid-area: bar;
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    gap: 8px 20px;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 10px max(16px, calc((100% - 1080px) / 2));
+    box-sizing: border-box;
+    background: var(--card);
+    border-bottom: 1px solid var(--lightgray);
+
+    .page-title {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: 900;
+    }
+    .page-title a {
+      color: var(--secondary);
+    }
+    .spacer {
+      display: none;
+    }
+    > .flex-component {
+      order: 3;
+      margin-inline-start: auto;
+      align-items: center;
+      flex-wrap: nowrap;
+    }
+    .search {
+      min-width: 9rem;
+    }
+    .search > .search-button {
+      margin: 0;
+      background: var(--light);
+    }
+  }
+  > .center {
+    grid-area: main;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0 0 2rem;
+    min-width: 0;
+  }
+  > .sidebar.right {
+    grid-area: side;
+    position: static;
+    height: auto;
+    width: auto;
+    margin: 0;
+    padding: 2rem 0;
+    flex-direction: column;
+  }
+  > footer {
+    grid-area: foot;
+    text-align: start;
+    margin: 0 0 2rem;
+  }
+
+  // The home page has no side column; favorites, when there are any, go under it.
+  &:has(> .center.rm-is-home) {
+    grid-template-areas:
+      "bar bar bar bar"
+      ". main main ."
+      ". side side ."
+      ". foot foot .";
+  }
+
+  @media all and (max-width: 1199px) {
+    grid-template-columns: 16px minmax(0, 1fr) 16px;
+    grid-template-areas:
+      "bar bar bar"
+      ". main ."
+      ". side ."
+      ". foot .";
+    grid-template-rows: auto;
+    column-gap: 0;
+    &:has(> .center.rm-is-home) {
+      grid-template-areas:
+        "bar bar bar"
+        ". main ."
+        ". side ."
+        ". foot .";
+    }
+  }
+}
+.rm-nav {
+  display: flex;
+  gap: 20px;
+  order: 2;
+}
+.rm-nav a {
+  color: var(--secondary);
+  font-weight: 500;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+}
+@media all and (max-width: 800px) {
+  .page > #quartz-body > .sidebar.left {
+    gap: 4px 14px;
+    padding: 8px 16px;
+    .page-title {
+      font-size: 1.2rem;
+    }
+    > .flex-component {
+      order: 4;
+      flex: 1 1 100%;
+      margin: 0;
+    }
+  }
+  .rm-nav {
+    margin-inline-start: auto;
+    gap: 14px;
+  }
+}
+
+// ---- cards ----
+.rm-card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 18px 20px;
+  margin: 0 0 12px;
+  > h2:first-child {
+    margin-top: 0;
+  }
+}
+article .rm-card > :last-child {
+  margin-bottom: 0;
+}
+article .rm-card > h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.rm-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 6px 18px;
+  box-sizing: border-box;
+  border: 2px solid var(--secondary);
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 700;
+}
+a.rm-btn.internal {
+  background: var(--secondary);
+  color: var(--on-primary);
+}
+a.rm-btn.internal:hover {
+  background: var(--tertiary);
+  border-color: var(--tertiary);
+  color: var(--on-primary);
+}
+a.rm-btn.rm-btn-quiet.internal {
+  background: var(--card);
+  color: var(--secondary);
+  font-weight: 500;
+}
+
+// ---- home ----
+.rm-home {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 40px 0 0;
+
+  .rm-side {
+    flex: 1 1 320px;
+    min-width: 0;
+  }
+  h1 {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 900;
+    line-height: 1.35;
+    margin: 0 0 12px;
+    text-align: start;
+  }
+  .rm-intro {
+    margin: 0 0 24px;
+    line-height: 1.9;
+  }
+  .rm-road {
+    flex: 999 1 460px;
+    min-width: 0;
+    border-radius: 20px;
+    padding: 28px;
+    scroll-margin-top: calc(var(--ps-cover, 6.5rem) + 0.5rem);
+  }
+  .rm-road h2 {
+    font-size: 1.1rem;
+    margin: 0 0 20px;
+  }
+  ul,
+  ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  a.internal {
+    background: none;
+    padding: 0;
+  }
+  a.rm-btn.internal {
+    background: var(--secondary);
+    padding: 6px 18px;
+  }
+  @media all and (max-width: 800px) {
+    padding-top: 20px;
+    gap: 20px;
+    .rm-road {
+      flex-basis: 100%;
+      padding: 18px;
+    }
+    .rm-side {
+      flex-basis: 100%;
+    }
+  }
+}
+.rm-progress {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 20px;
+}
+.rm-progress-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+.rm-progress-head span {
+  unicode-bidi: isolate;
+}
+.rm-bar {
+  height: 10px;
+  border-radius: 5px;
+  background: var(--lightgray);
+  margin: 10px 0 18px;
+  overflow: hidden;
+}
+.rm-bar-fill {
+  height: 100%;
+  background: var(--accent);
+}
+.rm-home ul.rm-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+}
+.rm-chips a {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 22px;
+  background: var(--card);
+  font-size: 0.9rem;
+}
+.rm-chips span {
+  unicode-bidi: isolate;
+}
+.rm-stations li {
+  display: flex;
+  gap: 16px;
+  position: relative;
+  padding-bottom: 22px;
+}
+.rm-stations li:last-child {
+  padding-bottom: 0;
+}
+// The line joining one station to the next.
+.rm-stations li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  inset-block: 40px 0;
+  inset-inline-start: 18px;
+  width: 4px;
+  background: var(--lightgray);
+}
+.rm-stations li.done:not(:last-child)::before {
+  background: var(--secondary);
+}
+.rm-dot {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 3px solid var(--ring);
+  font-weight: 700;
+}
+.rm-stations li.done .rm-dot {
+  background: var(--secondary);
+  border-color: var(--secondary);
+  color: var(--on-primary);
+}
+.rm-stations li.current .rm-dot {
+  border-color: var(--accent);
+}
+.rm-station-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+.rm-stations p {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: var(--darkgray);
+}
+.rm-topics {
+  flex: 1 1 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+  align-items: start;
+  scroll-margin-top: calc(var(--ps-cover, 6.5rem) + 0.5rem);
+}
+.rm-topics .rm-card {
+  margin: 0;
+  scroll-margin-top: calc(var(--ps-cover, 6.5rem) + 0.5rem);
+}
+.rm-topics h2 {
+  font-size: 1.15rem;
+  margin: 0 0 8px;
+}
+.rm-topics li {
+  padding: 3px 0;
+}
+
+// ---- topic page ----
+.rm-strip {
+  margin: 0 0 14px;
+}
+.rm-strip-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+.rm-strip-head a.internal {
+  background: none;
+  padding: 0;
+}
+.rm-pos {
+  unicode-bidi: isolate;
+  white-space: nowrap;
+}
+.rm-segments {
+  display: flex;
+  gap: 4px;
+}
+.rm-segments span {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--lightgray);
+}
+.rm-segments span.done {
+  background: var(--secondary);
+}
+.rm-segments span.here {
+  background: var(--accent);
+}
+.rm-summary h2 {
+  font-size: 0.95rem;
+  color: var(--secondary);
+  margin: 0 0 6px;
+}
+.rm-summary p {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.8;
+}
+.rm-pager {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+.rm-pager .rm-next {
+  flex: 1;
+}
+@media all and (max-width: 800px) {
+  .rm-pager {
+    position: sticky;
+    bottom: 0;
+    z-index: 25;
+    margin: 12px -16px 0;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: var(--card);
+    border-top: 1px solid var(--lightgray);
+  }
+  // The floating notes button would sit on the "next" button.
+  body:has(.rm-pager) .ps-fab {
+    bottom: 5.5rem;
+  }
+}
+
+// Backlinks listed every page twice, once per language.
+html[lang="en"] .backlinks li:has(> a[href$=".fa"]),
+html[lang="fa"] .backlinks li:has(> a:not([href$=".fa"])) {
+  display: none;
+}
+// Folder and tag listings did the same; their count included both languages, so it goes too.
+html[lang="en"] .page-listing li:has(a[href$=".fa"]),
+html[lang="fa"] .page-listing li:has(h3 a:not([href$=".fa"])),
+.page-listing > p {
+  display: none;
+}
+
+// Tags in a section list float away from their row ("#MeToo" in a text counts as a tag).
+.page-listing .tags {
+  display: none;
+}
+
+body[data-slug$="/index"] .article-title::first-letter {
+  text-transform: uppercase;
+}
+
+// The home page has no article, so the reader button there did nothing.
+body[data-slug="index"] .readermode,
+body[data-slug="index.fa"] .readermode {
+  display: none;
+}
+
+@media all and (max-width: 800px) {
+  .rm-strip {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 12px 16px;
+  }
+}
+
+.rm-intro,
+.rm-progress-head,
+.rm-stations p {
+  color: var(--muted);
+}
