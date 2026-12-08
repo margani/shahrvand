@@ -9,7 +9,7 @@ Classic political thinkers are the foundational philosophers whose ideas have sy
 
 ## Why it matters
 
-Contemporary political institutions are built upon concepts developed by classic thinkers. When citizens debate [separation of powers](../institutions/separation-of-powers), they draw on Montesquieu; when they invoke natural rights, they rely on John Locke; when they discuss the state's monopoly on force, they cite Thomas Hobbes; and when they critique the ethical purpose of governance, they return to Aristotle. Engaging with classic thinkers equips citizens with the intellectual tools to evaluate modern politics with philosophical clarity.
+Contemporary political institutions are built upon concepts developed by classic thinkers. When citizens debate [separation of powers](../institutions/separation-of-powers), they draw on Montesquieu; when they invoke natural rights, they rely on John Locke; when they argue that a sovereign power is needed to keep people safe, they echo Thomas Hobbes; and when they critique the ethical purpose of governance, they return to Aristotle. Engaging with classic thinkers equips citizens with the intellectual tools to evaluate modern politics with philosophical clarity.
 
 ## How it works
 

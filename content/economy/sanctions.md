@@ -34,16 +34,17 @@ Another debate surrounds extraterritoriality: many states view unilateral second
 ## Examples
 The international sanctions against apartheid South Africa in the 1970s and 1980s illustrate coercive success: multilateral arms embargoes, boycotts, and divestment campaigns imposed mounting costs on the white-minority government, aiding the democratic transition in 1994.
 
-Conversely, the comprehensive UN sanctions imposed on Iraq following the 1990 Gulf War had catastrophic humanitarian consequences. The near-total trade embargo caused hyperinflation, infrastructure collapse, and widespread malnutrition, prompting intense global ethical condemnation and driving the international shift toward "targeted" sanctions.
+Conversely, the comprehensive UN sanctions imposed on Iraq in August 1990, after its invasion of Kuwait, and kept in place after the 1991 Gulf War, had catastrophic humanitarian consequences. The near-total trade embargo caused hyperinflation, infrastructure collapse, and widespread malnutrition, prompting intense global ethical condemnation and driving the international shift toward "targeted" sanctions.
 
-In Iran, international and unilateral sanctions have profoundly shaped political economy and daily life for decades. Following the 1979 hostage crisis, the US imposed unilateral sanctions, which expanded in the late 2000s with UN Security Council resolutions over Iran's nuclear program. The 2015 Joint Comprehensive Plan of Action (JCPOA) granted temporary sanctions relief, but the unilateral US withdrawal in 2018 reimposed "maximum pressure" secondary sanctions, locking Iran out of global banking and oil markets. While the regime did not collapse, the resulting currency crash, triple-digit inflation for imported goods, and medicine shortages severely degraded middle-class livelihoods while enriching state-aligned shadow-economy cartels.
+In Iran, international and unilateral sanctions have profoundly shaped political economy and daily life for decades. Following the 1979 hostage crisis, the US imposed unilateral sanctions, which were joined from 2006 by UN Security Council resolutions over Iran's nuclear program. The 2015 Joint Comprehensive Plan of Action (JCPOA) granted temporary sanctions relief, but the unilateral US withdrawal in 2018 reimposed "maximum pressure" secondary sanctions, locking Iran out of global banking and oil markets. While the regime did not collapse, the resulting currency crash, sharp price rises for imported goods, and medicine shortages severely degraded middle-class livelihoods while enriching state-aligned shadow-economy cartels. In September 2025, after Britain, France, and Germany triggered the "snapback" mechanism, earlier UN sanctions were restored; Russia and China dispute the legality of that step.
 
 ## Sources
-- United Nations. *Charter of the United Nations: Chapter VII*. 1945. https://www.un.org/en/about-us/un-charter/chapter-7 (Accessed 24 November 2026).
+- United Nations. *Charter of the United Nations: Chapter VII*. 1945. https://www.un.org/en/about-us/un-charter/chapter-7 (Accessed 8 December 2026).
 - Hufbauer, Gary Clyde, et al. *Economic Sanctions Reconsidered*. 3rd ed. Washington, D.C.: Peterson Institute for International Economics, 2007.
-- Drezner, Daniel W. "The Sanctions Paradox: Economic Statecraft and the International System." *Cambridge University Press*, 1999.
+- Drezner, Daniel W. *The Sanctions Paradox: Economic Statecraft and International Relations*. Cambridge: Cambridge University Press, 1999.
 - Mulder, Nicholas. *The Economic Weapon: The Rise of Sanctions as a Tool of Modern War*. New Haven: Yale University Press, 2022.
-- Human Rights Watch. *"Maximum Pressure": US Economic Sanctions Harm Iranians' Right to Health*. New York: Human Rights Watch, 2019. https://www.hrw.org/report/2019/10/29/maximum-pressure/us-economic-sanctions-harm-iranians-right-health (Accessed 24 November 2026).
+- Human Rights Watch. *"Maximum Pressure": US Economic Sanctions Harm Iranians' Right to Health*. New York: Human Rights Watch, 2019. https://www.hrw.org/report/2019/10/29/maximum-pressure/us-economic-sanctions-harm-iranians-right-health (Accessed 8 December 2026).
+- UN News. "UN Security Council rejects bid to continue Iran sanctions relief." 19 September 2025. https://news.un.org/en/story/2025/09/1165891 (Accessed 8 December 2026).
 
 ## Further reading
 - Gordon, Joy. *Invisible War: The United States and the Iraq Sanctions*. Cambridge: Harvard University Press, 2010.

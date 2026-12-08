@@ -15,10 +15,10 @@ Managing religious diversity peacefully is a central challenge of governance. Wi
 
 ### Core constitutional models
 
-Comparative constitutional scholars distinguish several models of secular statecraft (Taylor, 2007; Bhargava, 1998):
+Comparative constitutional scholars distinguish several models of secular statecraft (Bhargava, 1998):
 
-- **Strict separation (The American model)**: codified in the First Amendment to the U.S. Constitution (1791), establishing a "wall of separation" between church and state. The government cannot establish an official religion, but individuals enjoy broad freedom to express their faith publicly.
-- **Assertive secularism (*Laïcité* in France)**: emerging from the 1905 law on the Separation of Churches and the State. It keeps the public sphere (especially public schools and state offices) strictly free from visible religious symbols, treating religion as a private matter.
+- **Strict separation (The American model)**: codified in the First Amendment to the U.S. Constitution (1791), which Thomas Jefferson in an 1802 letter described as building a "wall of separation" between church and state (Jefferson, 1802). The government cannot establish an official religion, but individuals enjoy broad freedom to express their faith publicly.
+- **Assertive secularism (*Laïcité* in France)**: emerging from the 1905 law on the Separation of Churches and the State. It seeks to keep state institutions free of religious influence and treats religion as a private matter; a 2004 law also bans pupils from wearing conspicuous religious symbols in public schools.
 - **Principled distance (The Indian model)**: the state does not enforce mutual exclusion but maintains "principled distance," intervening neutrally to reform oppressive practices (e.g., banning untouchability) while assisting religious communities equally (Bhargava, 1998).
 
 ### Institutional pillars
@@ -37,13 +37,14 @@ A modern secular democracy generally rests on three commitments:
 ## Examples
 
 - **France, 1905**: the law on the Separation of the Churches and the State ended official Catholic establishment, declaring that the republic neither recognizes nor subsidizes any religion.
-- **India, 1950**: the constitution crafted under B. R. Ambedkar established a secular republic in a multi-faith society, balancing religious freedom with state intervention to eliminate caste discrimination.
+- **India, 1950**: the constitution crafted under B. R. Ambedkar guaranteed religious freedom in a multi-faith society while allowing state intervention against caste discrimination; the word "secular" itself was added to the preamble by the 42nd Amendment in 1976.
 - **Iran**: modern Iranian history reflects continuous contestation over secularism. Reza Shah enforced secular modernization (curbing clerical courts and banning the veil in 1936). The 1979 Revolution replaced this with a theocratic republic (*velayat-e faqih*) where Islamic jurisprudence governs statutory law, provoking ongoing domestic debates over religious governance versus secular democracy.
 
 ## Sources
 
 - Holyoake, George Jacob. *English Secularism: A Confession of Belief*. Chicago: Open Court, 1896.
 - Taylor, Charles. *A Secular Age*. Cambridge, MA: Harvard University Press, 2007.
+- Jefferson, Thomas. Letter to the Danbury Baptist Association. 1 January 1802. https://www.loc.gov/loc/lcib/9806/danpre.html. Accessed 8 December 2026.
 - Bhargava, Rajeev, ed. *Secularism and Its Critics*. Oxford: Oxford University Press, 1998.
 - Asad, Talal. *Formations of the Secular: Christianity, Islam, Modernity*. Stanford: Stanford University Press, 2003.
 - United Nations. *International Covenant on Civil and Political Rights* (Article 18). 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.

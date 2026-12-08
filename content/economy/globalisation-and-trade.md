@@ -9,7 +9,7 @@ Globalisation and trade refers to the deepening interconnectedness and interdepe
 While cross-border trade has ancient antecedents, contemporary economic globalisation is structured by multilateral legal institutions, tariff reductions, supply chain containerization, and digital communications that enable the fragmentation of manufacturing across continents.
 
 ## Why it matters
-The expansion of global trade over the post-WWII era has dramatically restructured international politics and domestic economies. Globalisation enabled developing nations—most notably in East Asia—to integrate into global supply chains, lifting more than one billion people out of extreme poverty. International trade enhances consumer choice and lowers the prices of food, electronics, and manufactured goods worldwide.
+The expansion of global trade over the post-WWII era has dramatically restructured international politics and domestic economies. Globalisation enabled developing nations—most notably in East Asia—to integrate into global supply chains. The World Bank and the WTO reported in 2015 that about one billion people had been lifted out of poverty since 1990, and argued that trade had played an important part. International trade enhances consumer choice and lowers the prices of food, electronics, and manufactured goods worldwide.
 
 Concurrently, globalisation has destabilised domestic social contracts. The offshoring of industrial manufacturing dismantled working-class communities in advanced industrial democracies, generating deep economic grievance and feeding nationalist and protectionist political backlash. Global economic interdependence also creates systemic vulnerabilities, as seen in global financial contagion, critical supply chain dependencies, and geopolitical weaponisation of trade.
 
@@ -36,12 +36,14 @@ The creation of the General Agreement on Tariffs and Trade (GATT) in 1947 and it
 
 The political backlash against hyper-globalisation culminated in 2016 with the United Kingdom's vote to leave the European Union (Brexit) and the election of Donald Trump in the United States, who subsequently imposed sweeping tariffs on steel, aluminum, and hundreds of billions of dollars of Chinese imports, marking a shift toward aggressive economic nationalism and industrial reshoring.
 
-In Iran, integration into global trade has been constrained by ideology, state monopolisation, and comprehensive sanctions. Following the 1979 Revolution, the state pursued economic self-sufficiency (*khodkafaei*). However, Iran remains critically dependent on international markets for capital goods, industrial machinery, and consumer staples, financed by crude oil exports. Being excluded from the WTO and facing secondary financial sanctions, Iran has increasingly pivoted toward non-Western regional trade, entering long-term strategic arrangements with China and joining the Shanghai Cooperation Organisation (SCO) and BRICS.
+In Iran, integration into global trade has been constrained by ideology, state monopolisation, and comprehensive sanctions. Following the 1979 Revolution, the state pursued economic self-sufficiency (*khodkafaei*). However, Iran remains critically dependent on international markets for capital goods, industrial machinery, and consumer staples, financed by crude oil exports. Still outside WTO membership (its accession working party was set up in 2005 but the process has not been completed) and facing secondary financial sanctions, Iran has increasingly pivoted toward non-Western regional trade, entering long-term strategic arrangements with China and joining the Shanghai Cooperation Organisation (SCO) and BRICS.
 
 ## Sources
 - Ricardo, David. *On the Principles of Political Economy and Taxation*. London: John Murray, 1817.
 - Rodrik, Dani. *The Globalization Paradox: Democracy and the Future of the World Economy*. New York: W.W. Norton & Company, 2011.
-- World Trade Organization. *Understanding the WTO*. Geneva: WTO, 2021. https://www.wto.org/english/thewto_e/whatis_e/tif_e/understanding_e.doc (Accessed 24 November 2026).
+- World Trade Organization. *Understanding the WTO*. 3rd ed. Geneva: WTO, 2003, revised 2005. https://www.wto.org/english/thewto_e/whatis_e/tif_e/understanding_e.doc (Accessed 8 December 2026).
+- World Trade Organization. "Lower trade barriers, stronger global trading system can help end extreme poverty." 30 June 2015. https://www.wto.org/english/news_e/news15_e/igo_30jun15_e.htm (Accessed 8 December 2026).
+- World Trade Organization. "Accessions: Iran." https://www.wto.org/english/thewto_e/acc_e/a1_iran_e.htm (Accessed 8 December 2026).
 - Autor, David H., David Dorn, and Gordon H. Hanson. "The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade." *Annual Review of Economics*, Vol. 8, 2016, pp. 205–240. https://doi.org/10.1146/annurev-economics-080315-015041 (Accessed 24 November 2026).
 - Pesaran, Evaleila. *Iran's Struggle for Economic Independence: Reform and Counter-Reform in the Post-Revolutionary Era*. London: Routledge, 2011.
 

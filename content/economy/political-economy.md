@@ -32,11 +32,11 @@ In contrast, social democrats and Keynesians argue that unconstrained markets in
 From a Marxist and critical perspective, capitalist markets are rooted in class exploitation, where capital owners extract surplus value from wage labour. In this view, the state is not a neutral arbiter, but an instrument that enforces property rights and stabilizes the capitalist system.
 
 ## Examples
-The Great Depression of the 1930s sparked a profound transformation in political economy. The catastrophic collapse of unregulated financial markets led to the implementation of the New Deal in the United States and the widespread adoption of Keynesian economics across the West. Governments embraced deficit spending, established state-backed social security systems, and implemented stringent financial regulations (such as the Glass-Steagall Act of 1933) to stabilize capitalism through public management.
+The Great Depression of the 1930s sparked a profound transformation in political economy. The catastrophic collapse of lightly regulated financial markets led to the implementation of the New Deal in the United States and the widespread adoption of Keynesian economics across the West. Governments embraced deficit spending, established state-backed social security systems, and implemented stringent financial regulations (such as the Glass-Steagall Act of 1933) to stabilize capitalism through public management.
 
 In East Asia, the "Developmental State" model in post-war Japan, South Korea, and Taiwan demonstrated how state bureaucracy could actively guide market capitalism. Through state-directed credit, selective tariffs, and targeted investments in export-oriented industrialisation, these governments orchestrated rapid economic transformations while maintaining private corporate ownership.
 
-In Iran, political economy is characterized by a "petro-rentier" state model combined with extensive clerical and military patronage. Following the 1979 Revolution, major economic assets were placed under state-affiliated religious foundations (*bonyads*) and later transferred to corporate conglomerates owned by the Islamic Revolutionary Guard Corps (IRGC), creating a "semi-governmental" (خصولتی) sector. Iran's economy relies heavily on hydrocarbon rents distributed through untargeted consumer subsidies and patronage networks, insulating state rulers from popular tax-based accountability.
+In Iran, political economy is characterized by a "petro-rentier" state model combined with extensive clerical and military patronage. Following the 1979 Revolution, many major economic assets were placed under state-affiliated religious foundations (*bonyads*), and in later privatisations many state assets passed to firms linked to the Islamic Revolutionary Guard Corps (IRGC) and other public bodies, creating a "semi-governmental" (خصولتی) sector. Iran's economy relies heavily on hydrocarbon rents distributed through untargeted consumer subsidies and patronage networks, insulating state rulers from popular tax-based accountability.
 
 ## Sources
 - Smith, Adam. *The Wealth of Nations*. Edited by Edwin Cannan. New York: Modern Library, 1937 [1776].
@@ -44,7 +44,7 @@ In Iran, political economy is characterized by a "petro-rentier" state model com
 - Hayek, Friedrich A. *The Road to Serfdom*. Chicago: University of Chicago Press, 1944.
 - Keynes, John Maynard. *The General Theory of Employment, Interest and Money*. London: Macmillan, 1936.
 - Amuzegar, Jahangir. *The Dynamics of the Iranian Revolution: The Pahlavis' Triumph and Tragedy*. Albany: SUNY Press, 1991.
-- Harris, Kevan. *A Social Revolution: Politics and the Welfare State in Iran*. Oakland: University of California Press, 2017. https://doi.org/10.1525/luminos.38 (Accessed 24 November 2026).
+- Harris, Kevan. *A Social Revolution: Politics and the Welfare State in Iran*. Oakland: University of California Press, 2017. https://www.ucpress.edu/books/a-social-revolution/paper (Accessed 8 December 2026).
 
 ## Further reading
 - Acemoglu, Daron, and James A. Robinson. *Why Nations Fail: The Origins of Power, Prosperity, and Poverty*. New York: Crown Business, 2012.

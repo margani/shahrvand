@@ -40,9 +40,9 @@ In Iranian modern history, the 2015 Joint Comprehensive Plan of Action (JCPOA) s
 ## Sources
 - United Nations. *Vienna Convention on Diplomatic Relations*. Vienna: UN Treaty Series, Vol. 500, 1961. https://legal.un.org/ilc/texts/instruments/english/conventions/9_1_1961.pdf (Accessed 24 November 2026).
 - Kissinger, Henry. *Diplomacy*. New York: Simon & Schuster, 1994.
-- Nicolson, Harold. *Diplomacy*. Oxford: Oxford University Press, 1939.
+- Nicolson, Harold. *Diplomacy*. London: Thornton Butterworth, 1939.
 - Berridge, G.R. *Diplomacy: Theory and Practice*. 6th ed. London: Palgrave Macmillan, 2022.
-- Zarif, Mohammad Javad. "What We Learned From the Iran Deal." *The New York Times*, 2016. https://www.nytimes.com/ (Accessed 24 November 2026).
+- United Nations Security Council. *Resolution 2231 (2015)*. S/RES/2231, 20 July 2015. https://docs.un.org/en/S/RES/2231(2015) (Accessed 8 December 2026).
 
 ## Further reading
 - Morgenthau, Hans J. *Politics Among Nations*. New York: Alfred A. Knopf, 1948.

@@ -46,8 +46,8 @@ The rule of law is not merely "rule by law" — governments cannot satisfy it si
 
 ## Examples
 
-- **Magna Carta, 1215**: established early limits on monarchical authority, affirming that free men could not be imprisoned except by lawful judgment of peers.
-- **South Africa, 1996**: the post-apartheid [constitution](../institutions/constitutions) entrenched both civil liberties and justiciable socioeconomic rights; in *Government of the Republic of South Africa v. Grootboom* (2000), the Constitutional Court ordered the state to address emergency housing needs.
+- **Magna Carta, 1215**: established early limits on monarchical authority, affirming that free men could not be imprisoned except by the lawful judgment of their peers or by the law of the land.
+- **South Africa, 1996**: the post-apartheid [constitution](../institutions/constitutions) entrenched both civil liberties and justiciable socioeconomic rights; in *Government of the Republic of South Africa v. Grootboom* (2000), the Constitutional Court held that the state's housing programme was unreasonable because it made no provision for people in desperate need, and required the state to provide for them.
 - **Iran**: Articles 19 through 42 of the constitution outline rights including equality before the law and freedom from arbitrary detention, while establishing that all legislation must adhere to Islamic standards vetted by the Guardian Council. The reconciliation between domestic religious criteria and international covenant commitments remains an ongoing subject of domestic and international debate.
 
 ## Sources

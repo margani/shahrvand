@@ -16,8 +16,8 @@ Concurrently, social platforms pose severe risks to democratic cohesion. Algorit
 ## How it works
 The political dynamics of social media function across several structural layers:
 
-1. **Algorithmic Engagement**: Platforms maximize advertising revenues by keeping users engaged. Content that triggers moral outrage and partisan tribalism generates the highest interaction rates, ensuring its algorithmic amplification.
-2. **Echo Chambers and Filter Bubbles**: Users naturally connect with like-minded peers, while algorithms feed them content aligned with past clicks. This creates self-reinforcing informational bubbles where dissenting viewpoints are filtered out.
+1. **Algorithmic Engagement**: Platforms maximize advertising revenues by keeping users engaged. Content that triggers moral outrage and partisan tribalism tends to draw heavy interaction, which engagement-based ranking can then amplify.
+2. **Echo Chambers and Filter Bubbles**: Users naturally connect with like-minded peers, while algorithms feed them content aligned with past clicks. This can create self-reinforcing informational bubbles where dissenting viewpoints are filtered out, although researchers disagree about how strong the effect is.
 3. **Disintermediation**: Political leaders can communicate directly with millions of voters without being filtered or questioned by professional journalists, weakening traditional editorial accountability.
 4. **Decentralized Mobilization**: Hashtag activism and instant messaging groups allow rapid mobilization of protests without established bureaucratic structures, as seen in global uprisings.
 5. **Digital Authoritarianism and Surveillance**: Authoritarian regimes exploit digital footprints to track dissidents, infiltrate encrypted groups, and impose selective or total internet shutdowns during civic unrest.
@@ -34,14 +34,14 @@ The political power of social media was prominently demonstrated during the 2010
 
 In electoral politics, the Cambridge Analytica scandal during the 2016 US presidential election revealed how data harvested from tens of millions of Facebook users without explicit consent was used to build psychographic profiles for microtargeted political advertising, raising global alarms over digital election manipulation.
 
-In Iran, where domestic mass media is an absolute state monopoly, social media serves as the vital counter-public sphere. Platforms like Instagram, Telegram, and X provide the primary conduits for public debate and independent reporting. During the 2022 "Woman, Life, Freedom" protests, Iranian citizens used Twitter and Instagram to broadcast citizen-journalist footage of regime crackdowns to the global public, circumventing state narrative control despite severe internet blackouts and digital filtering.
+In Iran, where radio and television broadcasting is a state monopoly, social media serves as a vital counter-public sphere. Platforms like Instagram, Telegram, and X provide the primary conduits for public debate and independent reporting. During the 2022 "Woman, Life, Freedom" protests, Iranian citizens used Twitter and Instagram to broadcast citizen-journalist footage of regime crackdowns to the global public, circumventing state narrative control despite severe internet blackouts and digital filtering.
 
 ## Sources
 - Howard, Philip N., and Muzammil M. Hussain. *Democracy's Fourth Wave? Digital Media and the Arab Spring*. Oxford: Oxford University Press, 2013.
 - Zuboff, Shoshana. *The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power*. New York: PublicAffairs, 2019.
 - Cadwalladr, Carole, and Emma Graham-Harrison. "Revealed: 50 million Facebook profiles harvested for Cambridge Analytica in major data breach." *The Guardian*, 17 March 2018. https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election (Accessed 24 November 2026).
 - Pariser, Eli. *The Filter Bubble: What the Internet Is Hiding from You*. New York: Penguin Press, 2011.
-- Amnesty International. *Iran: "They Are Shooting to Kill": Preliminary Findings on the Unlawful Use of Force Against Protesters*. London: Amnesty International, 2022. https://www.amnesty.org/en/documents/mde13/6104/2022/en/ (Accessed 24 November 2026).
+- OONI, with partner organisations. "Technical multi-stakeholder report on Internet shutdowns: The case of Iran amid autumn 2022 protests." 29 November 2022. https://ooni.org/post/2022-iran-technical-multistakeholder-report/ (Accessed 8 December 2026).
 
 ## Further reading
 - Tufekci, Zeynep. *Twitter and Tear Gas: The Power and Fragility of Networked Protest*. New Haven: Yale University Press, 2017.

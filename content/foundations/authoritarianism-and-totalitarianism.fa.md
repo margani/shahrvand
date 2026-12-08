@@ -27,12 +27,12 @@ description: اقتدارگرایی آزادی‌های سیاسی را محدو
 ### شش ویژگی کارل فریدریش و برژینسکی
 
 کارل فریدریش و زبیگنیو برژینسکی (۱۹۵۶) شش رکن به هم‌پیوسته‌ی حکومت‌های تمامیت‌خواه کلاسیک را شناسایی کردند:
-۱. ایدئولوژی فراگیر که تمامی زوایای زندگی انسان را دربرمی‌گیرد.  
-۲. حزب توده‌ای واحد که معمولاً توسط یک پیشوا رهبری می‌شود.  
-۳. نظام وحشت و ترور پلیسی و کنترل روانی جامعه.  
-۴. انحصار کامل دولت بر ابزارهای ارتباط جمعی و رسانه‌ها.  
-۵. انحصار کامل بر نیروهای مسلح و ابزارهای نظامی.  
-۶. اقتصاد متمرکز برنامه‌ریزی‌شده که تماماً توسط دیوان‌سالاری دولتی هدایت می‌شود.
+1. ایدئولوژی فراگیر که تمامی زوایای زندگی انسان را دربرمی‌گیرد.  
+2. حزب توده‌ای واحد که معمولاً توسط یک پیشوا رهبری می‌شود.  
+3. نظام وحشت و ترور پلیسی و کنترل روانی جامعه.  
+4. انحصار کامل دولت بر ابزارهای ارتباط جمعی و رسانه‌ها.  
+5. انحصار کامل بر نیروهای مسلح و ابزارهای نظامی.  
+6. اقتصاد متمرکز برنامه‌ریزی‌شده که تماماً توسط دیوان‌سالاری دولتی هدایت می‌شود.
 
 ## نکات مورد مناقشه
 
@@ -49,7 +49,7 @@ description: اقتدارگرایی آزادی‌های سیاسی را محدو
 ## منابع
 
 - Linz, Juan J. *Totalitarian and Authoritarian Regimes*. Boulder: Lynne Rienner Publishers, 2000.
-- Arendt, Hannah. *The Origins of Totalitarianism*. New York: Harcourt, Brace & World, 1951.
+- Arendt, Hannah. *The Origins of Totalitarianism*. New York: Harcourt, Brace and Company, 1951.
 - Friedrich, Carl J., and Zbigniew K. Brzezinski. *Totalitarian Dictatorship and Autocracy*. Harvard University Press, 1956.
 - Levitsky, Steven, and Lucan A. Way. *Competitive Authoritarianism*. Cambridge University Press, 2010.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge University Press, 2008.

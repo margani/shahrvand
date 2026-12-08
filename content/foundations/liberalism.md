@@ -9,7 +9,7 @@ Liberalism is a foundational political tradition that places the individual and 
 
 ## Why it matters
 
-Liberal ideas underpin modern constitutional democracy, international human rights law (such as the Universal Declaration of Human Rights, 1948), and global market economies. Principles commonly taken for granted in contemporary democracies — freedom of speech, freedom of religion, trial by jury, representative government, and property rights — are direct contributions of the liberal philosophical tradition.
+Liberal ideas underpin modern constitutional democracy, international human rights law (such as the Universal Declaration of Human Rights, 1948), and global market economies. Principles commonly taken for granted in contemporary democracies — freedom of speech, freedom of religion, representative government, and property rights — owe much to the liberal philosophical tradition.
 
 ## How it works
 
@@ -38,7 +38,7 @@ Historically, liberalism bifurcated into two major streams regarding economic ju
 
 ## Examples
 
-- **England, 1689**: the Glorious Revolution and the enactment of the English Bill of Rights established parliamentary supremacy and constitutional constraints on monarchy, heavily influencing John Locke's *Two Treatises of Government*.
+- **England, 1689**: the Glorious Revolution and the enactment of the English Bill of Rights established parliamentary supremacy and constitutional constraints on monarchy. John Locke's *Two Treatises of Government*, largely drafted around 1680 during the Exclusion Crisis, was published in 1689 and presented in its preface as a justification of the new king's title.
 - **United States, 1776**: the Declaration of Independence incorporated Lockean liberal principles, asserting that all individuals possess inalienable rights to "life, liberty and the pursuit of happiness," and that governments derive their just powers from the consent of the governed.
 - **Iran, 1906**: the intellectuals and merchants of the Iranian Constitutional Revolution drew heavily on liberal constitutional concepts to establish the Majles and draft the first Fundamental Law, curbing absolute royal despotism (*estebdad*).
 

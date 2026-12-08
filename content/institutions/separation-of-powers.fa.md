@@ -49,14 +49,14 @@ description: تفکیک قوا حکومت را به شاخه‌های مجزا �
 
 - **ایالات متحده، ۱۷۸۷**: طراحی قانون اساسی بر پایه‌ی نظریه‌ی مونتسکیو در *روح‌القوانین* (۱۷۴۸) که هشدار می‌داد تجمیع قوای مقننه و مجریه آزادی را از میان می‌برد.
 - **ایران**: قانون اساسی تفکیک قوای سه‌گانه را به رسمیت می‌شناسد، اما جایگاه رهبری و شورای نگهبان ساختار ویژه‌ای از نظارت دینی ایجاد کرده که با الگوهای کلاسیک تفکیک قوا متفاوت است.
-- **بریتانیا**: تفکیک وظایف قضایی و قانون‌گذاری در گذشته محدود بود، اما قانون اصلاحات قانون اساسی ۲۰۰۵ با تأسیس دیوان عالی مستقل، تفکیک قوا را شفاف‌تر ساخت.
+- **بریتانیا**: تفکیک وظایف قضایی و قانون‌گذاری در گذشته محدود بود، اما قانون اصلاحات قانون اساسی ۲۰۰۵ با تأسیس دیوان عالی مستقل، تفکیک قوا را شفاف‌تر ساخت؛ این دیوان در ۲۰۰۹ آغاز به کار کرد.
 
 ## منابع
 
-- Montesquieu, Charles de Secondat. *The Spirit of the Laws*. 1748. Translated by Thomas Nugent. Available at Constitution Society, https://constitution.org/2-Authors/mont/sol.htm. Accessed 24 November 2026.
-- United States Constitution. 1788. National Archives. https://www.archives.gov/founding-docs/constitution. Accessed 24 November 2026.
-- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989. Accessed 24 November 2026.
-- Constitutional Reform Act 2005 (United Kingdom). https://www.legislation.gov.uk/ukpga/2005/4/contents. Accessed 24 November 2026.
+- Montesquieu, Charles de Secondat. *The Spirit of the Laws*. 1748. Translated by Thomas Nugent. Excerpts from books 6 and 11 in *The Founders' Constitution*, University of Chicago Press, https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html. Accessed 8 December 2026.
+- United States Constitution. 1788. National Archives. https://www.archives.gov/founding-docs/constitution. Accessed 8 December 2026.
+- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989. Accessed 8 December 2026.
+- Constitutional Reform Act 2005 (United Kingdom). https://www.legislation.gov.uk/ukpga/2005/4/contents. Accessed 8 December 2026.
 - Vile, M. J. C. *Constitutionalism and the Separation of Powers*. 2nd ed. Indianapolis: Liberty Fund, 1998.
 
 ## مطالعه‌ی بیشتر

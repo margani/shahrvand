@@ -32,7 +32,7 @@ description: احزاب سیاسی تشکل‌های سازمان‌یافته�
 ## نکات مورد مناقشه
 
 - **آیا احزاب مایه تفرقه هستند یا انسجام؟** برخی متفکران اولیه، مانند جورج واشنگتن در بیانیه‌ی وداع خود (۱۷۹۶)، احزاب یا جناح‌ها را عامل دشمنی و شکاف اجتماعی می‌دانستند. در مقابل، نظریه‌پردازان مدرن استدلال می‌کنند وجود احزاب پیامد طبیعی آزادی بیان و اجتماعات است و بستری مدنی برای حل مسالمت‌آمیز منازعات فراهم می‌آورد.
-- **کاهش وفاداری حزبی**: در بسیاری از دموکراسی‌های دیرپا، عضویت در احزاب سنتی و هویت حزبی رأی‌دهندگان در دهه‌های اخیر کاهش یافته است (Dalton and Wattenberg, 2002). برخی این روند را تضعیف همبستگی مدنی و برخی دیگر آن را نشانه‌ی استقلال و نگاه نقادانه‌تر شهروندان می‌دانند.
+- **کاهش وفاداری حزبی**: در بسیاری از دموکراسی‌های دیرپا، عضویت در احزاب سنتی و هویت حزبی رأی‌دهندگان در دهه‌های اخیر کاهش یافته است (Dalton and Wattenberg, 2000). برخی این روند را تضعیف همبستگی مدنی و برخی دیگر آن را نشانه‌ی استقلال و نگاه نقادانه‌تر شهروندان می‌دانند.
 - **مقررات دولتی و آزادی تشکل‌ها**: بر اساس ماده‌ی ۲۲ میثاق بین‌المللی حقوق مدنی و سیاسی (ICCPR؛ ۱۹۶۶)، آزادی تشکیل احزاب حق شهروندی است. گرچه دولت‌ها قوانین مالیاتی و انتخاباتی وضع می‌کنند، منتقدان هشدار می‌دهند ایجاد موانع دشوار برای ثبت احزاب یا ممنوع‌کردن آنها، اغلب ابزاری در دست حاکمان برای حذف رقبای سیاسی است.
 
 ## نمونه‌ها
@@ -43,8 +43,8 @@ description: احزاب سیاسی تشکل‌های سازمان‌یافته�
 
 ## منابع
 
-- Washington, George. *Farewell Address*. 1796. National Archives. https://www.archives.gov/milestone-documents/george-washingtons-farewell-address. Accessed 24 November 2026.
-- Dalton, Russell J., and Martin P. Wattenberg, eds. *Parties without Partisans: Political Change in Advanced Industrial Democracies*. Oxford: Oxford University Press, 2002.
+- Washington, George. *Farewell Address*. 1796. Avalon Project, Yale Law School. https://avalon.law.yale.edu/18th_century/washing.asp. Accessed 8 December 2026.
+- Dalton, Russell J., and Martin P. Wattenberg, eds. *Parties without Partisans: Political Change in Advanced Industrial Democracies*. Oxford: Oxford University Press, 2000.
 - United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - Ware, Alan. *Political Parties and Party Systems*. Oxford: Oxford University Press, 1996.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
@@ -52,5 +52,5 @@ description: احزاب سیاسی تشکل‌های سازمان‌یافته�
 ## مطالعه‌ی بیشتر
 
 - Ware, Alan. *Political Parties and Party Systems*. Oxford University Press, 1996 — درآمدی جامع بر کارکرد احزاب و نظام‌های حزبی.
-- Katz, Richard S., and Peter Mair. *How Parties Organize*. SAGE Publications, 1994 — بررسی شیوه‌های سازمان‌دهی احزاب سیاسی.
+- Katz, Richard S., and Peter Mair. *How Parties Organize: Change and Adaptation in Party Organizations in Western Democracies*. SAGE Publications, 1994 — بررسی شیوه‌های سازمان‌دهی احزاب سیاسی.
 - صفحه‌ی بعد: [انواع حزب‌ها و نظام‌های حزبی](party-systems).

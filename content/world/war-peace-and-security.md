@@ -4,7 +4,7 @@ description: How organised violence, international humanitarian law, collective 
 ---
 
 ## Definition
-War is sustained, organised armed conflict between sovereign states or between a state and organised non-state armed groups, carried out for political, territorial, or ideological objectives. As the nineteenth-century Prussian theorist Carl von Clausewitz famously observed, war is "a continuation of politics by other means."
+War is sustained, organised armed conflict between sovereign states or between a state and organised non-state armed groups, carried out for political, territorial, or ideological objectives. As the nineteenth-century Prussian theorist Carl von Clausewitz famously observed, war is "a continuation of policy by other means."
 
 Peace and security are distinct but linked concepts. Peace researcher Johan Galtung distinguished "negative peace" (the absence of direct armed violence) from "positive peace" (the presence of justice, equitable institutions, and nonviolent conflict resolution). Security traditionally meant military defence of borders and sovereignty, though modern frameworks also stress "human security"—protecting individuals from hunger, repression, disease, and violence.
 

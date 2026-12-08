@@ -52,10 +52,10 @@ Legitimacy is not permanent. Common paths to losing it include:
 - United Nations. *Universal Declaration of Human Rights*. 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights. Accessed 24 November 2026.
 - United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - Zhao, Dingxin. "The Mandate of Heaven and Performance Legitimation in Historical and Contemporary China." *American Behavioral Scientist* 53, no. 3 (2009): 416–433.
-- Beetham, David. *The Legitimation of Power*. 2nd ed. London: Red Globe Press, 2013.
+- Beetham, David. *The Legitimation of Power*. 2nd ed. London: Palgrave Macmillan, 2013.
 
 ## Further reading
 
-- Beetham, David. *The Legitimation of Power*. 2nd ed. Red Globe Press, 2013 — a systematic framework for analysing legitimacy across different political systems.
+- Beetham, David. *The Legitimation of Power*. 2nd ed. Palgrave Macmillan, 2013 — a systematic framework for analysing legitimacy across different political systems.
 - Weatherford, M. Stephen. "Measuring Political Legitimacy." *American Political Science Review* 86, no. 1 (1992): 149–166.
 - Previous page: [The state](the-state). Next in this path: [Constitutions](../institutions/constitutions).

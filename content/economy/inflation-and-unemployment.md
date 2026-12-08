@@ -34,14 +34,15 @@ The classic historical warning of hyperinflation occurred during the Weimar Repu
 
 In the United States, the stagflation of the late 1970s crippled the presidency of Jimmy Carter, facilitating the 1980 election of Ronald Reagan. Federal Reserve Chairman Paul Volcker dramatically raised the federal funds rate to 20% in 1981, inducing a painful recession with unemployment exceeding 10% in order to break inflationary expectations.
 
-In Iran, chronic high inflation (frequently exceeding 40% annually) and structural youth unemployment have shaped political instability for decades. Caused by high budget deficits financed by Central Bank money printing, structural banking imbalances, and compounded by international sanctions, persistent inflation has decimated the purchasing power of the middle and working classes. In November 2019, a sudden tripling of subsidized gasoline prices triggered nationwide protests, which were met with severe state violence, underscoring how volatile economic grievances ignite direct political confrontation.
+In Iran, chronic high inflation (frequently exceeding 40% annually) and structural youth unemployment have shaped political instability for decades. Caused by high budget deficits financed by Central Bank money printing, structural banking imbalances, and compounded by international sanctions, persistent inflation has decimated the purchasing power of the middle and working classes. In November 2019, a sudden petrol price rise (50% for the rationed quota, and three times the old price for purchases above it) triggered nationwide protests, which were met with severe state violence, underscoring how volatile economic grievances ignite direct political confrontation.
 
 ## Sources
 - Friedman, Milton. *The Counter-Revolution in Monetary Theory*. London: Institute of Economic Affairs, 1970.
 - Blinder, Alan S. *Central Banking in Theory and Practice*. Cambridge: MIT Press, 1998.
-- Central Bank of the Islamic Republic of Iran. *Economic Trends and Inflation Reports*. Tehran: CBI, 2023. https://www.cbi.ir/ (Accessed 24 November 2026).
-- Amnesty International. *Iran: Details of 321 Protesters Killed During November 2019 Protests*. London: Amnesty International, 2020. https://www.amnesty.org/en/documents/mde13/2308/2020/en/ (Accessed 24 November 2026).
-- Weber, Isabella M., and Evan Wasner. "Sellers' Inflation, Profits and Conflict: Why Can Large Firms Hike Prices in an Emergency?" *Review of Keynesian Economics*, Vol. 11, No. 2, 2023.
+- Central Bank of the Islamic Republic of Iran. *Economic Trends and Inflation Reports*. Tehran: CBI, 2023. https://www.cbi.ir/ (Accessed 8 December 2026).
+- Amnesty International. *Iran: Details of 321 deaths in crackdown on November 2019 protests*. London: Amnesty International, 2020. https://www.amnesty.org/en/documents/mde13/2308/2020/en/ (Accessed 8 December 2026).
+- Al Jazeera. "One killed as protests erupt after Iran hikes petrol prices." 16 November 2019. https://www.aljazeera.com/news/2019/11/protests-erupt-iran-hikes-petrol-prices-191116092855017.html (Accessed 8 December 2026).
+- Weber, Isabella M., and Evan Wasner. "Sellers' Inflation, Profits and Conflict: Why Can Large Firms Hike Prices in an Emergency?" *Review of Keynesian Economics*, Vol. 11, No. 2, 2023, pp. 183–213.
 
 ## Further reading
 - Ferguson, Niall. *The Cash Nexus: Money and Power in the Modern World, 1700–2000*. New York: Basic Books, 2001.

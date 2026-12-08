@@ -23,11 +23,11 @@ The judiciary fulfills three essential constitutional roles (Guarnieri and Peder
 
 ### Safeguards for judicial independence
 
-International legal instruments, such as the UN Basic Principles on the Independence of the Judiciary (1985), specify structural safeguards necessary to insulate judges:
+International legal instruments, such as the UN Basic Principles on the Independence of the Judiciary (1985), set out safeguards to protect judges. Commonly cited ones include:
 - **Security of tenure**: judges cannot be dismissed or demoted arbitrarily by political leaders before retirement, except through rigorous disciplinary procedures for gross misconduct.
-- **Financial autonomy**: judicial salaries and court budgets must be legally protected from executive retaliation or arbitrary reduction.
-- **Independent appointments**: transparent appointment procedures involving independent judicial councils or cross-party confirmation, preventing purely partisan court-packing.
-- **Immunity for official acts**: protection from civil lawsuits or criminal prosecution for decisions made in their judicial capacity.
+- **Financial autonomy**: judges' pay and conditions of service secured by law, and adequate resources for the courts.
+- **Independent appointments**: selection on integrity and ability, with safeguards against appointments for improper motives (some countries use judicial councils or cross-party confirmation, which the UN Principles do not require).
+- **Immunity for official acts**: personal immunity from civil suits for money damages over acts or omissions in their judicial functions.
 
 ## Contested points
 
@@ -46,11 +46,11 @@ International legal instruments, such as the UN Basic Principles on the Independ
 - United Nations. *Basic Principles on the Independence of the Judiciary*. 1985. https://www.ohchr.org/en/instruments-mechanisms/instruments/basic-principles-independence-judiciary. Accessed 24 November 2026.
 - Shapiro, Martin. *Courts: A Comparative and Political Analysis*. Chicago: University of Chicago Press, 1981.
 - Guarnieri, Carlo, and Patrizia Pederzoli. *The Power of Judges: A Comparative Study of Courts and Democracy*. Oxford: Oxford University Press, 2002.
-- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). Articles 156–174. https://www.constituteproject.org/constitution/Iran_1989. Accessed 24 November 2026.
+- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). Articles 156–174. https://www.constituteproject.org/constitution/Iran_1989. Accessed 8 December 2026.
 - Tamanaha, Brian Z. *On the Rule of Law: History, Politics, Theory*. Cambridge: Cambridge University Press, 2004.
 
 ## Further reading
 
 - Guarnieri, Carlo, and Patrizia Pederzoli. *The Power of Judges*. Oxford University Press, 2002 — comparative analysis of courts across democratic regimes.
-- Shetreet, Shimon, and Sophie Turenne. *Judges on Trial: A Study of the Appointment and Accountability of the English Judiciary*. Cambridge University Press, 2013.
+- Shetreet, Shimon, and Sophie Turenne. *Judges on Trial: The Independence and Accountability of the English Judiciary*. 2nd ed. Cambridge University Press, 2013.
 - Previous page: [Parliaments and legislatures](parliaments-and-legislatures).

@@ -18,7 +18,7 @@ Political scientists identify distinct pathways and structural phases of regime 
 
 1. **Structural Preconditions vs. Agency**: Early modernisation theories argued that economic development, urbanisation, and education automatically foster democracy. Later scholarship (such as Guillermo O'Donnell and Philippe Schmitter) emphasised elite choices, showing that transitions often begin when splits emerge between regime "hardliners" and "softliners."
 2. **Pacted Transitions**: In negotiated transitions, moderate opposition leaders and regime reformers bargain over exit guarantees—such as amnesty or power-sharing—in exchange for free elections and constitutional reform.
-3. **Mass Revolutions**: As analysed by Theda Skocpol, social revolutions typically arise when state fiscal or military crises coincide with widespread elite alienation and sustained popular mobilisation across urban workers, middle classes, or rural populations.
+3. **Mass Revolutions**: As analysed by Theda Skocpol, social revolutions typically arise when state fiscal or military crises coincide with widespread elite alienation and mass revolt from below, above all peasant uprisings.
 4. **Democratic Consolidation**: Winning a first free election does not complete democratisation. Consolidation requires civilian control over the military, an independent judiciary, respect for minority rights, and peaceful acceptance of electoral defeat by ruling parties.
 5. **Democratic Backsliding**: Conversely, democracies can erode gradually through "executive aggrandisement"—where elected leaders pack courts, harass independent media, and tilt electoral rules while preserving democratic facades.
 

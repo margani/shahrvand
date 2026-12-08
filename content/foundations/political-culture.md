@@ -5,7 +5,7 @@ description: Political culture refers to the shared beliefs, values, orientation
 
 ## Definition
 
-Political culture comprises the deeply rooted pattern of orientations, psychological values, beliefs, and emotional sentiments that members of a society hold toward their political system, its institutions, and their own role as political actors. Coined in its modern scientific sense by Gabriel Almond and Sidney Verba in *The Civic Culture* (1963), the concept explains that formal constitutional structures (such as parliaments, courts, and voting laws) do not operate in a vacuum; they function effectively only when supported by congruent societal attitudes toward authority, trust, tolerance, and civic participation.
+Political culture comprises the deeply rooted pattern of orientations, psychological values, beliefs, and emotional sentiments that members of a society hold toward their political system, its institutions, and their own role as political actors. Introduced into comparative politics by Gabriel Almond (1956) and brought to prominence by Almond and Sidney Verba in *The Civic Culture* (1963), the concept explains that formal constitutional structures (such as parliaments, courts, and voting laws) do not operate in a vacuum; they function effectively only when supported by congruent societal attitudes toward authority, trust, tolerance, and civic participation.
 
 ## Why it matters
 
@@ -31,7 +31,7 @@ In *Making Democracy Work* (1993), Robert Putnam demonstrated through twenty yea
 
 - **Culture as cause vs. consequence**: does a participatory political culture create stable democratic institutions, or do well-designed, fair institutions gradually generate a democratic civic culture? Institutionalist political scientists argue that people adapt their behavior to institutional incentives: fair courts create social trust, while corrupt courts breed cynicism. Modern political science views the relationship as reciprocal.
 - **Cultural determinism and stereotyping**: critics argue that political culture analyses risk degenerating into essentialist cultural stereotyping, such as claiming that certain religious or cultural traditions (e.g., Confucianism or Islam) are "inherently incompatible" with democracy. Scholars point out that societies are internally diverse and cultures evolve dynamically over time, as demonstrated by the democratization of Catholic Europe and East Asia.
-- **Culture wars and polarization**: in contemporary democracies, political culture is increasingly fragmented along partisan and cultural lines, where rival camps hold diametrically opposed orientations toward truth, scientific authority, electoral legitimacy, and national identity (Inglehart and Welzel, 2005).
+- **Culture wars and polarization**: in contemporary democracies, political culture is increasingly fragmented along partisan and cultural lines, where rival camps hold diametrically opposed orientations toward truth, scientific authority, electoral legitimacy, and national identity.
 
 ## Examples
 
@@ -42,6 +42,7 @@ In *Making Democracy Work* (1993), Robert Putnam demonstrated through twenty yea
 ## Sources
 
 - Almond, Gabriel A., and Sidney Verba. *The Civic Culture: Political Attitudes and Democracy in Five Nations*. Princeton: Princeton University Press, 1963.
+- Almond, Gabriel A. "Comparative Political Systems." *The Journal of Politics* 18, no. 3 (1956): 391–409. doi:10.2307/2127255.
 - Putnam, Robert D. *Making Democracy Work: Civic Traditions in Modern Italy*. Princeton: Princeton University Press, 1993.
 - Inglehart, Ronald, and Christian Welzel. *Modernization, Cultural Change, and Democracy: The Human Development Sequence*. Cambridge: Cambridge University Press, 2005.
 - Pye, Lucian W., and Sidney Verba, eds. *Political Culture and Political Development*. Princeton: Princeton University Press, 1965.

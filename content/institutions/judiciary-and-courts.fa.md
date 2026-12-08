@@ -23,11 +23,11 @@ description: دستگاه قضایی رکن تفسیر قوانین، حل‌و�
 
 ### تضمین‌های استقلال قضایی
 
-اسناد بین‌المللی حقوق بشر (مانند اصول اساسی استقلال قضایی سازمان ملل، ۱۹۸۵) سازوکارهایی را برای حفظ استقلال قضات ضروری می‌دانند:
+اسناد بین‌المللی حقوق بشر (مانند اصول اساسی استقلال قضایی سازمان ملل، ۱۹۸۵) تضمین‌هایی برای حفظ استقلال قضات برمی‌شمارند. موارد رایج عبارت‌اند از:
 - **امنیت شغلی**: ممنوعیت عزل، جابه‌جایی یا بازنشستگی اجباری قضات توسط سیاستمداران پیش از موعد قانونی، مگر به دلیل تخلفات شدید اثبات‌شده در مراجع انتظامی قضایی.
-- **استقلال مالی**: حمایت از حقوق، مزایا و بودجه‌ی دادگاه‌ها در برابر کاهش‌های تنبیهی از سوی قوه‌ی مجریه یا مجلس.
-- **انتصاب‌های شفاف و غیرجناحی**: گزینش قضات بر اساس شایستگی‌های علمی از طریق شوراهای عالی قضایی یا مراجع مستقل، برای جلوگیری از حزبی‌شدن دادگاه‌ها.
-- **مصونیت شغلی**: مصونیت قضات از پیگردهای قضایی یا شکایت‌های انتقام‌جویانه در خصوص آرای صادره در چارچوب وظایف.
+- **استقلال مالی**: تضمین قانونی حقوق و شرایط خدمت قضات و تأمین منابع کافی برای دادگاه‌ها.
+- **انتصاب‌های شفاف و غیرجناحی**: گزینش بر پایه‌ی درستکاری و توانایی، با تضمین در برابر انتصاب با انگیزه‌های نادرست (برخی کشورها شورای قضایی یا تأیید فراجناحی دارند که اصول سازمان ملل آن را الزامی نکرده است).
+- **مصونیت شغلی**: مصونیت شخصی قضات از دعاوی مدنی مطالبه‌ی خسارت مالی بابت فعل یا ترک فعل در انجام وظایف قضایی.
 
 ## نکات مورد مناقشه
 
@@ -46,11 +46,11 @@ description: دستگاه قضایی رکن تفسیر قوانین، حل‌و�
 - United Nations. *Basic Principles on the Independence of the Judiciary*. 1985. https://www.ohchr.org/en/instruments-mechanisms/instruments/basic-principles-independence-judiciary. Accessed 24 November 2026.
 - Shapiro, Martin. *Courts: A Comparative and Political Analysis*. Chicago: University of Chicago Press, 1981.
 - Guarnieri, Carlo, and Patrizia Pederzoli. *The Power of Judges: A Comparative Study of Courts and Democracy*. Oxford: Oxford University Press, 2002.
-- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). Articles 156–174. https://www.constituteproject.org/constitution/Iran_1989. Accessed 24 November 2026.
+- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). Articles 156–174. https://www.constituteproject.org/constitution/Iran_1989. Accessed 8 December 2026.
 - Tamanaha, Brian Z. *On the Rule of Law: History, Politics, Theory*. Cambridge: Cambridge University Press, 2004.
 
 ## مطالعه‌ی بیشتر
 
 - Guarnieri, Carlo, and Patrizia Pederzoli. *The Power of Judges*. Oxford University Press, 2002 — بررسی تطبیقی جایگاه دادگاه‌ها در نظام‌های دموکراتیک.
-- Shetreet, Shimon, and Sophie Turenne. *Judges on Trial*. Cambridge University Press, 2013 — مطالعه‌ی ساختار انتصاب و پاسخ‌گویی قضات.
+- Shetreet, Shimon, and Sophie Turenne. *Judges on Trial: The Independence and Accountability of the English Judiciary*. 2nd ed. Cambridge University Press, 2013 — مطالعه‌ی ساختار انتصاب و پاسخ‌گویی قضات.
 - صفحه‌ی قبل: [مجالس و نهادهای قانون‌گذاری](parliaments-and-legislatures).

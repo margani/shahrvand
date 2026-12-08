@@ -52,10 +52,10 @@ description: مشروعیت باوری است مبنی بر اینکه یک مر
 - United Nations. *Universal Declaration of Human Rights*. 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights. Accessed 24 November 2026.
 - United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - Zhao, Dingxin. "The Mandate of Heaven and Performance Legitimation in Historical and Contemporary China." *American Behavioral Scientist* 53, no. 3 (2009): 416–433.
-- Beetham, David. *The Legitimation of Power*. 2nd ed. London: Red Globe Press, 2013.
+- Beetham, David. *The Legitimation of Power*. 2nd ed. London: Palgrave Macmillan, 2013.
 
 ## مطالعه‌ی بیشتر
 
-- Beetham, David. *The Legitimation of Power*. 2nd ed. Red Globe Press, 2013 — چارچوبی نظام‌مند برای تحلیل مشروعیت در نظام‌های سیاسی گوناگون.
+- Beetham, David. *The Legitimation of Power*. 2nd ed. Palgrave Macmillan, 2013 — چارچوبی نظام‌مند برای تحلیل مشروعیت در نظام‌های سیاسی گوناگون.
 - Weatherford, M. Stephen. "Measuring Political Legitimacy." *American Political Science Review* 86, no. 1 (1992): 149–166.
 - صفحه‌ی قبل: [دولت](the-state). صفحه‌ی بعد در این مسیر: [قانون اساسی](../institutions/constitutions).

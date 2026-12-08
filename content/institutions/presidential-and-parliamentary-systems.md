@@ -19,14 +19,14 @@ Political scientists identify three decisive criteria that separate the two mode
 
 | Dimension | Presidential system | Parliamentary system |
 |---|---|---|
-| **Executive Selection** | Directly elected by the people (or electoral college); independent of the legislature | Chosen by the legislature from among its members (typically the leader of the majority party) |
-| **Tenure & Removal** | Fixed term of office; removed only via extraordinary impeachment for high crimes | Flexible tenure; removed at any time through a legislative vote of no confidence |
-| **Separation of Personnel** | Strict separation: cabinet secretaries cannot serve concurrently as members of Congress | Fusion of powers: ministers must be sitting members of parliament |
+| **Executive Selection** | Directly elected by the people (or electoral college); independent of the legislature | Chosen by or dependent on the legislature, usually from among its members (typically a party or coalition leader) |
+| **Tenure & Removal** | Fixed term of office; normally removable only through impeachment or a similar exceptional procedure | Flexible tenure; removed at any time through a legislative vote of no confidence |
+| **Separation of Personnel** | Separation: cabinet members usually may not sit in the legislature at the same time (as in the US) | Fusion of powers: ministers are often, and in some systems must be, members of parliament |
 | **Head of State vs. Government** | Fused in a single person (the President) | Divided between ceremonial Head of State (monarch or president) and executive Head of Government (prime minister) |
 
 ### The hybrid alternative: Semi-presidentialism
 
-Pioneered in France under the 1958 Fifth Republic Constitution, the semi-presidential model combines a directly elected president holding substantial constitutional powers (foreign policy, defense, emergency rule) with a prime minister and cabinet responsible to the parliamentary majority. When the president and the parliamentary majority belong to opposing parties, the system operates through a delicate power-sharing arrangement known as *cohabitation*.
+Best known from France's 1958 Fifth Republic (though Weimar Germany and Finland had earlier versions), the semi-presidential model combines a directly elected president holding substantial constitutional powers (foreign policy, defense, emergency rule) with a prime minister and cabinet responsible to the parliamentary majority. When the president and the parliamentary majority belong to opposing parties, the system operates through a delicate power-sharing arrangement known as *cohabitation*.
 
 ## Contested points
 

@@ -46,7 +46,7 @@ description: محافظه‌کاری فلسفه‌ای سیاسی است که ب
 - Burke, Edmund. *Reflections on the Revolution in France*. 1790. Edited by J. C. D. Clark. Stanford University Press, 2001.
 - Oakeshott, Michael. *Rationalism in Politics and Other Essays*. London: Methuen, 1962.
 - Scruton, Roger. *The Meaning of Conservatism*. 3rd ed. London: Palgrave Macmillan, 2001.
-- Kirk, Russell. *The Conservative Mind: From Burke to Eliot*. Washington, D.C.: Regnery Publishing, 1953.
+- Kirk, Russell. *The Conservative Mind: From Burke to Santayana*. Chicago: Henry Regnery, 1953.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge University Press, 2008.
 
 ## مطالعه‌ی بیشتر

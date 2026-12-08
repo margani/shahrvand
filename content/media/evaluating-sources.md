@@ -14,7 +14,7 @@ Democratic governance and informed civic participation depend on the public's ab
 For individuals, uncritical consumption leads to misguided civic actions, from voting based on falsehoods to spreading inflammatory claims. Institutional decision-makers—including judges, legislators, and civil servants—rely on rigorous source assessment to craft legislation and allocate public resources without succumbing to special-interest manipulation.
 
 ## How it works
-Media literacy educators commonly use structured frameworks to assess sources. One prominent methodology is lateral reading, developed by the Stanford History Education Group, which emphasizes leaving an unfamiliar website to check what independent sources say about it before reading its contents. Key evaluation criteria include:
+Media literacy educators commonly use structured frameworks to assess sources. One prominent methodology is lateral reading, described and studied by researchers at the Stanford History Education Group, which emphasizes leaving an unfamiliar website to check what independent sources say about it before reading its contents. Key evaluation criteria include:
 
 1. **Authority and Expertise**: Identifying author and publisher credentials, documented domain expertise, and institutional transparency.
 2. **Evidence and Sourcing**: Checking whether assertions are supported by primary documentation, named eyewitnesses, or empirical data rather than uncorroborated anonymous leaks.
@@ -32,18 +32,18 @@ Conversely, defenders of institutional standards contend that unverified informa
 Another debate concerns fact-checking organizations. Proponents view independent fact-checkers as vital arbiters of accuracy. Critics argue that fact-checkers can exhibit subtle bias in their selection of claims to verify, their framing of truth ratings, and their conflation of disputed policy interpretations with factual errors.
 
 ## Examples
-In the lead-up to the 2003 United States-led invasion of Iraq, major Western news outlets uncritically reported official intelligence leaks and unvetted defectors (such as "Curveball") alleging Iraqi weapons of mass destruction. Subsequent inquiries revealed intelligence manipulation and a failure of independent corroboration, leading to public reckonings at publications like *The New York Times* in 2004.
+In the lead-up to the 2003 United States-led invasion of Iraq, major Western news outlets uncritically reported official intelligence leaks and unvetted defectors alleging Iraqi weapons of mass destruction. Subsequent inquiries revealed intelligence manipulation and a failure of independent corroboration, and in 2004 *The New York Times* published an editors' note acknowledging that some of its coverage had not been as rigorous as it should have been.
 
-In the 2016 US presidential election, clickbait operators in Veles, North Macedonia, created hundreds of fabricated political websites mimicking legitimate news outlets to generate digital advertising revenue, demonstrating that professional-looking web design does not equate to credible sourcing.
+In the 2016 US presidential election, clickbait operators in Veles, North Macedonia, ran more than 100 political websites, many carrying fabricated or misleading stories and mimicking legitimate news outlets to generate digital advertising revenue, demonstrating that professional-looking web design does not equate to credible sourcing.
 
-In Iran, state broadcaster IRIB presents official narratives that human rights monitors regularly contest. Televised confessions of political detainees are broadcast as primary source evidence of espionage. International human rights bodies, such as Amnesty International and the UN Special Rapporteur on Iran, evaluate these broadcasts against independent testimony and forensic evidence, concluding that coerced confessions lack evidentiary value and constitute state propaganda.
+In Iran, state broadcaster IRIB presents official narratives that human rights monitors regularly contest. Televised confessions of political detainees have been broadcast as evidence of espionage and other offences. A 2020 report by FIDH and Justice for Iran counted forced confessions of at least 355 people broadcast by Iranian state media between 2009 and 2019. Checking such a broadcast against independent testimony shows why a statement made in detention is not, on its own, reliable evidence.
 
 ## Sources
-- Caulfield, Mike. *Web Literacy for Student Fact-Checkers*. Pressbooks, 2017. https://webliteracy.pressbooks.com/ (Accessed 24 November 2026).
-- Wineburg, Sam, and Sarah McGrew. "Lateral Reading and the Nature of Expertise." *Stanford History Education Group Working Paper*, No. 2017-A1, 2017. https://dx.doi.org/10.2139/ssrn.3044198 (Accessed 24 November 2026).
+- Caulfield, Mike. *Web Literacy for Student Fact-Checkers*. Pressbooks, 2017.
+- Wineburg, Sam, and Sarah McGrew. "Lateral Reading: Reading Less and Learning More When Evaluating Digital Information." *Stanford History Education Group Working Paper*, No. 2017-A1, 2017. doi:10.2139/ssrn.3048994.
 - The New York Times. "The Times and Iraq." *The New York Times*, 26 May 2004. https://www.nytimes.com/2004/05/26/world/from-the-editors-the-times-and-iraq.html (Accessed 24 November 2026).
-- Silverman, Craig, and Lawrence Alexander. "How Teens in the Balkans Are Duping Trump Supporters With Fake News." *BuzzFeed News*, 3 November 2016. https://www.buzzfeednews.com/article/craigsilverman/how-macedonian-teens-created-hundreds-of-fake-news-sites (Accessed 24 November 2026).
-- Amnesty International. *Flawed Reforms: Iran's New Code of Criminal Procedure*. London: Amnesty International, 2016. https://www.amnesty.org/en/documents/mde13/2708/2015/en/ (Accessed 24 November 2026).
+- Silverman, Craig, and Lawrence Alexander. "How Teens in the Balkans Are Duping Trump Supporters With Fake News." *BuzzFeed News*, 3 November 2016. https://www.buzzfeednews.com/article/craigsilverman/how-macedonia-became-a-global-hub-for-pro-trump-misinfo (Accessed 8 December 2026).
+- FIDH and Justice for Iran. *Orwellian State: The Islamic Republic of Iran's State Media as a Weapon of Mass Suppression*. June 2020. Summary: https://www.fidh.org/en/region/asia/iran/iran-new-report-demands-end-to-the-rampant-use-of-forced-confessions (Accessed 8 December 2026).
 
 ## Further reading
 - Wardle, Claire, and Hossein Derakhshan. *Information Disorder*. Council of Europe Report, 2017.

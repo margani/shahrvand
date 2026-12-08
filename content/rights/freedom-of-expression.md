@@ -5,7 +5,7 @@ description: Freedom of expression is the fundamental human right to seek, recei
 
 ## Definition
 
-Freedom of expression is the fundamental human right of every individual to hold opinions without interference and to seek, receive, and impart information and ideas of all kinds, regardless of frontiers, through any media of their choice. Codified in Article 19 of the Universal Declaration of Human Rights (UDHR, 1948) and the International Covenant on Civil and Political Rights (ICCPR, 1966), it encompasses spoken and written words, artistic creation, peaceful assembly, and digital communication on the internet (Mill, 1859; Barendt, 2005).
+Freedom of expression is the fundamental human right of every individual to hold opinions without interference and to seek, receive, and impart information and ideas of all kinds, regardless of frontiers, through any media of their choice. Codified in Article 19 of the Universal Declaration of Human Rights (UDHR, 1948) and the International Covenant on Civil and Political Rights (ICCPR, 1966), it encompasses spoken and written words, artistic creation, and digital communication on the internet (Mill, 1859; Barendt, 2005).
 
 ## Why it matters
 
@@ -26,11 +26,11 @@ Philosophers offer three foundational arguments defending free expression (Mill,
 Freedom of expression is not absolute. Under international law (ICCPR, Article 19(3)), states may restrict expression only if the measure satisfies a strict three-part cumulative test:
 1. **Legality**: the restriction must be explicitly provided by clear, accessible statutory law.
 2. **Legitimate aim**: it must protect one of five enumerated interests: the rights of others, national security, public order, public health, or public morals.
-3. **Necessity and proportionality**: it must be strictly necessary in a democratic society, using the least restrictive measure possible. Article 20 additionally mandates prohibitions on advocacy of national, racial, or religious hatred that constitutes incitement to discrimination, hostility, or violence.
+3. **Necessity and proportionality**: it must be strictly necessary, using the least restrictive measure possible. Article 20 additionally mandates prohibitions on advocacy of national, racial, or religious hatred that constitutes incitement to discrimination, hostility, or violence.
 
 ## Contested points
 
-- **Hate speech vs. Free speech**: democracies draw differing lines. In the United States, under *Brandenburg v. Ohio* (1969), inflammatory hate speech is protected unless it incites "imminent lawless action." In Europe, Canada, and South Africa, laws criminalize hate speech, Holocaust denial, and group defamation, prioritizing human dignity and minority protection over absolute speech rights.
+- **Hate speech vs. Free speech**: democracies draw differing lines. In the United States, under *Brandenburg v. Ohio* (1969), inflammatory hate speech is protected unless it incites "imminent lawless action." Many European states, Canada, and South Africa restrict hate speech by law, and some also criminalize Holocaust denial, prioritizing human dignity and minority protection over absolute speech rights.
 - **Disinformation and digital platforms**: the proliferation of digital misinformation and state propaganda has sparked intense debate. Critics argue online falsehoods erode democracy, while civil libertarians warn that granting governments power to define "fake news" inevitably leads to censorship of opposition.
 - **National security and whistleblowing**: the tension between state secrecy and publishing evidence of government illegality remains acute. Governments prosecute leakers under espionage statutes, while media advocates defend whistleblowing as an act of public accountability.
 
@@ -48,6 +48,8 @@ Freedom of expression is not absolute. Under international law (ICCPR, Article 1
 - United Nations. *International Covenant on Civil and Political Rights* (Articles 19 and 20). 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - UN Human Rights Committee. *General Comment No. 34: Article 19*. 2011. https://undocs.org/CCPR/C/GC/34. Accessed 24 November 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
+- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989 (Accessed 8 December 2026).
+- Freedom House. *Freedom on the Net 2025: Iran*. 2025. https://freedomhouse.org/country/iran/freedom-net/2025 (Accessed 8 December 2026).
 
 ## Further reading
 

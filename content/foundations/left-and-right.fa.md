@@ -29,8 +29,8 @@ description: چپ و راست استعاره‌های مکانی بنیادین�
 ### نمودارهای دوبُعدی سیاست
 
 امروزه دانشمندان علوم سیاسی مسائل سیاسی را در دو محور بررسی می‌کنند:
-۱. **محور اقتصادی**: بازتوزیع ثروت و خدمات دولتی (چپ) در برابر بازار آزاد، مالیات پایین و مقررات‌زدایی (راست).  
-۲. **محور اجتماعی-فرهنگی**: آزادی‌های مدنی و مدارای فرهنگی (آزادی‌خواهی) در برابر اقتدارگرایی، انضباط اجتماعی و حفظ سنت‌ها (سنت‌گرایی).
+1. **محور اقتصادی**: بازتوزیع ثروت و خدمات دولتی (چپ) در برابر بازار آزاد، مالیات پایین و مقررات‌زدایی (راست).  
+2. **محور اجتماعی-فرهنگی**: آزادی‌های مدنی و مدارای فرهنگی (آزادی‌خواهی) در برابر اقتدارگرایی، انضباط اجتماعی و حفظ سنت‌ها (سنت‌گرایی).
 
 ## نکات مورد مناقشه
 
@@ -46,14 +46,14 @@ description: چپ و راست استعاره‌های مکانی بنیادین�
 
 ## منابع
 
-- Bobbio, Norberto. *Left and Right: The Significance of a Political Distinction*. University of Chicago Press, 1996.
-- Lukes, Steven. "Epilogue: The Grand Dichotomy of the Twentieth Century." In *The Left-Right Dimension*. University of Chicago Press, 1996.
+- Bobbio, Norberto. *Left and Right: The Significance of a Political Distinction*. Polity Press, 1996.
+- Lukes, Steven. "Epilogue: The Grand Dichotomy of the Twentieth Century." In *The Cambridge History of Twentieth-Century Political Thought*, edited by Terence Ball and Richard Bellamy, 602–626. Cambridge University Press, 2003. https://doi.org/10.1017/chol9780521563543.030 (Accessed 8 December 2026).
 - Heywood, Andrew. *Political Ideologies: An Introduction*. 7th ed. London: Red Globe Press, 2021.
 - Kitschelt, Herbert. *The Transformation of European Social Democracy*. Cambridge University Press, 1994.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge University Press, 2008.
 
 ## مطالعه‌ی بیشتر
 
-- Bobbio, Norberto. *Left and Right*. University of Chicago Press, 1996 — شرح کلاسیک و دقیق تمایز فلسفی چپ و راست.
+- Bobbio, Norberto. *Left and Right*. Polity Press, 1996 — شرح کلاسیک و دقیق تمایز فلسفی چپ و راست.
 - Freeden, Michael. *Ideology: A Very Short Introduction*. Oxford University Press, 2003.
 - موضوعات مرتبط: [ایدئولوژی‌های سیاسی](political-ideologies)، [لیبرالیسم](liberalism)، [سوسیالیسم](socialism-and-social-democracy)، [محافظه‌کاری](conservatism).

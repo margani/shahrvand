@@ -31,7 +31,7 @@ description: پارلمان‌ها و مجالس قانون‌گذاری نها�
 ## نکات مورد مناقشه
 
 - **سلطه‌ی مجریه بر مقننه**: در بسیاری از نظام‌های پارلمانی، انضباط حزبی قوی سبب می‌شود که هیئت دولت عملاً اراده‌ی خود را به مجلس تحمیل کند و پارلمان به نهادی تشریفاتی تبدیل شود. کارشناسان همواره بر تقویت استقلال کمیسیون‌های تخصصی تأکید دارند.
-- **مشروعیت مجلس دوم**: جایگاه دموکراتیک مجالس علیا پیوسته مورد مناقشه است. در بریتانیا، مجلس اعیان هنوز ساختاری غیرانتخابی دارد. در آمریکا، اختصاص سهم برابر دو سناتور به هر ایالت فارغ از جمعیت (وایومینگ با جمعیتی اندک برابر با کالیفرنیای پرجمعیت)، بحث‌های جدی پیرامون برابری رأی شهروندان برانگیخته است.
+- **مشروعیت مجلس دوم**: جایگاه دموکراتیک مجالس علیا پیوسته مورد مناقشه است. در بریتانیا، مجلس اعیان همچنان غیرانتخابی است و عمدتاً از اشراف مادام‌العمر منصوب و شماری اسقف تشکیل می‌شود؛ «قانون مجلس اعیان (اشراف موروثی) ۲۰۲۶» در آوریل ۲۰۲۶ به کرسی‌های باقی‌مانده‌ی اشراف موروثی پایان داد. درخواست برای اصلاحات بیشتر ادامه دارد. در آمریکا، اختصاص سهم برابر دو سناتور به هر ایالت فارغ از جمعیت (وایومینگ با جمعیتی اندک برابر با کالیفرنیای پرجمعیت)، بحث‌های جدی پیرامون برابری رأی شهروندان برانگیخته است.
 - **نقش نماینده؛ وکیل یا کارگزار؟** ادموند برک (۱۷۷۴) استدلال کرد که نماینده بدهکار رأی‌دهندگان است نه فقط در حد تسلیم به خواسته‌های هیجانی روزمره، بلکه در به‌کارگیری خرد و وجدان خود (الگوی امین/تراستی). در مقابل، مدافعان نظریه‌ی «کارگزار» معتقدند نماینده باید دقیقاً نظرات موکلان حوزه‌ی انتخابیه‌ی خود را منعکس کند.
 
 ## نمونه‌ها
@@ -43,9 +43,9 @@ description: پارلمان‌ها و مجالس قانون‌گذاری نها�
 ## منابع
 
 - Norton, Philip, ed. *Legislatures*. Oxford: Oxford University Press, 1990.
-- Packenham, Robert A. "Legislatures and Political Development." In *Legislatures in Developmental Perspective*, 521–582. Durham: Duke University Press, 1970.
-- Burke, Edmund. *Speech to the Electors of Bristol*. 1774. Available at The University of Chicago Press, https://press-pubs.uchicago.edu/founders/documents/v1ch13s7.html. Accessed 24 November 2026.
-- Inter-Parliamentary Union (IPU). *Parliaments in a World of Change*. Geneva: IPU, 2020.
+- Packenham, Robert A. "Legislatures and Political Development." In *Legislatures in Developmental Perspective*. Durham: Duke University Press, 1970.
+- Burke, Edmund. *Speech to the Electors of Bristol*. 1774. Available at The University of Chicago Press, https://press-pubs.uchicago.edu/founders/documents/v1ch13s7.html. Accessed 8 December 2026.
+- House of Lords (Hereditary Peers) Act 2026 (United Kingdom). https://www.legislation.gov.uk/ukpga/2026/12/contents. Accessed 8 December 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge University Press, 2008.
 
 ## مطالعه‌ی بیشتر

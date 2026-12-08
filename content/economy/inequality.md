@@ -16,7 +16,7 @@ Severe inequality impedes intergenerational social mobility, restricts education
 ## How it works
 Economic inequality is driven and reproduced through multiple intersecting mechanisms:
 
-1. **Capital Accumulation vs. Economic Growth**: As economist Thomas Piketty demonstrated, when the rate of return on capital (r) systematically exceeds the overall economic growth rate (g), inherited wealth inevitably concentrates faster than wages rise.
+1. **Capital Accumulation vs. Economic Growth**: As economist Thomas Piketty demonstrated, when the rate of return on capital (r) systematically exceeds the overall economic growth rate (g), accumulated and inherited wealth tends to grow faster than wages and to become more concentrated.
 2. **Technological Change and Globalisation**: Skill-biased technological change increases wages for highly educated professionals while automating routine manufacturing and service jobs. Offshoring and trade competition have similarly suppressed manufacturing wages in advanced economies.
 3. **Labour Market Institutions**: The secular decline of trade union density, statutory minimum wages lagging behind inflation, and the proliferation of precarious gig-economy contracts have weakened worker bargaining leverage.
 4. **Tax and Transfer Policies**: The shift toward less progressive income tax codes, reductions in corporate tax rates, and the erosion or abolition of inheritance and wealth taxes have weakened the state's redistributive capacity.
@@ -32,15 +32,15 @@ Conversely, egalitarian philosophers and left-leaning economists argue that genu
 ## Examples
 The Gilded Age in late-19th-century America exemplified extreme inequality, where corporate monopolists (such as John D. Rockefeller and J.P. Morgan) accumulated unprecedented personal fortunes while urban factory workers lived in squalor. This disparity catalyzed the Progressive Era, leading to antitrust laws and the ratification of the Sixteenth Amendment in 1913, which established the federal income tax.
 
-In recent decades, the World Inequality Report has documented sharp increases in wealth concentration globally. In the United States, the share of total net wealth owned by the top 1% surged from roughly 23% in the late 1970s to over 32% by the 2020s, accompanied by wage stagnation for the bottom 50%.
+In recent decades, the World Inequality Report has documented sharp increases in wealth concentration globally. In the United States, the share of total net wealth owned by the top 1% rose from under a quarter in the 1970s to nearly 35% by 2020, accompanied by wage stagnation for the bottom 50%.
 
-In Iran, economic inequality has been aggravated by currency depreciation, chronic inflation, and rentier allocation. According to official data from the Statistical Centre of Iran, the Gini coefficient has consistently hovered near or above 0.40 over the past decade. The distribution of wealth reflects an acute cleavage between a politically connected economic elite (*aghazadehs*) benefiting from preferential exchange rates and import monopolies, and millions of working-class families pushed below the absolute poverty line, sparking repeated nationwide economic strikes and protests.
+In Iran, economic inequality has been aggravated by currency depreciation, chronic inflation, and rentier allocation. According to official data from the Statistical Centre of Iran, the Gini coefficient has ranged roughly between 0.36 and 0.41 over the past decade. The distribution of wealth reflects an acute cleavage between a politically connected economic elite (*aghazadehs*) benefiting from preferential exchange rates and import monopolies, and millions of working-class families pushed below the absolute poverty line, sparking repeated nationwide economic strikes and protests.
 
 ## Sources
 - Piketty, Thomas. *Capital in the Twenty-First Century*. Cambridge: Harvard University Press, 2014.
-- World Inequality Lab. *World Inequality Report 2022*. Cambridge: Harvard University Press, 2022. https://wir2022.wid.world/ (Accessed 24 November 2026).
+- Chancel, Lucas, Thomas Piketty, Emmanuel Saez, and Gabriel Zucman. *World Inequality Report 2022*. World Inequality Lab, 2021. https://wir2022.wid.world/ (Accessed 8 December 2026).
 - Stiglitz, Joseph E. *The Price of Inequality: How Today's Divided Society Endangers Our Future*. New York: W.W. Norton & Company, 2012.
-- Statistical Centre of Iran. *Household Expenditure and Income Survey: Gini Coefficient and Income Distribution*. Tehran: SCI, 2023. https://www.amar.org.ir/ (Accessed 24 November 2026).
+- Statistical Centre of Iran. *Household Expenditure and Income Survey: Gini Coefficient and Income Distribution*. Tehran: SCI, 2023.
 - Milanovic, Branko. *Global Inequality: A New Approach for the Age of Globalization*. Cambridge: Harvard University Press, 2016.
 
 ## Further reading

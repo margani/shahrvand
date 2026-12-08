@@ -34,9 +34,9 @@ Postmodern and postcolonial scholars also debate whether Enlightenment universal
 ## Examples
 The American Revolution (1775–1783) codified Enlightenment principles in the 1776 Declaration of Independence ("all men are created equal") and the 1787 US Constitution, creating a federal republic with checks and balances while leaving slavery intact until the Civil War.
 
-The French Revolution (1789) dismantled feudal privileges and issued the Declaration of the Rights of Man and of the Citizen, asserting that "men are born and remain free and equal in rights." Yet foreign war, economic crisis, and internal paranoia led to the Jacobin Terror, the execution of King Louis XVI, and eventually Napoleon Bonaparte's authoritarian empire—even as the Napoleonic Code spread legal equality across Europe.
+The French Revolution (1789) dismantled feudal privileges and issued the Declaration of the Rights of Man and of the Citizen, asserting that "men are born and remain free and equal in rights." Yet foreign war, economic crisis, and internal paranoia led to the Jacobin Terror, the execution of King Louis XVI, and eventually Napoleon Bonaparte's authoritarian empire—even as the Napoleonic Code spread legal equality among men across Europe.
 
-The Haitian Revolution (1791–1804), led by Toussaint Louverture and Jean-Jacques Dessalines, was the world's only successful slave-led revolution, abolishing slavery and defeating French imperial troops to establish the independent republic of Haiti in 1804.
+The Haitian Revolution (1791–1804), led by Toussaint Louverture and Jean-Jacques Dessalines, was the only slave revolt that produced an independent state, abolishing slavery and defeating French imperial troops establishing the independent state of Haiti in 1804.
 
 In Iran, Enlightenment texts reached reformist intellectuals in the late nineteenth century through translations and Caucasus newspapers, inspiring thinkers such as Mirza Malkam Khan and Akhundzadeh to advocate constitutional law (*qanun*) and limits on Qajar absolutism—culminating in the 1906 Constitutional Revolution.
 

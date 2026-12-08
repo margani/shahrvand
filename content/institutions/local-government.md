@@ -35,9 +35,9 @@ Political scientists and public administration scholars differentiate three dist
 
 ## Examples
 
-- **Switzerland**: the most decentralized democracy in the world; its 2,100+ communes (*Gemeinden*) possess extensive fiscal autonomy, collect local income taxes, grant Swiss citizenship, and hold regular direct-democracy town meetings and referendums.
+- **Switzerland**: one of the most decentralised democracies in the world; its 2,100+ communes (*Gemeinden*) possess extensive fiscal autonomy, collect local income taxes, take part in naturalising new citizens, and hold regular direct-democracy town meetings and referendums.
 - **United States**: over 19,000 municipalities and 3,000 counties manage zoning, school boards, and municipal police forces, resulting in distinct local ordinances and tax rates across city boundaries.
-- **Iran**: local governance is constitutionally structured around Islamic City and Village Councils (*Showra-ye Eslami-e Shahr va Roosta*), provided for under Chapter 7 of the Constitution (Articles 100–106). First formally implemented in nationwide elections in 1999 under President Mohammad Khatami, over 100,000 local councilors are elected every four years. While they select mayors and oversee municipal budgets, their authority is strictly administrative, subordinate to provincial governors (*ostandaran*) appointed by the central Ministry of Interior.
+- **Iran**: local governance is constitutionally structured around Islamic City and Village Councils (*Showra-ye Eslami-e Shahr va Roosta*), provided for under Chapter 7 of the Constitution (Articles 100–106). First formally implemented in nationwide elections in 1999 under President Mohammad Khatami, councillors are elected for four-year terms, although some terms have been extended. While they select mayors and oversee municipal budgets, their authority is local and limited by national law (Article 105). Governors appointed by the central government must abide by council decisions within the councils' jurisdiction (Article 103).
 
 ## Sources
 
@@ -45,7 +45,7 @@ Political scientists and public administration scholars differentiate three dist
 - Stoker, Gerry. "Governance as Theory: Five Propositions." *International Social Science Journal* 50, no. 155 (1998): 17–28.
 - Schneider, Aaron. "Decentralization: Conceptualization and Measurement." *Studies in Comparative International Development* 38, no. 3 (2003): 32–56.
 - Bardhan, Pranab, and Dilip Mookherjee, eds. *Decentralization and Local Governance in Developing Countries: A Comparative Perspective*. Cambridge, MA: MIT Press, 2006.
-- Constitution of the Islamic Republic of Iran. Articles 100–106. https://www.constituteproject.org/constitution/Iran_1989. Accessed 24 November 2026.
+- Constitution of the Islamic Republic of Iran. Articles 100–106. https://www.constituteproject.org/constitution/Iran_1989. Accessed 8 December 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 
 ## Further reading

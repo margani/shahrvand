@@ -31,7 +31,7 @@ Political scientists categorize legislative activities into five central functio
 ## Contested points
 
 - **Legislative dominance vs. Executive dominance**: in modern parliamentary systems, tight party discipline often enables the cabinet (executive) to dominate parliament, transforming the legislature into a reactive "rubber stamp" for government bills. Critics demand stronger independent legislative committee powers, while defenders argue strong executive leadership is essential for decisive governance.
-- **Upper chamber legitimacy**: the democratic credentials of upper houses are frequently contested. In the UK, the House of Lords remains largely unelected (appointed life peers and hereditary peers), drawing continuous calls for reform. In the US, the Senate gives equal representation to every state regardless of population (Wyoming has the same two senators as California), prompting debates over whether this violates political equality.
+- **Upper chamber legitimacy**: the democratic credentials of upper houses are frequently contested. In the UK, the House of Lords remains unelected, made up mainly of appointed life peers plus some bishops; the House of Lords (Hereditary Peers) Act 2026 ended the remaining hereditary peers' seats in April 2026. Calls for further reform continue. In the US, the Senate gives equal representation to every state regardless of population (Wyoming has the same two senators as California), prompting debates over whether this violates political equality.
 - **Representative role: Delegate vs. Trustee**: Edmund Burke famously argued that a representative owes voters their mature judgment and conscience (the *trustee* model), not just obedience to constituent impulses. Conversely, proponents of the *delegate* model argue that legislators must strictly vote according to the clear preferences of the citizens who elected them.
 
 ## Examples
@@ -43,9 +43,9 @@ Political scientists categorize legislative activities into five central functio
 ## Sources
 
 - Norton, Philip, ed. *Legislatures*. Oxford: Oxford University Press, 1990.
-- Packenham, Robert A. "Legislatures and Political Development." In *Legislatures in Developmental Perspective*, edited by Allan Kornberg and Lloyd D. Musolf, 521–582. Durham: Duke University Press, 1970.
-- Burke, Edmund. *Speech to the Electors of Bristol*. 1774. Available at The University of Chicago Press, https://press-pubs.uchicago.edu/founders/documents/v1ch13s7.html. Accessed 24 November 2026.
-- Inter-Parliamentary Union (IPU). *Parliaments in a World of Change*. Geneva: IPU, 2020.
+- Packenham, Robert A. "Legislatures and Political Development." In *Legislatures in Developmental Perspective*, edited by Allan Kornberg and Lloyd D. Musolf. Durham: Duke University Press, 1970.
+- Burke, Edmund. *Speech to the Electors of Bristol*. 1774. Available at The University of Chicago Press, https://press-pubs.uchicago.edu/founders/documents/v1ch13s7.html. Accessed 8 December 2026.
+- House of Lords (Hereditary Peers) Act 2026 (United Kingdom). https://www.legislation.gov.uk/ukpga/2026/12/contents. Accessed 8 December 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 
 ## Further reading

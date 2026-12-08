@@ -16,10 +16,10 @@ description: چگونگی ایجاد نهادهای بین‌دولتی و فر�
 ## چگونه کار می‌کند
 سازمان‌های منطقه‌ای در طیفی میان همکاری بین‌دولتی تا یکپارچگی فراملی عمل می‌کنند:
 
-۱. **همکاری بین‌دولتی (Intergovernmentalism)**: دولت‌های عضو حق وتو و حاکمیت کامل خود را حفظ می‌کنند و تصمیم‌ها با اجماع گرفته می‌شوند؛ مانند اتحادیهٔ کشورهای جنوب شرق آسیا (آسه‌آن) که بر «عدم مداخله در امور داخلی» تأکید دارد.
-۲. **مراحل یکپارچگی اقتصادی**: بلوک‌های اقتصادی از منطقهٔ تجارت آزاد (حذف تعرفه‌های داخلی) و اتحادیهٔ گمرکی (تعرفهٔ خارجی مشترک) تا بازار مشترک (آزادی حرکت سرمایه و نیروی کار) و اتحادیهٔ پولی (ارز مشترک مانند منطقهٔ یورو) پیشرفت می‌کنند.
-۳. **نهادهای فراملی (Supranationalism)**: در الگوی عمیق اتحادیهٔ اروپا، کشورها بخشی از اقتدار قانون‌گذاری و قضایی را به نهادهای مشترک—چون کمیسیون اروپا، پارلمان منتخب اروپا و دیوان دادگستری اتحادیهٔ اروپا—واگذار می‌کنند که آرای آن‌ها بر قوانین ملی اولویت دارد.
-۴. **امنیت جمعی و نظارت سیاسی**: سازمان‌هایی چون اتحادیهٔ آفریقا (AU) و سازمان کشورهای آمریکایی (OAS) منشورهای دموکراتیک تصویب کرده و عضویت دولت‌های برآمده از کودتا را تعلیق می‌کنند.
+1. **همکاری بین‌دولتی (Intergovernmentalism)**: دولت‌های عضو حق وتو و حاکمیت کامل خود را حفظ می‌کنند و تصمیم‌ها با اجماع گرفته می‌شوند؛ مانند اتحادیهٔ کشورهای جنوب شرق آسیا (آسه‌آن) که بر «عدم مداخله در امور داخلی» تأکید دارد.
+2. **مراحل یکپارچگی اقتصادی**: بلوک‌های اقتصادی از منطقهٔ تجارت آزاد (حذف تعرفه‌های داخلی) و اتحادیهٔ گمرکی (تعرفهٔ خارجی مشترک) تا بازار مشترک (آزادی حرکت سرمایه و نیروی کار) و اتحادیهٔ پولی (ارز مشترک مانند منطقهٔ یورو) پیشرفت می‌کنند.
+3. **نهادهای فراملی (Supranationalism)**: در الگوی عمیق اتحادیهٔ اروپا، کشورها بخشی از اقتدار قانون‌گذاری و قضایی را به نهادهای مشترک—چون کمیسیون اروپا، پارلمان منتخب اروپا و دیوان دادگستری اتحادیهٔ اروپا—واگذار می‌کنند که آرای آن‌ها بر قوانین ملی اولویت دارد.
+4. **امنیت جمعی و نظارت سیاسی**: سازمان‌هایی چون اتحادیهٔ آفریقا (AU) و سازمان کشورهای آمریکایی (OAS) منشورهای دموکراتیک تصویب کرده و می‌توانند عضویت دولت‌های برآمده از کودتا را تعلیق کنند؛ اتحادیهٔ آفریقا مأموریت‌های پشتیبانی صلح نیز اعزام می‌کند.
 
 ## نکات مورد مناقشه
 همگرایی منطقه‌ای پرسش‌های جدی دربارهٔ مشروعیت دموکراتیک و حاکمیت ملی برمی‌انگیزد.
@@ -36,8 +36,8 @@ description: چگونگی ایجاد نهادهای بین‌دولتی و فر�
 ایران مشارکتی گزینشی در سازمان‌های منطقه‌ای دارد که متأثر از رویکردهای ایدئولوژیک و تحریم‌های غرب بوده است. ایران از بنیان‌گذاران سازمان همکاری اقتصادی (اکو در ۱۹۸۵ همراه ترکیه و پاکستان) است و برای گسترش پیوندهای تجاری و دیپلماتیک خارج از مدار غرب، در سال ۲۰۲۳ عضو دائم سازمان همکاری شانگهای (SCO) و در ۲۰۲۴ عضو گروه بریکس شد.
 
 ## منابع
-- European Union. *Consolidated Version of the Treaty on European Union*. EUR-Lex, 2016. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12016M%0ATXT (Accessed 24 November 2026).
-- Association of Southeast Asian Nations. *The ASEAN Charter*. Jakarta: ASEAN Secretariat, 2007. https://asean.org/wp-content/uploads/2021/08/The-ASEAN-Charter.pdf (Accessed 24 November 2026).
+- European Union. *Consolidated Version of the Treaty on European Union*. EUR-Lex, 2016. https://eur-lex.europa.eu/eli/treaty/teu_2016/oj (Accessed 8 December 2026).
+- Association of Southeast Asian Nations. *The ASEAN Charter*. Jakarta: ASEAN Secretariat, 2007. https://asean.org/wp-content/uploads/images/archive/publications/ASEAN-Charter.pdf (Accessed 8 December 2026).
 - African Union. *Constitutive Act of the African Union*. Lomé, 2000. https://au.int/en/treaties/constitutive-act-african-union (Accessed 24 November 2026).
 - Acharya, Amitav. *Constructing a Security Community in Southeast Asia: ASEAN and the Problem of Regional Order*. 3rd ed. London: Routledge, 2014.
 - Hurrell, Andrew. "Regionalism in Theoretical Perspective." In *Regionalism in World Politics*, edited by Louise Fawcett and Andrew Hurrell. Oxford: Oxford University Press, 1995.

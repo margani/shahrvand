@@ -14,14 +14,15 @@ The UN is the foundational pillar of the modern multilateral rules-based interna
 Through specialized agencies like WHO, UNHCR, and WFP, the UN coordinates global humanitarian relief, poverty alleviation, and pandemic response, while codifying international legal norms on human rights and armed conflict.
 
 ## How it works
-The United Nations functions through six principal organs established by its Charter:
+The Charter establishes six principal organs. Five are active today (the sixth, the Trusteeship Council, suspended operations in 1994):
 
 1. **The General Assembly (UNGA)**: The main deliberative body, where all 193 member states have equal representation (one state, one vote). UNGA resolutions on peace and security are non-binding recommendations, but carry substantial moral and political weight.
 2. **The Security Council (UNSC)**: Charged with primary responsibility for maintaining international peace and security. It consists of 15 members: five permanent members (P5—the US, UK, France, Russia, and China) holding veto power, and ten non-permanent members elected for two-year terms. Under Chapter VII of the Charter, UNSC resolutions are legally binding on all members and can authorize economic sanctions, arms embargoes, or military force.
 3. **The Secretariat**: Headed by the Secretary-General, it carries out the administrative and operational work of the organization, directing peacekeeping missions and mediation efforts.
 4. **The International Court of Justice (ICJ)**: Based in The Hague, it adjudicates legal disputes submitted by states and issues advisory opinions on international legal questions.
 5. **The Economic and Social Council (ECOSOC)**: Coordinates economic, social, environmental, and humanitarian fields, overseeing specialized functional commissions.
-6. **Peacekeeping Operations**: Deployed with the consent of host nations to monitor ceasefires, protect civilians, and assist post-conflict reconstruction, traditionally guided by principles of consent, impartiality, and non-use of force except in self-defence.
+
+**Peacekeeping operations** are not a principal organ. They are deployed with the consent of host nations to monitor ceasefires, protect civilians, and assist post-conflict reconstruction, traditionally guided by principles of consent, impartiality, and non-use of force except in self-defence.
 
 ## Contested points
 The structural legitimacy and operational effectiveness of the United Nations are subjects of intense global contestation.
@@ -30,10 +31,10 @@ The most prominent criticism centres on the composition and veto power of the Se
 
 Conversely, defenders of the veto argue that it was precisely the veto power that kept the nuclear-armed superpowers within the UN framework throughout the Cold War, preventing the organization from collapsing as the League of Nations did in the 1930s.
 
-Another controversy involves the "Responsibility to Protect" (R2P) doctrine adopted in 2005. Proponents argue that states forfeit sovereignty if they commit atrocities against their own people, requiring international intervention; critics contend R2P is selectively weaponised by great powers for regime change.
+Another controversy involves the "Responsibility to Protect" (R2P) doctrine adopted in 2005. Proponents argue that sovereignty carries a duty to protect, so that when a state fails to protect its people from atrocities, the international community may act through the Security Council; critics contend R2P is selectively weaponised by great powers for regime change.
 
 ## Examples
-The Korean War (1950–1953) marked the UN's first collective military enforcement action. Taking advantage of a Soviet boycott of the Security Council, the Council passed Resolution 83 authorizing an international military coalition under US command to repel North Korea's invasion of South Korea.
+The Korean War (1950–1953) marked the UN's first collective military enforcement action. Taking advantage of a Soviet boycott of the Security Council, the Council recommended in Resolution 83 that members help South Korea repel North Korea's invasion, and in Resolution 84 placed their forces under a unified command led by the United States.
 
 In contrast, the catastrophic failures of UN peacekeeping in the 1990s—most tragically during the 1994 Rwandan Genocide and the 1995 Srebrenica Massacre in Bosnia—highlighted the limits of lightly armed peacekeepers operating under weak, ambiguous mandates without political support from great powers.
 
@@ -44,7 +45,8 @@ Iran was an original founding member in 1945. Following the 1979 Revolution, rel
 - Weiss, Thomas G., and Sam Daws, eds. *The Oxford Handbook on the United Nations*. 2nd ed. Oxford: Oxford University Press, 2018.
 - Kennedy, Paul. *The Parliament of Man: The Past, Present, and Future of the United Nations*. New York: Random House, 2006.
 - United Nations Security Council. *Resolution 598 (1987)*. S/RES/598, 20 July 1987.
-- United Nations Human Rights Council. *Report of the Independent International Fact-Finding Mission on Iran*. A/HRC/55/67, March 2024. https://www.ohchr.org/en/hr-bodies/hrc/ffm-iran (Accessed 24 November 2026).
+- United Nations Security Council. *Resolution 83 (1950)*, 27 June 1950, and *Resolution 84 (1950)*, 7 July 1950. https://documents.un.org/api/symbol/access?s=S/RES/84(1950)&l=en (Accessed 8 December 2026).
+- United Nations Human Rights Council. *Report of the Independent International Fact-Finding Mission on Iran*. A/HRC/55/67, 2 February 2024. https://documents.un.org/doc/undoc/gen/g24/008/67/pdf/g2400867.pdf (Accessed 8 December 2026).
 
 ## Further reading
 - Hanhimäki, Jussi M. *The United Nations: A Very Short Introduction*. 2nd ed. Oxford: Oxford University Press, 2015.

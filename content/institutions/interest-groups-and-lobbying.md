@@ -36,8 +36,8 @@ Interest groups deploy varied tactics across political institutions:
 
 ## Examples
 
-- **United States**: the most formalized and financially intensive lobbying arena in the world; organizations like the National Rifle Association (NRA), the American Israel Public Affairs Committee (AIPAC), and the pharmaceutical lobby (PhRMA) deploy hundreds of millions of dollars to shape congressional votes and campaign elections.
-- **European Union**: Brussels is home to over 12,000 registered interest groups seeking to influence European Commission directives and European Parliament regulations, subject to the EU Transparency Register.
+- **United States**: one of the most formalised and heavily funded lobbying arenas in the world; organizations like the National Rifle Association (NRA), the American Israel Public Affairs Committee (AIPAC), and the pharmaceutical lobby (PhRMA) spend large sums to influence legislation and elections.
+- **European Union**: about 17,000 organisations were listed in the EU Transparency Register in April 2026 (Transparency International EU, 2026), seeking to influence EU legislation and policy.
 - **Iran**: traditional commercial interest groups have historically exerted major political influence through the traditional Bazaar networks and guilds (*Asnaf*), whose strikes supported the 1906 Constitutional Revolution and the 1979 Islamic Revolution. In contemporary Iran, official trade unions are state-monitored (Workers' House / *Khaneh-ye Kargar*), while independent labor syndicates (such as the Vahed Bus Company union and Haft Tappeh sugar workers) operate without legal state recognition, facing persistent security scrutiny.
 
 ## Sources
@@ -47,6 +47,8 @@ Interest groups deploy varied tactics across political institutions:
 - Baumgartner, Frank R., and Beth L. Leech. *Basic Interests: The Importance of Groups in Politics and Political Science*. Princeton: Princeton University Press, 1998.
 - Salisbury, Robert H. "An Exchange Theory of Interest Groups." *Midwest Journal of Political Science* 13, no. 1 (1969): 1–32.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
+- Mills, C. Wright. *The Power Elite*. New York: Oxford University Press, 1956.
+- Transparency International EU. "Who really has the EU's ear? Introducing the new Integrity Watch EU lobbyists tool." 29 May 2026. https://transparency.eu/who-really-has-the-eus-ear-introducing-the-new-integrity-watch-eu-lobbyists-tool/. Accessed 8 December 2026.
 
 ## Further reading
 

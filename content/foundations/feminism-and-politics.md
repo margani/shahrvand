@@ -15,9 +15,9 @@ Feminism has fundamentally reshaped modern political life, expanding the very de
 
 ### The historical "waves" of feminism
 
-Historians commonly categorize the evolution of Western feminist thought into four overlapping waves (Freedman, 2002):
+Historians commonly categorize the evolution of Western feminist thought into four overlapping waves:
 
-- **First Wave (late 19th to early 20th century)**: focused primarily on legal and political rights, notably women's suffrage (the right to vote), property rights for married women, and access to education (Mary Wollstonecraft, Emmeline Pankhurst).
+- **First Wave (late 19th to early 20th century)**: focused primarily on legal and political rights, notably women's suffrage (the right to vote), property rights for married women, and access to education (Emmeline Pankhurst; Mary Wollstonecraft, writing in the 18th century, was an important forerunner).
 - **Second Wave (1960s–1980s)**: addressed systemic cultural and economic inequalities, famously summarized in the slogan "the personal is political" (Carol Hanisch). It scrutinized workplace discrimination, reproductive rights, domestic violence, and unequal distribution of domestic labor (Simone de Beauvoir, Betty Friedan).
 - **Third Wave (1990s–2000s)**: emphasized diversity, individual agency, and Kimberly Crenshaw's concept of *intersectionality* — the understanding that gender inequality intersects with race, class, sexuality, nationality, and disability to create interlocking systems of disadvantage (Crenshaw, 1989).
 - **Fourth Wave (2010s to present)**: characterized by digital activism (such as the global #MeToo movement), focusing on combating sexual harassment, systemic rape culture, and expanding transgender rights.
@@ -44,13 +44,13 @@ Historians commonly categorize the evolution of Western feminist thought into fo
 
 - Beauvoir, Simone de. *The Second Sex*. 1949. Translated by Constance Borde and Sheila Malovany-Chevallier. New York: Vintage Books, 2011.
 - Crenshaw, Kimberlé. "Demarginalizing the Intersection of Race and Sex: A Black Feminist Critique of Antidiscrimination Doctrine, Feminist Theory and Antiracist Politics." *University of Chicago Legal Forum* 1989, no. 1 (1989): 139–167.
-- Freedman, Jane. *Feminism*. Buckingham: Open University Press, 2002.
+- Freedman, Jane. *Feminism*. Buckingham: Open University Press, 2001.
 - Mohanty, Chandra Talpade. "Under Western Eyes: Feminist Scholarship and Colonial Discourses." *Feminist Review*, no. 30 (1988): 61–88.
 - United Nations. *Convention on the Elimination of All Forms of Discrimination Against Women* (CEDAW). 1979. https://www.un.org/womenwatch/daw/cedaw/. Accessed 24 November 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 
 ## Further reading
 
-- Freedman, Jane. *Feminism*. Open University Press, 2002 — accessible overview of feminist theory and history.
+- Freedman, Jane. *Feminism*. Open University Press, 2001 — accessible overview of feminist theory and history.
 - Butler, Judith. *Gender Trouble: Feminism and the Subversion of Identity*. Routledge, 1990.
 - Related topics: [Rights and the rule of law](../rights/rights-and-rule-of-law), [Civil society](civil-society).

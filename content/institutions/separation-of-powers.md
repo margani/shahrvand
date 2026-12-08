@@ -49,14 +49,14 @@ Dividing functions is reinforced by reciprocal checks:
 
 - **United States, 1787**: the U.S. Constitution established three distinct federal branches, influenced by Montesquieu's argument in *The Spirit of the Laws* (1748) that liberty cannot exist where legislative and executive powers unite.
 - **Iran**: the constitution establishes legislative, executive, and judicial branches, but places the Supreme Leader above all three with overriding authority. The Guardian Council vets legislation, creating an institutional distribution distinct from classical tripartite models.
-- **United Kingdom**: historically fused judicial and legislative powers in the House of Lords until the Constitutional Reform Act 2005 created an independent Supreme Court.
+- **United Kingdom**: historically fused judicial and legislative powers in the House of Lords until the Constitutional Reform Act 2005 created an independent Supreme Court, which opened in 2009.
 
 ## Sources
 
-- Montesquieu, Charles de Secondat. *The Spirit of the Laws*. 1748. Translated by Thomas Nugent. Available at Constitution Society, https://constitution.org/2-Authors/mont/sol.htm. Accessed 24 November 2026.
-- United States Constitution. 1788. National Archives. https://www.archives.gov/founding-docs/constitution. Accessed 24 November 2026.
-- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989. Accessed 24 November 2026.
-- Constitutional Reform Act 2005 (United Kingdom). https://www.legislation.gov.uk/ukpga/2005/4/contents. Accessed 24 November 2026.
+- Montesquieu, Charles de Secondat. *The Spirit of the Laws*. 1748. Translated by Thomas Nugent. Excerpts from books 6 and 11 in *The Founders' Constitution*, University of Chicago Press, https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html. Accessed 8 December 2026.
+- United States Constitution. 1788. National Archives. https://www.archives.gov/founding-docs/constitution. Accessed 8 December 2026.
+- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989. Accessed 8 December 2026.
+- Constitutional Reform Act 2005 (United Kingdom). https://www.legislation.gov.uk/ukpga/2005/4/contents. Accessed 8 December 2026.
 - Vile, M. J. C. *Constitutionalism and the Separation of Powers*. 2nd ed. Indianapolis: Liberty Fund, 1998.
 
 ## Further reading

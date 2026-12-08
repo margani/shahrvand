@@ -16,7 +16,7 @@ At the same time, examining ancient texts critically exposes their historical bl
 ## How it works
 Major ancient traditions approached political order through distinct moral and practical frameworks:
 
-1. **Classical Greek Philosophy**: Plato (*Republic*, c. 375 BCE) argued that justice requires a harmonious hierarchy governed by philosopher-kings educated in wisdom, doubting whether uneducated majorities could resist demagogues. Aristotle (*Politics*, c. 350 BCE) countered through empirical comparison of 158 city-state constitutions, classifying regimes by who rules (one, few, or many) and in whose interest (common good or self-interest), favouring a mixed "polity" anchored by a broad middle class.
+1. **Classical Greek Philosophy**: Plato (*Republic*, c. 375 BCE) argued that justice requires a harmonious hierarchy governed by philosopher-kings educated in wisdom, doubting whether uneducated majorities could resist demagogues. Aristotle (*Politics*, c. 350 BCE) countered by drawing on a comparison of many city-state constitutions (ancient tradition credits his school with collecting 158 of them), classifying regimes by who rules (one, few, or many) and in whose interest (common good or self-interest), favouring a mixed "polity" anchored by a broad middle class.
 2. **Roman Republicanism**: Thinkers such as Cicero (*De Re Publica*, 1st century BCE) defined the state as *res publica* (a public affair belonging to the people), championing mixed government, civic duty, and natural law binding rulers and citizens alike.
 3. **Ancient Chinese Thought**: During the Warring States period, Confucianism (Confucius and Mencius) argued that legitimate rule rests on moral virtue, filial piety, and benevolence (*ren*), whereas Legalism (Han Feizi) rejected moral persuasion in favour of strict, uniform statutory laws (*fa*), bureaucratic control, and harsh punishments to maintain state strength.
 4. **Ancient Indian Statecraft**: Kautilya's *Arthashastra* (compiled c. 3rd century BCE–3rd century CE) systematically analysed taxation, espionage, diplomacy (*mandala* theory of alliances), and sovereign survival.
@@ -40,7 +40,7 @@ In ancient Iran, Cyrus the Great's 539 BCE Cylinder following the conquest of Ba
 
 ## Sources
 - Aristotle. *Politics*. c. 350 BCE. Translated by Benjamin Jowett. MIT Internet Classics Archive. https://classics.mit.edu/Aristotle/politics.html (Accessed 24 November 2026).
-- Kraut, Richard. "Aristotle's Political Theory." *Stanford Encyclopedia of Philosophy*, 2022. https://plato.stanford.edu/entries/aristotle-politics/ (Accessed 24 November 2026).
+- Miller, Fred. "Aristotle's Political Theory." *Stanford Encyclopedia of Philosophy*, 2022. https://plato.stanford.edu/entries/aristotle-politics/ (Accessed 24 November 2026).
 - Brown, Eric. "Plato's Ethics and Politics in *The Republic*." *Stanford Encyclopedia of Philosophy*, 2017. https://plato.stanford.edu/entries/plato-ethics-politics/ (Accessed 24 November 2026).
 - British Museum. *The Cyrus Cylinder* (539 BCE). Museum Collection Record. https://www.britishmuseum.org/collection/object/W_1880-0617-1941 (Accessed 24 November 2026).
 - Pines, Yuri. *Envisioning Eternal Empire: Chinese Political Thought of the Warring States Era*. Honolulu: University of Hawai'i Press, 2009.

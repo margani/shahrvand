@@ -38,10 +38,12 @@ Iran is both a major refugee-hosting country and a country of emigration. For ov
 - United Nations Treaty Collection. *Convention relating to the Status of Refugees* (Geneva, 28 July 1951), status of ratification. https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-2&chapter=5&Temp=mtdsg2&clang=_en (Accessed 8 December 2026).
 - United Nations Treaty Collection. *Protocol relating to the Status of Refugees* (New York, 31 January 1967), status of ratification. https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-5&chapter=5&Temp=mtdsg2&clang=_en (Accessed 8 December 2026).
 - United Nations. *Universal Declaration of Human Rights* (Article 14). 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights (Accessed 8 December 2026).
-- UNHCR. *Over one million sea arrivals reach Europe in 2015*. 30 December 2015. https://webarchive.archive.unhcr.org/20160217204155mp_/http://www.unhcr.org/5683d0b56.html
+- UNHCR. *Over one million sea arrivals reach Europe in 2015*. 30 December 2015.
 - UNHCR. *Global Trends 2025*. UNHCR, June 2026.
-- UNHCR. *Mid-Year Trends 2025*. UNHCR, November 2025.
+- UNHCR. *Mid-Year Trends 2025*. UNHCR, November 2025. https://www.uno-fluechtlingshilfe.de/fileadmin/user_upload/mid-year-trends-report-2025.pdf (copy hosted by UNO-Fluechtlingshilfe; Accessed 8 December 2026).
 - UNHCR. *Iran–Afghanistan Returns Emergency Response*, update no. 33, as of 12 September 2026. https://www.ecoi.net/en/file/local/2145851/Iran-Afghanistan%20Returns%20Emergency%20Response%2033%20-%2012%20September%202026.pdf (Accessed 8 December 2026).
+- European Council. *EU-Turkey statement, 18 March 2016*. Press release 144/16 (copy hosted by Statewatch). https://www.statewatch.org/news/2016/march/eu-turkey-statement-18-3-16.pdf (Accessed 8 December 2026).
+- European Commission. *The European Union and Tunisia: political agreement on a comprehensive partnership package*. 16 July 2023. https://enlargement.ec.europa.eu/news/european-union-and-tunisia-political-agreement-comprehensive-partnership-package-2023-07-16_en (Accessed 8 December 2026).
 - Betts, Alexander, and Paul Collier. *Refuge: Rethinking Refugee Policy in a Changing World*. Oxford: Oxford University Press, 2017.
 - Miller, David. *Strangers in Our Midst: The Political Philosophy of Immigration*. Cambridge: Harvard University Press, 2016.
 

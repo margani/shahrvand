@@ -15,7 +15,7 @@ Privacy is the indispensable shield that makes individual autonomy, freedom of t
 
 ### Core dimensions of the right to privacy
 
-Constitutional jurisprudence and international human rights law divide privacy into four distinct domains (Westin, 1967; Bygrave, 2002):
+Privacy is often discussed under four overlapping headings:
 
 - **Physical and territorial privacy**: protection against arbitrary bodily searches and warrantless searches of homes and offices (e.g., Fourth Amendment to the U.S. Constitution).
 - **Communication privacy**: secrecy of postal mail, telephone calls, electronic messaging, and encrypted communications.
@@ -35,7 +35,7 @@ Constitutional jurisprudence and international human rights law divide privacy i
 
 ## Examples
 
-- **Stasi in East Germany (1950–1989)**: the Ministry for State Security established history's most pervasive domestic surveillance apparatus, employing over 90,000 officers and 170,000 citizen informants (*Inoffizielle Mitarbeiter*) to maintain secret files on one-third of the East German population.
+- **Stasi in East Germany (1950–1989)**: the Ministry for State Security built one of the most pervasive domestic surveillance apparatuses on record: by 1989 it had about 91,000 full-time staff and about 189,000 unofficial collaborators (*Inoffizielle Mitarbeiter*).
 - **European Union (GDPR, 2018)**: the General Data Protection Regulation established the world's most rigorous legal framework for informational privacy, giving citizens rights to access, correct, and delete personal data ("right to be forgotten") backed by massive regulatory fines.
 - **Iran**: digital surveillance and communication interception are institutionalized across state telecommunications. The government has developed a "National Information Network" (*Shabakeh-ye Melli-ye Ettela'at*), allowing central authorities to throttle or disconnect international internet access during protests, track citizen traffic on state-approved domestic messaging platforms, and monitor mobile geolocation through state telecom providers.
 
@@ -47,6 +47,9 @@ Constitutional jurisprudence and international human rights law divide privacy i
 - United Nations. *International Covenant on Civil and Political Rights* (Article 17). 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - UN General Assembly. Resolution 68/167: *The right to privacy in the digital age*. 2013. https://undocs.org/A/RES/68/167. Accessed 24 November 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
+- Bundesarchiv. *Hauptamtlicher Mitarbeiter* (MfS-Lexikon). https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/hauptamtlicher-mitarbeiter/ (Accessed 8 December 2026).
+- Bundesarchiv, Stasi Records Archive. *The Unofficial Collaborators of the MfS*. https://www.bundesarchiv.de/en/stasi-records-archive/education/what-was-the-state-security/the-unofficial-collaborators-of-the-mfs/ (Accessed 8 December 2026).
+- Freedom House. *Freedom on the Net 2025: Iran*. 2025. https://freedomhouse.org/country/iran/freedom-net/2025 (Accessed 8 December 2026).
 
 ## Further reading
 

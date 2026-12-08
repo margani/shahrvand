@@ -49,7 +49,7 @@ Political theorists Carl Friedrich and Zbigniew Brzezinski (1956) identified six
 ## Sources
 
 - Linz, Juan J. *Totalitarian and Authoritarian Regimes*. Boulder: Lynne Rienner Publishers, 2000.
-- Arendt, Hannah. *The Origins of Totalitarianism*. New York: Harcourt, Brace & World, 1951.
+- Arendt, Hannah. *The Origins of Totalitarianism*. New York: Harcourt, Brace and Company, 1951.
 - Friedrich, Carl J., and Zbigniew K. Brzezinski. *Totalitarian Dictatorship and Autocracy*. Cambridge, MA: Harvard University Press, 1956.
 - Levitsky, Steven, and Lucan A. Way. *Competitive Authoritarianism: Hybrid Regimes After the Cold War*. Cambridge: Cambridge University Press, 2010.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.

@@ -30,7 +30,7 @@ Defenders of the Islamic Republic's constitutional model argue that *velayat-e f
 Reformist and democratic critics contend that *velayat-e faqih* concentrates unaccountable, lifelong power in one office and reduces elections to tightly curated contests. Following sweeping disqualifications in the 2020 and 2024 parliamentary elections and the 2021 presidential race, critics argue the republican pillar has been hollowed out. Opposition currents seek constitutional transition toward a secular democracy or a constituent referendum, though remaining divided over tactics and state structure.
 
 ## Examples
-Friction between elected and appointed bodies has repeatedly shaped Iranian politics. Under President Mohammad Khatami (1997–2005), reformist bills expanding press freedom and curbing Guardian Council vetoes were systematically struck down.
+Friction between elected and appointed bodies has repeatedly shaped Iranian politics. Under President Mohammad Khatami (1997–2005), reformist bills expanding press freedom and curbing Guardian Council vetoes were blocked by the Guardian Council or other unelected authorities.
 
 In June 2009, disputed presidential results sparked the Green Movement protests, followed by crackdowns and house arrests of candidates Mir-Hossein Mousavi and Mehdi Karroubi.
 
@@ -38,11 +38,10 @@ More recently, the 2022–2023 "Woman, Life, Freedom" protests following Jina Ma
 
 ## Sources
 - Islamic Republic of Iran. *Constitution of the Islamic Republic of Iran* (1979, amended 1989). Constitute Project. https://www.constituteproject.org/constitution/Iran_1989 (Accessed 24 November 2026).
-- World Intellectual Property Organization. *Constitution of the Islamic Republic of Iran*. WIPO Lex. https://www.wipolex.wipo.int/en/legislation/details/11261 (Accessed 24 November 2026).
 - Arjomand, Saïd Amir. *After Khomeini: Iran Under His Successors*. Oxford: Oxford University Press, 2009.
 - Buchta, Wilfried. *Who Rules Iran? The Structure of Power in the Islamic Republic*. Washington, D.C.: Washington Institute for Near East Policy, 2000.
-- Freedom House. *Freedom in the World: Iran*. Washington, D.C.: Freedom House, 2024. https://freedomhouse.org/report/freedom-world (Accessed 24 November 2026).
-- Al Jazeera. "Iran names Ayatollah Khamenei's son as new leader after father's killing." *Al Jazeera*, 8 March 2026. https://www.aljazeera.com/news/2026/3/8/iran-names-ayatollah-khameneis-son-as-new-leader-after-fathers-killing (Accessed 24 November 2026).
+- Freedom House. *Freedom in the World 2025: Iran*. Washington, D.C.: Freedom House, 2025. https://freedomhouse.org/country/iran/freedom-world/2025 (Accessed 8 December 2026).
+- Al Jazeera. "Iran names Mojtaba Khamenei as new supreme leader after father’s killing." *Al Jazeera*, 8 March 2026. https://www.aljazeera.com/news/2026/3/8/iran-names-khameneis-son-as-new-supreme-leader-after-fathers-killing-2 (Accessed 8 December 2026).
 
 ## Further reading
 - Chehabi, Houchang E., and Juan J. Linz, eds. *Sultanistic Regimes*. Baltimore: Johns Hopkins University Press, 1998.

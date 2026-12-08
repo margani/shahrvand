@@ -32,7 +32,7 @@ Parties require formal structures to function: national committees, local branch
 ## Contested points
 
 - **Do parties divide or unite society?** Early constitutional thinkers, such as George Washington in his 1796 Farewell Address, viewed parties (or "factions") as divisive mechanisms that sow discord and undermine national unity. In contrast, modern political theorists argue that partisan organization is inevitable in a free society, providing peaceful, institutional channels to negotiate conflict.
-- **The decline of party loyalty**: in many established democracies, party membership and voter identification with traditional parties have fallen over recent decades (Dalton and Wattenberg, 2002). Some see this as an erosion of democratic cohesion, while others view it as a sign of more independent, critical citizens.
+- **The decline of party loyalty**: in many established democracies, party membership and voter identification with traditional parties have fallen over recent decades (Dalton and Wattenberg, 2000). Some see this as an erosion of democratic cohesion, while others view it as a sign of more independent, critical citizens.
 - **State regulation vs. freedom of association**: international law, including Article 22 of the International Covenant on Civil and Political Rights (ICCPR, 1966), protects the freedom of association. While states often regulate campaign spending or party registration, critics argue that excessive registration hurdles or party bans are frequently abused by incumbents to eliminate opposition.
 
 ## Examples
@@ -43,8 +43,8 @@ Parties require formal structures to function: national committees, local branch
 
 ## Sources
 
-- Washington, George. *Farewell Address*. 1796. Available at National Archives, https://www.archives.gov/milestone-documents/george-washingtons-farewell-address. Accessed 24 November 2026.
-- Dalton, Russell J., and Martin P. Wattenberg, eds. *Parties without Partisans: Political Change in Advanced Industrial Democracies*. Oxford: Oxford University Press, 2002.
+- Washington, George. *Farewell Address*. 1796. Available at the Avalon Project, Yale Law School, https://avalon.law.yale.edu/18th_century/washing.asp. Accessed 8 December 2026.
+- Dalton, Russell J., and Martin P. Wattenberg, eds. *Parties without Partisans: Political Change in Advanced Industrial Democracies*. Oxford: Oxford University Press, 2000.
 - United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - Ware, Alan. *Political Parties and Party Systems*. Oxford: Oxford University Press, 1996.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
@@ -52,5 +52,5 @@ Parties require formal structures to function: national committees, local branch
 ## Further reading
 
 - Ware, Alan. *Political Parties and Party Systems*. Oxford University Press, 1996 — a clear, comprehensive introduction to party politics.
-- Katz, Richard S., and Peter Mair. *How Parties Organize: Change and Adaptation in Western Democracies*. SAGE Publications, 1994.
+- Katz, Richard S., and Peter Mair. *How Parties Organize: Change and Adaptation in Party Organizations in Western Democracies*. SAGE Publications, 1994.
 - Next page: [Party systems and types of parties](party-systems).

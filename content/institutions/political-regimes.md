@@ -18,7 +18,7 @@ The type of political regime under which individuals live determines almost ever
 Political scientists broadly classify political systems into three major categories, alongside hybrid models (Linz, 2000; Dahl, 1971):
 
 - **Democratic regimes**: systems where rulers are chosen through competitive, free, and fair [elections](elections-and-voting-systems) with universal adult suffrage. Subdivided into:
-  - *Liberal democracies*: institutionalize not only elections, but also strong constitutional limits on executive power, independent judiciaries, and comprehensive protection of civil liberties (Dahl's *polyarchy*).
+  - *Liberal democracies*: institutionalize not only elections, but also strong constitutional limits on executive power, independent judiciaries, and comprehensive protection of civil liberties (overlapping with, though not identical to, Dahl's *polyarchy*).
   - *Electoral (illiberal) democracies*: conduct genuine electoral competition, but exhibit weak protections for civil liberties and rule-of-law norms (Zakaria, 1997).
 - **Authoritarian regimes**: systems characterized by limited political pluralism, the suppression of meaningful opposition, and leadership that exercises power with minimal institutional accountability. Unlike totalitarians, authoritarian rulers often tolerate limited economic or religious autonomy provided it does not challenge the regime's political monopoly (Linz, 2000).
 - **Totalitarian regimes**: an extreme form of non-democratic rule characterized by an all-encompassing official ideology, total state control over the economy, communication, and culture, and pervasive terror or surveillance through secret police and a single monopoly party (Arendt, 1951; Friedrich and Brzezinski, 1956).
@@ -44,6 +44,7 @@ Between pure democracy and closed dictatorship lies the widespread category of h
 - Linz, Juan J. *Totalitarian and Authoritarian Regimes*. Boulder: Lynne Rienner Publishers, 2000.
 - Dahl, Robert A. *Polyarchy: Participation and Opposition*. New Haven: Yale University Press, 1971.
 - Arendt, Hannah. *The Origins of Totalitarianism*. New York: Harcourt, Brace & World, 1951.
+- Friedrich, Carl J., and Zbigniew K. Brzezinski. *Totalitarian Dictatorship and Autocracy*. Cambridge, MA: Harvard University Press, 1956.
 - Levitsky, Steven, and Lucan A. Way. *Competitive Authoritarianism: Hybrid Regimes After the Cold War*. Cambridge: Cambridge University Press, 2010.
 - Levitsky, Steven, and Daniel Ziblatt. *How Democracies Die*. New York: Crown, 2018.
 - Zakaria, Fareed. "The Rise of Illiberal Democracy." *Foreign Affairs* 76, no. 6 (1997): 22–43.
