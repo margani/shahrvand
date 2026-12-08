@@ -1,6 +1,7 @@
 // Reader accounts: sign in with an emailed one-time code (/auth/*), then read marks, favorites,
-// highlights and notes are kept per reader through /api/* (D1). A visitor who never signs in sees the
-// plain site plus a "Sign in" link, and a build with no Worker (a local static server) behaves the same.
+// highlights and notes are kept per reader through /api/* (D1). A visitor who is not signed in keeps
+// read marks in this browser only (localStorage), so the path's progress works without an account;
+// a build with no Worker (a local static server) behaves the same.
 // Annotations are anchored by quote + surrounding text rather than offsets so they survive edits.
 (function () {
   var state = null // { read:Set, favorites:Set, email }
@@ -57,8 +58,8 @@
   function decorate() {
     if (!state) return
     // Explorer file links carry no data-slug, only an href like /kubernetes/containers.
-    document.querySelectorAll("a[data-slug], .explorer a.nav-file-title").forEach(function (a) {
-      var s = topic(a.getAttribute("data-slug") || decodeURIComponent(a.getAttribute("href") || "").replace(/^\//, ""))
+    document.querySelectorAll("a[data-slug]").forEach(function (a) {
+      var s = topic(a.getAttribute("data-slug"))
       a.classList.toggle("ps-read", state.read.has(s))
       a.classList.toggle("ps-fav", state.favorites.has(s))
     })
@@ -69,13 +70,63 @@
     pending = setTimeout(function () { pending = null; decorate() }, 60)
   }).observe(document.body, { childList: true, subtree: true })
 
+  // ---- progress along the learning path (components/roadmap.tsx) ----
+  var LOCAL = "shahrvand.read"
+  function localRead() {
+    try { return new Set(JSON.parse(localStorage.getItem(LOCAL) || "[]")) } catch (e) { return new Set() }
+  }
+  function readSet() { return state ? state.read : localRead() }
+  function setRead(s, value) {
+    var set = readSet()
+    if (set.has(s) === value) return
+    if (value) set.add(s); else set.delete(s)
+    if (!state) {
+      try { localStorage.setItem(LOCAL, JSON.stringify(Array.from(set))) } catch (e) {}
+      paintProgress(); paintBar()
+      return
+    }
+    paintProgress(); paintBar(); decorate()
+    api("PUT", "/api/read", { slug: s, value: value }).catch(function () {
+      if (value) set.delete(s); else set.add(s)
+      paintProgress(); paintBar(); decorate()
+    })
+  }
+  function paintProgress() {
+    var set = readSet()
+    document.querySelectorAll(".rm-segments span").forEach(function (x) {
+      x.classList.toggle("done", set.has(x.getAttribute("data-step")))
+    })
+    var steps = Array.from(document.querySelectorAll(".rm-stations li"))
+    if (!steps.length) return
+    var fa = /\.fa$/.test(document.body.dataset.slug || "")
+    var n = function (v) { return fa ? v.toLocaleString("fa-IR") : String(v) }
+    var done = 0, next = null
+    steps.forEach(function (li) {
+      var is = set.has(li.getAttribute("data-step"))
+      li.classList.toggle("done", is)
+      if (is) done++; else if (!next) next = li
+    })
+    steps.forEach(function (li) { li.classList.toggle("current", li === next) })
+    document.querySelector(".rm-count").textContent = n(done) + (fa ? " از " : " of ") + n(steps.length)
+    document.querySelector(".rm-bar-fill").style.width = (100 * done) / steps.length + "%"
+    var target = next || steps[0], a = document.querySelector(".rm-continue"), link = target.querySelector("a")
+    var verb = !next ? (fa ? "دوباره: " : "Again: ") : done ? (fa ? "ادامه: " : "Continue: ") : fa ? "شروع: " : "Start: "
+    a.textContent = verb + target.getAttribute("data-title")
+    a.setAttribute("href", link.getAttribute("href"))
+    a.setAttribute("data-slug", link.getAttribute("data-slug"))
+  }
+  // "Read it, next" marks the page being left. Capture, so it runs before the router swaps the page.
+  document.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest("a[data-ps-done]")) setRead(topic(slug()), true)
+  }, true)
+
   // ---- toolbar: mark as read, favorite ----
-  function toggle(kind, s, btn) {
-    var set = kind === "read" ? state.read : state.favorites
+  function toggleFavorite(s, btn) {
+    var set = state.favorites
     var next = !set.has(s)
     if (next) set.add(s); else set.delete(s)
     paintBar(); decorate(); renderFavorites()
-    api("PUT", kind === "read" ? "/api/read" : "/api/favorite", { slug: s, value: next }).catch(function () {
+    api("PUT", "/api/favorite", { slug: s, value: next }).catch(function () {
       if (next) set.delete(s); else set.add(s)
       paintBar(); decorate(); renderFavorites()
       btn.title = T("Could not save. Are you signed in?")
@@ -85,12 +136,18 @@
     var bar = document.getElementById("ps-bar"); if (!bar) return
     var s = topic(slug())
     var r = bar.querySelector(".ps-read-btn"), f = bar.querySelector(".ps-fav-btn")
-    var isRead = state.read.has(s), isFav = state.favorites.has(s)
-    r.classList.toggle("on", isRead); f.classList.toggle("on", isFav)
-    r.innerHTML = ICON_READ; f.innerHTML = ICON_STAR
-    r.title = r.ariaLabel = T(isRead ? "Read (click to unmark)" : "Mark as read")
-    f.title = f.ariaLabel = T(isFav ? "Favorite (click to remove)" : "Add to favorites")
-    r.setAttribute("aria-pressed", state.read.has(s)); f.setAttribute("aria-pressed", state.favorites.has(s))
+    if (r) {
+      var isRead = readSet().has(s)
+      r.classList.toggle("on", isRead); r.innerHTML = ICON_READ
+      r.title = r.ariaLabel = T(isRead ? "Read (click to unmark)" : "Mark as read")
+      r.setAttribute("aria-pressed", isRead)
+    }
+    if (f) {
+      var isFav = state.favorites.has(s)
+      f.classList.toggle("on", isFav); f.innerHTML = ICON_STAR
+      f.title = f.ariaLabel = T(isFav ? "Favorite (click to remove)" : "Add to favorites")
+      f.setAttribute("aria-pressed", isFav)
+    }
   }
   var ICON_READER = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5C5.5 4.5 9 4.5 12 6.5c3-2 6.5-2 9-1V19c-2.5-1-6-1-9 1-3-2-6.5-2-9-1z"/><path d="M12 6.5V20"/></svg>'
   function renderBar() {
@@ -100,17 +157,17 @@
     var bar = el("div", "ps-bar"); bar.id = "ps-bar"
     var r = el("button", "ps-btn ps-read-btn"); r.type = "button"
     var f = el("button", "ps-btn ps-fav-btn"); f.type = "button"
-    r.addEventListener("click", function () { toggle("read", topic(s), r) })
-    f.addEventListener("click", function () { toggle("favorite", topic(s), f) })
+    r.addEventListener("click", function () { setRead(topic(s), !readSet().has(topic(s))) })
+    f.addEventListener("click", function () { toggleFavorite(topic(s), f) })
     var rd = el("button", "ps-btn ps-reader-btn"); rd.type = "button"; rd.innerHTML = ICON_READER
     rd.title = rd.ariaLabel = T("Reader mode (full screen, no distractions)")
     rd.addEventListener("click", function () { if (window.psReader) window.psReader.toggle() })
-    bar.appendChild(rd); if (state) { bar.appendChild(r); bar.appendChild(f) }
+    bar.appendChild(rd); bar.appendChild(r); if (state) bar.appendChild(f)
     // Into the header grid so the buttons share the title row; the article body is a separate
     // element, so fall back to it only if the title is missing.
     var title = document.querySelector(".article-title"), host = title && title.parentElement
     if (host) host.appendChild(bar); else art.insertBefore(bar, art.firstChild)
-    if (state) paintBar()
+    paintBar()
   }
 
   // ---- favorites list in the right sidebar ----
@@ -442,7 +499,7 @@
 
   // ---- boot ----
   function page() {
-    closePop(); renderBar()
+    closePop(); renderBar(); paintProgress()
     if (!state) return
     renderFavorites(); decorate()
     notes = []; loadAnnotations()

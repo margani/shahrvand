@@ -17,29 +17,33 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Vazirmatn
-      body: Vazirmatn
+      header:
+        name: Vazirmatn
+        weights: [400, 500, 700, 900]
+      body:
+        name: Vazirmatn
+        weights: [400, 500, 700, 900]
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#f1f4fb"
+        lightgray: "#dbe1f0"
+        gray: "#5b6685"
+        darkgray: "#2a3454"
+        dark: "#101a33"
+        secondary: "#1d3fbf"
+        tertiary: "#132a85"
+        highlight: "#e6ebfa"
         textHighlight: "#fff23688"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#0f1424"
+        lightgray: "#2c3655"
+        gray: "#98a3c3"
+        darkgray: "#d3d9ec"
+        dark: "#f1f4fb"
+        secondary: "#8ea6ff"
+        tertiary: "#b9c8ff"
+        highlight: "#25304f"
         textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: shortest
@@ -148,7 +152,7 @@ plugins:
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"
-    enabled: true
+    enabled: false
     options:
       # A folder shows its slug ("linux-and-networking") unless renamed; this turns it into a
       # title. The explorer serialises the callback with toString(), so a YAML string works.
@@ -178,7 +182,7 @@ plugins:
       position: left
       priority: 50
   - source: "@quartz-community/graph"
-    enabled: true
+    enabled: false
     layout:
       position: right
       priority: 10

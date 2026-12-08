@@ -1,4 +1,5 @@
 @use "./variables.scss" as *;
+@use "./roadmap.scss";
 
 // put your custom CSS here!
 
@@ -108,137 +109,250 @@ article {
   }
 }
 
-// Learning-path panel (quartz/components/learningPaths.ts)
-.learning-paths {
-  margin-bottom: 1rem;
-
-  .lp-heading {
-    margin: 0 0 0.5rem;
-    font-size: 1rem;
-  }
-
-  .lp-card {
-    border: 1px solid var(--lightgray);
-    border-radius: 6px;
-    padding: 0.5rem 0.6rem;
-    margin-bottom: 0.6rem;
-    font-size: 0.85rem;
-  }
-
-  .lp-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 0.5rem;
-  }
-
-  .lp-pos {
-    color: var(--gray);
-    font-variant-numeric: tabular-nums;
-    white-space: nowrap;
-  }
-
-  .lp-nav {
-    display: flex;
-    gap: 0.4rem;
-    margin: 0.5rem 0;
-
-    a {
-      flex: 1;
-      background: var(--highlight);
-      border-radius: 4px;
-      padding: 0.2rem 0.4rem;
-      line-height: 1.3;
-    }
-
-    .lp-next {
-      text-align: end;
-      margin-inline-start: auto;
-    }
-  }
-
-  summary {
-    cursor: pointer;
-    color: var(--gray);
-  }
-
-  ol {
-    margin: 0.4rem 0 0;
-    padding-inline-start: 1.4rem;
-  }
-
-  li.current {
-    font-weight: 700;
-    color: var(--tertiary);
-  }
-}
-
 /* Personal state (static/personal.js): read marks, favorites, highlights, notes. */
-.ps-bar { display: flex; gap: 0.5rem; margin: 0 0 0.75rem; }
-.ps-bar .ps-btn { display: inline-flex; align-items: center; justify-content: center; width: 2.2rem; height: 2.2rem; padding: 0; }
-.ps-bar .ps-fav-btn.on svg { fill: currentColor; }
-.ps-btn {
-  font: inherit; font-size: 0.85rem; padding: 0.25rem 0.7rem; cursor: pointer;
-  border: 1px solid var(--lightgray); border-radius: 6px;
-  background: var(--light); color: var(--darkgray);
-  &:hover { border-color: var(--secondary); }
-  &.on { background: var(--secondary); border-color: var(--secondary); color: var(--light); }
-  &.danger { color: #c0392b; }
-  &.small { font-size: 0.75rem; padding: 0.1rem 0.5rem; }
+.ps-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 0.75rem;
 }
-a.ps-read:not(.lp-title)::after { content: " \2713"; color: #2e9e5b; font-size: 0.85em; }
-a.ps-fav:not(.lp-title)::before { content: "\2605 "; color: #d99a00; font-size: 0.85em; }
-.ps-panel { margin: 0 0 1rem; }
-.ps-panel ul { list-style: none; padding: 0; margin: 0; }
-.ps-panel li { margin: 0.2rem 0; }
+.ps-bar .ps-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  padding: 0;
+}
+.ps-bar .ps-fav-btn.on svg {
+  fill: currentColor;
+}
+.ps-btn {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.7rem;
+  cursor: pointer;
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  background: var(--light);
+  color: var(--darkgray);
+  &:hover {
+    border-color: var(--secondary);
+  }
+  &.on {
+    background: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--light);
+  }
+  &.danger {
+    color: #c0392b;
+  }
+  &.small {
+    font-size: 0.75rem;
+    padding: 0.1rem 0.5rem;
+  }
+}
+a.ps-read:not(.rm-btn)::after {
+  content: " \2713";
+  color: #2e9e5b;
+  font-size: 0.85em;
+}
+a.ps-fav:not(.rm-btn)::before {
+  content: "\2605 ";
+  color: #d99a00;
+  font-size: 0.85em;
+}
+.ps-panel {
+  margin: 0 0 1rem;
+}
+.ps-panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.ps-panel li {
+  margin: 0.2rem 0;
+}
 mark.ps-mark {
-  color: inherit; border-radius: 2px; cursor: pointer;
-  &.ps-yellow { background: rgba(255, 213, 0, 0.35); }
-  &.ps-green { background: rgba(60, 200, 110, 0.32); }
-  &.ps-blue { background: rgba(70, 140, 255, 0.30); }
-  &.ps-pink { background: rgba(255, 90, 160, 0.30); }
-  &.has-note { border-bottom: 2px solid var(--secondary); }
+  color: inherit;
+  border-radius: 2px;
+  cursor: pointer;
+  &.ps-yellow {
+    background: rgba(255, 213, 0, 0.35);
+  }
+  &.ps-green {
+    background: rgba(60, 200, 110, 0.32);
+  }
+  &.ps-blue {
+    background: rgba(70, 140, 255, 0.3);
+  }
+  &.ps-pink {
+    background: rgba(255, 90, 160, 0.3);
+  }
+  &.has-note {
+    border-bottom: 2px solid var(--secondary);
+  }
 }
 .ps-pop {
-  position: absolute; z-index: 50; display: flex; flex-wrap: wrap; gap: 0.4rem; max-width: 18rem;
-  padding: 0.5rem; background: var(--light); border: 1px solid var(--lightgray);
-  border-radius: 8px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  position: absolute;
+  z-index: 50;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  max-width: 18rem;
+  padding: 0.5rem;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
 }
-.ps-text { width: 100%; font: inherit; font-size: 0.9rem; background: var(--light); color: var(--dark); border: 1px solid var(--lightgray); border-radius: 6px; padding: 0.3rem; }
-.ps-colors { display: flex; gap: 0.35rem; width: 100%; }
+.ps-text {
+  width: 100%;
+  font: inherit;
+  font-size: 0.9rem;
+  background: var(--light);
+  color: var(--dark);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  padding: 0.3rem;
+}
+.ps-colors {
+  display: flex;
+  gap: 0.35rem;
+  width: 100%;
+}
 .ps-dot {
-  width: 1.2rem; height: 1.2rem; border-radius: 50%; border: 2px solid transparent; cursor: pointer; padding: 0;
-  &.on { border-color: var(--dark); }
-  &.ps-yellow { background: #ffd500; } &.ps-green { background: #3cc86e; }
-  &.ps-blue { background: #468cff; } &.ps-pink { background: #ff5aa0; }
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  padding: 0;
+  &.on {
+    border-color: var(--dark);
+  }
+  &.ps-yellow {
+    background: #ffd500;
+  }
+  &.ps-green {
+    background: #3cc86e;
+  }
+  &.ps-blue {
+    background: #468cff;
+  }
+  &.ps-pink {
+    background: #ff5aa0;
+  }
 }
-.ps-lost { margin: 0 0 1rem; font-size: 0.9rem; blockquote { margin: 0.3rem 0; } }
-mark.ps-mark.ps-flash { outline: 3px solid var(--secondary); transition: outline-color 1s; }
+.ps-lost {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  blockquote {
+    margin: 0.3rem 0;
+  }
+}
+mark.ps-mark.ps-flash {
+  outline: 3px solid var(--secondary);
+  transition: outline-color 1s;
+}
 
 /* Global list of highlights and notes: a floating button and a side panel. */
-.ps-fab { position: fixed; right: 1rem; bottom: 1rem; z-index: 40; width: 2.8rem; height: 2.8rem; padding: 0; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25); }
-.ps-all {
-  position: fixed; top: 0; right: 0; bottom: 0; z-index: 60; width: min(26rem, 100vw);
-  display: flex; flex-direction: column; background: var(--light);
-  border-left: 1px solid var(--lightgray); box-shadow: -4px 0 20px rgba(0, 0, 0, 0.2);
+.ps-fab {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 40;
+  width: 2.8rem;
+  height: 2.8rem;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
 }
-.ps-all-head { display: flex; justify-content: space-between; align-items: center; padding: 0.8rem 1rem; border-bottom: 1px solid var(--lightgray); }
-.ps-icon { width: 2rem; height: 2rem; padding: 0; font-size: 1.2rem; line-height: 1; }
-.ps-tabs { display: flex; gap: 0.4rem; padding: 0.6rem 1rem; }
-.ps-all-body { overflow-y: auto; padding: 0 1rem 1.5rem; }
-.ps-group { margin: 0.8rem 0 1.2rem; }
-.ps-group-title { display: block; font-weight: 600; margin-bottom: 0.4rem; }
+.ps-all {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  width: min(26rem, 100vw);
+  display: flex;
+  flex-direction: column;
+  background: var(--light);
+  border-left: 1px solid var(--lightgray);
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.2);
+}
+.ps-all-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--lightgray);
+}
+.ps-icon {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+.ps-tabs {
+  display: flex;
+  gap: 0.4rem;
+  padding: 0.6rem 1rem;
+}
+.ps-all-body {
+  overflow-y: auto;
+  padding: 0 1rem 1.5rem;
+}
+.ps-group {
+  margin: 0.8rem 0 1.2rem;
+}
+.ps-group-title {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
 a.ps-item {
-  display: block; margin: 0.35rem 0; padding: 0.45rem 0.6rem; border-radius: 6px; text-decoration: none;
-  background: var(--lightgray); color: var(--darkgray);
+  display: block;
+  margin: 0.35rem 0;
+  padding: 0.45rem 0.6rem;
+  border-radius: 6px;
+  text-decoration: none;
+  background: var(--lightgray);
+  color: var(--darkgray);
   // The highlight colour as a small dot before the quote.
   --ps-dot: #ffd500;
-  &.ps-b-green { --ps-dot: #3cc86e; }
-  &.ps-b-blue { --ps-dot: #468cff; }
-  &.ps-b-pink { --ps-dot: #ff5aa0; }
-  .ps-quote { display: block; font-size: 0.9rem; }
-  .ps-quote::before { content: ""; display: inline-block; width: 0.6rem; height: 0.6rem; margin-inline-end: 0.45rem; border-radius: 50%; background: var(--ps-dot); }
-  .ps-note { display: block; margin-top: 0.3rem; font-size: 0.85rem; color: var(--dark); font-weight: 600; }
+  &.ps-b-green {
+    --ps-dot: #3cc86e;
+  }
+  &.ps-b-blue {
+    --ps-dot: #468cff;
+  }
+  &.ps-b-pink {
+    --ps-dot: #ff5aa0;
+  }
+  .ps-quote {
+    display: block;
+    font-size: 0.9rem;
+  }
+  .ps-quote::before {
+    content: "";
+    display: inline-block;
+    width: 0.6rem;
+    height: 0.6rem;
+    margin-inline-end: 0.45rem;
+    border-radius: 50%;
+    background: var(--ps-dot);
+  }
+  .ps-note {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    color: var(--dark);
+    font-weight: 600;
+  }
 }
 
 // Footer version line and the update notice (quartz/static/offline.js).
@@ -246,11 +360,23 @@ a.ps-item {
   margin: 0 0 0.4rem;
   font-size: 0.85rem;
   color: var(--darkgray);
-  h3 { font-size: 1rem; margin: 0.6rem 0 0.3rem; }
-  ul { list-style: none; margin: 0; padding: 0; }
-  li { margin: 0.15rem 0; opacity: 0.85; }
+  h3 {
+    font-size: 1rem;
+    margin: 0.6rem 0 0.3rem;
+  }
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  li {
+    margin: 0.15rem 0;
+    opacity: 0.85;
+  }
   // On a phone the sidebar boxes sit in a row; a third column squeezed this one to a few words.
-  @media (max-width: 800px) { flex: 1 1 100%; }
+  @media (max-width: 800px) {
+    flex: 1 1 100%;
+  }
 }
 .ps-update {
   position: fixed;
@@ -294,11 +420,15 @@ a.ps-item {
     direction: rtl;
     unicode-bidi: isolate;
     // Each part on its own: otherwise the year and the minutes join into one number, "۲۰۲۶،۵".
-    > * { unicode-bidi: isolate; }
+    > * {
+      unicode-bidi: isolate;
+    }
     > :not(:last-child) {
       margin-right: 0;
       margin-left: 8px;
-      &::after { content: "،"; }
+      &::after {
+        content: "،";
+      }
     }
   }
 }
@@ -334,38 +464,6 @@ article table {
   overflow-x: clip;
 }
 
-// The title row (title, date, language switch, Read and Favorite) stays at the top while the page
-// scrolls. `top` is negative by the breadcrumb row's height (set by lang.js as --ps-stick), so the
-// breadcrumb scrolls away and the title row is what sticks, without the content jumping.
-// Phone: not sticky, three header rows would take a third of the screen.
-@media all and (min-width: 801px) {
-  .page-header {
-    position: sticky;
-    top: calc(var(--ps-stick, -2.4rem) + 0.9rem);
-    z-index: 20;
-    background: var(--light);
-    padding: 0.5rem 0 0.35rem;
-    box-shadow: 0 1px 0 var(--lightgray);
-
-    // The gap above the stuck row: a plain band, so text scrolling by does not show through it.
-    &::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: -0.9rem;
-      height: 0.9rem;
-      background: var(--light);
-    }
-  }
-}
-
-// The full-site graph is fixed with a high z-index, but it lives inside the sticky right sidebar's
-// stacking context, so the title row (z-index 20) painted over it (#12).
-body:has(.global-graph-outer.active) .page-header {
-  z-index: 0;
-}
-
 // An anchored heading stops below what is stuck at the top (title row, or the phone's top bar), not
 // under it (--ps-cover: static/lang.js).
 article [id] {
@@ -376,81 +474,186 @@ html {
   scroll-padding-top: 0;
 }
 
-// In a short window the graph took the whole right column and squeezed the table of contents to a
-// sliver nobody could click (#18): the column scrolls instead.
-@media all and (min-width: 801px) and (max-height: 700px) {
-  .sidebar.right {
-    overflow-y: auto;
-    > * {
-      flex-shrink: 0;
-    }
-  }
-}
-
 // ---- Reader mode (static/reader.js) ----
 // Colours replace the site's variables only while the mode is on; "site" keeps the current light/dark.
 html.ps-reader[data-ps-theme="warm"] {
-  --light: #f4ecd8; --lightgray: #e3d6b6; --gray: #b3a587; --darkgray: #5a4636; --dark: #3a2d22;
-  --secondary: #8a5424; --tertiary: #b07a42; --highlight: rgba(138, 84, 36, 0.12); --textHighlight: #f0d98a88;
+  --light: #f4ecd8;
+  --lightgray: #e3d6b6;
+  --gray: #b3a587;
+  --darkgray: #5a4636;
+  --dark: #3a2d22;
+  --secondary: #8a5424;
+  --tertiary: #b07a42;
+  --highlight: rgba(138, 84, 36, 0.12);
+  --textHighlight: #f0d98a88;
 }
 html.ps-reader[data-ps-theme="cool"] {
-  --light: #edf1f6; --lightgray: #d3dce8; --gray: #9aa7b8; --darkgray: #3c4959; --dark: #1e2935;
-  --secondary: #2c5d8c; --tertiary: #5b8bb8; --highlight: rgba(44, 93, 140, 0.10); --textHighlight: #a8c8f088;
+  --light: #edf1f6;
+  --lightgray: #d3dce8;
+  --gray: #9aa7b8;
+  --darkgray: #3c4959;
+  --dark: #1e2935;
+  --secondary: #2c5d8c;
+  --tertiary: #5b8bb8;
+  --highlight: rgba(44, 93, 140, 0.1);
+  --textHighlight: #a8c8f088;
 }
 html.ps-reader {
   --ps-reader-w: 50rem;
-  &[data-ps-width="narrow"] { --ps-reader-w: 38rem; }
-  &[data-ps-width="wide"] { --ps-reader-w: 68rem; }
-  &[data-ps-width="full"] { --ps-reader-w: 100%; }
+  &[data-ps-width="narrow"] {
+    --ps-reader-w: 38rem;
+  }
+  &[data-ps-width="wide"] {
+    --ps-reader-w: 68rem;
+  }
+  &[data-ps-width="full"] {
+    --ps-reader-w: 100%;
+  }
 
   // Nothing but the topic: no sidebars, footer, breadcrumb or floating list buttons.
-  .sidebar, #quartz-body > footer, .breadcrumb-container, .ps-update, .ps-fab { display: none !important; }
-  .page { max-width: none; }
+  .sidebar,
+  #quartz-body > footer,
+  .breadcrumb-container,
+  .ps-update,
+  .ps-fab {
+    display: none !important;
+  }
+  .page {
+    max-width: none;
+  }
   .page > #quartz-body {
     display: block;
     max-width: var(--ps-reader-w);
     margin: 0 auto;
     padding: 1.5rem 1.25rem 4rem;
     // The fixed Aa/Exit buttons sit above the title instead of on it.
-    @media (max-width: 800px) { padding-top: 3.5rem; }
+    @media (max-width: 800px) {
+      padding-top: 3.5rem;
+    }
   }
-  .center { max-width: 100%; min-width: 0; }
-  .page-header { position: static; box-shadow: none; padding: 0; &::before { display: none; } }
-  .center article { font-size: 1.05rem; line-height: 1.75; }
-  &[data-ps-size="-3"] .center article { font-size: 0.8rem; }
-  &[data-ps-size="-2"] .center article { font-size: 0.87rem; }
-  &[data-ps-size="-1"] .center article { font-size: 0.95rem; }
-  &[data-ps-size="1"] .center article { font-size: 1.16rem; line-height: 1.8; }
-  &[data-ps-size="2"] .center article { font-size: 1.28rem; line-height: 1.8; }
-  &[data-ps-size="3"] .center article { font-size: 1.42rem; line-height: 1.8; }
+  .center {
+    max-width: 100%;
+    min-width: 0;
+  }
+  .page-header {
+    position: static;
+    box-shadow: none;
+    padding: 0;
+    &::before {
+      display: none;
+    }
+  }
+  .center article {
+    font-size: 1.05rem;
+    line-height: 1.75;
+  }
+  &[data-ps-size="-3"] .center article {
+    font-size: 0.8rem;
+  }
+  &[data-ps-size="-2"] .center article {
+    font-size: 0.87rem;
+  }
+  &[data-ps-size="-1"] .center article {
+    font-size: 0.95rem;
+  }
+  &[data-ps-size="1"] .center article {
+    font-size: 1.16rem;
+    line-height: 1.8;
+  }
+  &[data-ps-size="2"] .center article {
+    font-size: 1.28rem;
+    line-height: 1.8;
+  }
+  &[data-ps-size="3"] .center article {
+    font-size: 1.42rem;
+    line-height: 1.8;
+  }
 }
 
 #ps-reader-panel {
-  position: fixed; top: 0.75rem; right: 0.75rem; z-index: 50;
-  display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem;
-  .ps-rd-top { display: flex; gap: 0.4rem; opacity: 0.55; transition: opacity 0.15s; }
-  &:hover .ps-rd-top, &:focus-within .ps-rd-top { opacity: 1; }
-  .ps-rd-btn, .ps-rd-opt {
-    font: inherit; font-size: 0.85rem; cursor: pointer; color: var(--darkgray);
-    background: var(--light); border: 1px solid var(--lightgray); border-radius: 6px; padding: 0.25rem 0.7rem;
-    &:hover { border-color: var(--secondary); }
-    &.on { background: var(--secondary); border-color: var(--secondary); color: var(--light); }
+  position: fixed;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+  .ps-rd-top {
+    display: flex;
+    gap: 0.4rem;
+    opacity: 0.55;
+    transition: opacity 0.15s;
+  }
+  &:hover .ps-rd-top,
+  &:focus-within .ps-rd-top {
+    opacity: 1;
+  }
+  .ps-rd-btn,
+  .ps-rd-opt {
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+    color: var(--darkgray);
+    background: var(--light);
+    border: 1px solid var(--lightgray);
+    border-radius: 6px;
+    padding: 0.25rem 0.7rem;
+    &:hover {
+      border-color: var(--secondary);
+    }
+    &.on {
+      background: var(--secondary);
+      border-color: var(--secondary);
+      color: var(--light);
+    }
   }
   .ps-rd-opts {
-    background: var(--light); border: 1px solid var(--lightgray); border-radius: 8px;
-    padding: 0.6rem 0.75rem; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
-    display: flex; flex-direction: column; gap: 0.5rem;
-    &[hidden] { display: none; }
+    background: var(--light);
+    border: 1px solid var(--lightgray);
+    border-radius: 8px;
+    padding: 0.6rem 0.75rem;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    &[hidden] {
+      display: none;
+    }
   }
-  .ps-rd-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-  .ps-rd-label { font-size: 0.8rem; color: var(--gray); }
-  .ps-rd-group { display: flex; gap: 0.3rem; }
-  .ps-rd-opt { padding: 0.15rem 0.55rem; font-size: 0.8rem; &:disabled { opacity: 0.4; cursor: default; } }
-  .ps-rd-level { min-width: 2.4rem; }
+  .ps-rd-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .ps-rd-label {
+    font-size: 0.8rem;
+    color: var(--gray);
+  }
+  .ps-rd-group {
+    display: flex;
+    gap: 0.3rem;
+  }
+  .ps-rd-opt {
+    padding: 0.15rem 0.55rem;
+    font-size: 0.8rem;
+    &:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
+  }
+  .ps-rd-level {
+    min-width: 2.4rem;
+  }
 }
 
 // Sign in / Sign out link, added to the footer by personal.js.
-.ps-auth { display: inline-block; margin-top: 0.5rem; font-size: 0.85rem; }
+.ps-auth {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+}
 
 // Site-wide language switch (quartz/static/lang.js), next to the dark-mode button.
 .ps-sitelang {
@@ -484,40 +687,68 @@ html.ps-reader {
 // The meta row is forced left-to-right for English text; on a Persian page that scrambles the Persian
 // date and reading time ("۲۰۲۶,۴ ... ۲۴"), so it follows the page direction there.
 html[lang="fa"] .popover-hint .content-meta,
-html[lang="fa"] .content-meta { direction: rtl; unicode-bidi: isolate; }
-
-// Persian reads right to left, so the whole page frame is mirrored: the grid columns follow the
-// direction (Explorer on the right, graph/ToC on the left) and the header row flips with it.
-html[lang="fa"] #quartz-body { direction: rtl; }
-// The Explorer's nesting line, indent and chevron spacing are written for left-to-right.
-html[lang="fa"] .explorer-content .folder-outer > ul {
-  margin-left: 0;
-  margin-right: 6px;
-  padding-left: 0;
-  padding-right: 0.8rem;
-  border-left: 0;
-  border-right: 1px solid var(--lightgray);
+html[lang="fa"] .content-meta {
+  direction: rtl;
+  unicode-bidi: isolate;
 }
-html[lang="fa"] .folder-icon { margin-right: 0; margin-left: 5px; }
-html[lang="fa"] .explorer .fold { margin-left: 0; margin-right: 0.5rem; }
+
+// Persian reads right to left, so the whole page frame is mirrored.
+html[lang="fa"] #quartz-body {
+  direction: rtl;
+}
 
 // Sign-in dialog (quartz/static/personal.js).
 .ps-dialog-bg {
-  position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center;
-  background: rgba(0, 0, 0, 0.45); padding: 1rem;
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.45);
+  padding: 1rem;
 }
 .ps-dialog {
-  background: var(--light); color: var(--darkgray); border: 1px solid var(--lightgray); border-radius: 10px;
-  padding: 1.2rem; width: min(24rem, 100%); display: flex; flex-direction: column; gap: 0.7rem;
+  background: var(--light);
+  color: var(--darkgray);
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  padding: 1.2rem;
+  width: min(24rem, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-  p { margin: 0; }
-  .ps-dialog-small { font-size: 0.85rem; opacity: 0.8; }
-  .ps-dialog-err { color: #c0392b; font-size: 0.9rem; min-height: 1.2em; }
-  .ps-go { font-weight: 600; }
+  p {
+    margin: 0;
+  }
+  .ps-dialog-small {
+    font-size: 0.85rem;
+    opacity: 0.8;
+  }
+  .ps-dialog-err {
+    color: #c0392b;
+    font-size: 0.9rem;
+    min-height: 1.2em;
+  }
+  .ps-go {
+    font-weight: 600;
+  }
 }
 .ps-input {
-  font: inherit; font-size: 1rem; padding: 0.55rem 0.7rem; border: 1px solid var(--gray); border-radius: 6px;
-  background: var(--light); color: var(--dark); width: 100%; box-sizing: border-box;
-  &:focus { outline: 2px solid var(--secondary); }
+  font: inherit;
+  font-size: 1rem;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--gray);
+  border-radius: 6px;
+  background: var(--light);
+  color: var(--dark);
+  width: 100%;
+  box-sizing: border-box;
+  &:focus {
+    outline: 2px solid var(--secondary);
+  }
 }
-.ps-who { opacity: 0.8; }
+.ps-who {
+  opacity: 0.8;
+}
