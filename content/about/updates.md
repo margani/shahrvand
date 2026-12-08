@@ -7,6 +7,8 @@ The box above shows which version of the documents this page was built from. Bel
 
 ## 8 December 2026
 
+- Four new topics with Persian twins: the resource curse and rentier states; migration, asylum and refugees; labour rights and trade unions; international law and courts. ([#27](https://github.com/margani/shahrvand/pull/27))
+- Corrected claims and sources on the pages about gender equality and the law, human rights law, and protest. ([#27](https://github.com/margani/shahrvand/pull/27))
 - On a phone, the top bar lines up and the search box fills it, there is one reader-mode button instead of two, and the buttons under a title no longer sit on the path strip. ([#25](https://github.com/margani/shahrvand/pull/25))
 - Persian section lists stay in Persian when opened from a topic, with Persian dates; reader mode's next button is readable in a dark system scheme. ([#25](https://github.com/margani/shahrvand/pull/25))
 - A newly published version now reaches readers by itself, instead of waiting for an Update button while the old copy stayed on screen. ([#23](https://github.com/margani/shahrvand/pull/23))
