@@ -376,6 +376,17 @@ html {
   scroll-padding-top: 0;
 }
 
+// In a short window the graph took the whole right column and squeezed the table of contents to a
+// sliver nobody could click (#18): the column scrolls instead.
+@media all and (min-width: 801px) and (max-height: 700px) {
+  .sidebar.right {
+    overflow-y: auto;
+    > * {
+      flex-shrink: 0;
+    }
+  }
+}
+
 // ---- Reader mode (static/reader.js) ----
 // Colours replace the site's variables only while the mode is on; "site" keeps the current light/dark.
 html.ps-reader[data-ps-theme="warm"] {

@@ -122,7 +122,7 @@
   // Leaving full screen with the browser's own Esc also leaves reader mode.
   document.addEventListener("fullscreenchange", function () { if (ownsFullscreen && !document.fullscreenElement && isOn()) off() })
   // Quartz navigation replaces the body, so the panel is put back; the mode carries over to the next topic.
-  document.addEventListener("nav", function () { if (isOn()) { panel(); apply(); scrollTo(0, 0) } })
+  document.addEventListener("nav", function () { if (isOn()) { panel(); apply(); if (!location.hash) scrollTo(0, 0) } })
 
   apply()
   window.psReader = { toggle: toggle, isOn: isOn }

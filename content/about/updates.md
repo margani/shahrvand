@@ -5,6 +5,10 @@ description: The version of the documents you are reading and what changed in ea
 
 The box above shows which version of the documents this page was built from. Below, each change links to the pull request that made it.
 
+## 8 December 2026
+
+- Reloading or going back keeps your place; the phone menu shows the current page; the table of contents can be clicked in a short window. ([#19](https://github.com/margani/shahrvand/pull/19))
+
 ## 3 December 2026
 
 - On a phone, a link to a section no longer lands under the top bar; jumps no longer stop short; Persian pages show the current page in the Explorer. ([#17](https://github.com/margani/shahrvand/pull/17))
