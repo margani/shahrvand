@@ -64,6 +64,8 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] rights/citizenship: Citizenship / شهروندی
 - [x] rights/protest-and-civil-disobedience: Protest and civil disobedience / اعتراض و نافرمانی مدنی
 - [x] rights/privacy-and-surveillance: Privacy and surveillance / حریم خصوصی و نظارت
+- [x] rights/labour-rights-and-unions: Labour rights and trade unions / حقوق کار و اتحادیه‌های کارگری
+- [x] rights/asylum-migration-and-refugees: Migration, asylum and refugees / مهاجرت، پناهندگی و آوارگان
 
 ## media
 
@@ -86,6 +88,7 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] economy/inflation-and-unemployment: Inflation, unemployment and politics / تورم، بیکاری و سیاست
 - [x] economy/globalisation-and-trade: Globalisation and trade / جهانی‌شدن و تجارت
 - [x] economy/sanctions: Sanctions / تحریم‌ها
+- [x] economy/resource-curse-and-rentier-states: Resource curse and rentier states / نفرین منابع و دولت رانتیر
 
 ## world
 
@@ -96,6 +99,7 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] world/regional-organisations: Regional organisations / سازمان‌های منطقه‌ای
 - [x] world/democratisation-and-revolution: Democratisation, revolution and regime change / دموکراتیزاسیون، انقلاب و تغییر رژیم
 - [x] world/colonialism-and-decolonisation: Colonialism and decolonisation / استعمار و استعمارزدایی
+- [x] world/international-law-and-courts: International law and courts / حقوق بین‌الملل و دادگاه‌های جهانی
 
 ## history
 

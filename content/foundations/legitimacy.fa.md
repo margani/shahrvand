@@ -57,4 +57,5 @@ description: مشروعیت باوری است مبنی بر اینکه یک مر
 ## مطالعه‌ی بیشتر
 
 - Beetham, David. *The Legitimation of Power*. 2nd ed. Red Globe Press, 2013 — چارچوبی نظام‌مند برای تحلیل مشروعیت در نظام‌های سیاسی گوناگون.
+- Weatherford, M. Stephen. "Measuring Political Legitimacy." *American Political Science Review* 86, no. 1 (1992): 149–166.
 - صفحه‌ی قبل: [دولت](the-state). صفحه‌ی بعد در این مسیر: [قانون اساسی](../institutions/constitutions).

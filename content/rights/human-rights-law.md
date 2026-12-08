@@ -18,8 +18,8 @@ Before the development of modern international human rights law, sovereign state
 The constitutional foundation of international human rights law rests on three core instruments, collectively known as the International Bill of Human Rights:
 
 - **Universal Declaration of Human Rights (UDHR, 1948)**: adopted by the UN General Assembly without dissent; a comprehensive moral manifesto whose 30 articles define the universality of civil, political, economic, social, and cultural rights. While adopted as a non-binding resolution, large portions are today recognized as binding customary international law.
-- **International Covenant on Civil and Political Rights (ICCPR, 1966)**: a legally binding multilateral treaty protecting life, prohibiting torture and slavery, guaranteeing fair trials, and protecting freedoms of thought, assembly, and speech (ratified by 173 states as of November 2026).
-- **International Covenant on Economic, Social and Cultural Rights (ICESCR, 1966)**: a legally binding treaty guaranteeing rights to fair labor conditions, education, healthcare, social security, and adequate housing (ratified by 171 states).
+- **International Covenant on Civil and Political Rights (ICCPR, 1966)**: a binding multilateral treaty protecting life, prohibiting torture and slavery, guaranteeing fair trials, and protecting freedoms of thought, assembly, and speech (175 states parties as of December 2026).
+- **International Covenant on Economic, Social and Cultural Rights (ICESCR, 1966)**: a binding treaty guaranteeing rights to fair labor conditions, education, healthcare, social security, and adequate housing (174 states parties as of December 2026).
 
 ### Monitoring and Enforcement Mechanisms
 
@@ -46,6 +46,8 @@ International human rights are monitored through several parallel channels:
 - Donnelly, Jack. *Universal Human Rights in Theory and Practice*. 3rd ed. Ithaca: Cornell University Press, 2013.
 - United Nations. *Universal Declaration of Human Rights*. 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights. Accessed 24 November 2026.
 - United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
+- United Nations Treaty Collection. Status of the International Covenant on Civil and Political Rights (chapter IV.4). https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-4&chapter=4&clang=_en. Accessed 8 December 2026.
+- United Nations Treaty Collection. Status of the International Covenant on Economic, Social and Cultural Rights (chapter IV.3). https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-3&chapter=4&clang=_en. Accessed 8 December 2026.
 - Vienna Declaration and Programme of Action. 1993. https://www.ohchr.org/en/instruments-mechanisms/instruments/vienna-declaration-and-programme-action. Accessed 24 November 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 
