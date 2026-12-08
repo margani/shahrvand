@@ -153,7 +153,8 @@
   function renderBar() {
     var old = document.getElementById("ps-bar"); if (old) old.remove()
     var s = slug(), art = document.querySelector("article")
-    if (!s || !art || s === "index" || s.indexOf("paths/") === 0 && s === "paths/index") return
+    // A section list or the 404 page is not something one reads, so it gets no read mark.
+    if (!s || !art || s === "index" || s === "404" || /\/index$/.test(s)) return
     var bar = el("div", "ps-bar"); bar.id = "ps-bar"
     var r = el("button", "ps-btn ps-read-btn"); r.type = "button"
     var f = el("button", "ps-btn ps-fav-btn"); f.type = "button"

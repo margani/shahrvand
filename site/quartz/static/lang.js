@@ -127,6 +127,9 @@
       } else if (/^(\.\.?\/)+$/.test(h) || h === "/") setText(a, "خانه")
       else if (FOLDERS[seg]) setText(a, FOLDERS[seg])
     })
+    // A section list is titled with its folder name.
+    var heading = document.querySelector(".article-title")
+    if (heading && FOLDERS[heading.textContent.trim()]) setText(heading, FOLDERS[heading.textContent.trim()])
     var q = document.querySelector(".search input, input.search-bar")
     setAttr(q, "placeholder", "جستجو…")
     document.querySelectorAll(".search-button p").forEach(function (p) {

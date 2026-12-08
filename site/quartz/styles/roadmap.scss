@@ -461,3 +461,12 @@ html[lang="fa"] .page-listing li:has(h3 a:not([href$=".fa"])),
 .page-listing > p {
   display: none;
 }
+
+// Tags in a section list float away from their row ("#MeToo" in a text counts as a tag).
+.page-listing .tags {
+  display: none;
+}
+
+body[data-slug$="/index"] .article-title::first-letter {
+  text-transform: uppercase;
+}
