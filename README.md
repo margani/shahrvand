@@ -4,10 +4,11 @@ A free, open-source, bilingual (English and Persian) site that teaches
 political literacy: how politics works, the ideas and vocabulary behind it,
 and how to read political news critically.
 
-Shahrvand (شهروند) means "citizen". Status: just started. No content or site yet; the structure is proposed in the
-issues.
+Shahrvand (شهروند) means "citizen". Read it at
+<https://shahrvand.whosane.dev>. The text is machine-written and no person has
+reviewed it yet; corrections are welcome.
 
-## How it will read
+## How it reads
 
 - **Learning paths**: an ordered route from the first page to the last.
 - **Standalone pages**: every topic also works alone, found by search or link.

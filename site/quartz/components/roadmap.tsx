@@ -215,6 +215,12 @@ export function TopicHead(props: QuartzComponentProps) {
           <p>{summary}</p>
         </div>
       )}
+      {/* The owner's choice (#30): a reader must not take unchecked machine text for reviewed text. */}
+      <p class="rm-unreviewed">
+        {fa
+          ? "این متن را ماشین نوشته و هنوز هیچ انسانی بازبینی‌اش نکرده است. نکته‌های مهم را با منبع‌ها تطبیق دهید."
+          : "This text is machine-written and no person has reviewed it yet. Check important points against the sources."}
+      </p>
     </div>
   )
 }
