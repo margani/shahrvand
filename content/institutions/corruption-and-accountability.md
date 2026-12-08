@@ -49,6 +49,7 @@ These pillars operate through two axes:
 - Schedler, Andreas. "Conceptualizing Accountability." In *The Self-Restraining State: Power and Accountability in New Democracies*, edited by Andreas Schedler, Larry Diamond, and Marc F. Plattner, 13–28. Boulder: Lynne Rienner, 1999.
 - Klitgaard, Robert. *Controlling Corruption*. Berkeley: University of California Press, 1988.
 - Johnston, Michael. *Syndromes of Corruption: Wealth, Power, and Democracy*. Cambridge: Cambridge University Press, 2005.
+- United Nations Office on Drugs and Crime. *UNCAC: Signature and ratification status*. https://www.unodc.org/unodc/en/corruption/ratification-status.html (Accessed 8 December 2026).
 - United Nations. *Convention Against Corruption* (UNCAC). 2003. https://www.unodc.org/unodc/en/corruption/uncac.html. Accessed 8 December 2026.
 - Transparency International. "What is corruption?" https://www.transparency.org/en/what-is-corruption. Accessed 8 December 2026.
 - "Iran hangs man convicted of $2.6bn bank scam." *Dawn* (AFP), 2014. https://www.dawn.com/news/1108402. Accessed 8 December 2026.

@@ -42,7 +42,7 @@ Political scientist Giovanni Sartori (1976) developed the foundational framework
 
 - **United States**: a classic two-party system structured by single-member districts and direct primaries, where the Democratic and Republican parties have monopolized national politics since the mid-19th century.
 - **Germany**: a moderate multi-party system shaped by mixed-member proportional representation, where parties such as the Christian Democrats (CDU/CSU) and Social Democrats (SPD) regularly govern through formal coalition agreements with smaller parties (FDP, Greens).
-- **Iran**: under Mohammad Reza Shah, Iran moved to a single-party system in 1975: the existing officially sanctioned parties (Iran Novin and Mardom) were dissolved into the new Rastakhiz (Resurgence) Party, which citizens were pressed to join.
+- **Iran**: under Mohammad Reza Shah, Iran moved to a single-party system in 1975: the existing officially sanctioned parties (including Iran Novin and Mardom) were dissolved into the new Rastakhiz (Resurgence) Party, which citizens were pressed to join.
 
 ## Sources
 

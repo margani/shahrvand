@@ -49,6 +49,7 @@ description: فساد سوءاستفاده از قدرت عمومی برای م�
 - Schedler, Andreas. "Conceptualizing Accountability." In *The Self-Restraining State*. Lynne Rienner, 1999.
 - Klitgaard, Robert. *Controlling Corruption*. University of California Press, 1988.
 - Johnston, Michael. *Syndromes of Corruption*. Cambridge University Press, 2005.
+- United Nations Office on Drugs and Crime. *UNCAC: Signature and ratification status*. https://www.unodc.org/unodc/en/corruption/ratification-status.html (Accessed 8 December 2026).
 - United Nations. *Convention Against Corruption* (UNCAC). 2003. https://www.unodc.org/unodc/en/corruption/uncac.html. Accessed 8 December 2026.
 - Transparency International. "What is corruption?" https://www.transparency.org/en/what-is-corruption. Accessed 8 December 2026.
 - "Iran hangs man convicted of $2.6bn bank scam." *Dawn* (AFP), 2014. https://www.dawn.com/news/1108402. Accessed 8 December 2026.

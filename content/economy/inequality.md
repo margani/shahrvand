@@ -34,7 +34,7 @@ The Gilded Age in late-19th-century America exemplified extreme inequality, wher
 
 In recent decades, the World Inequality Report has documented sharp increases in wealth concentration globally. In the United States, the share of total net wealth owned by the top 1% rose from under a quarter in the 1970s to nearly 35% by 2020, accompanied by wage stagnation for the bottom 50%.
 
-In Iran, economic inequality has been aggravated by currency depreciation, chronic inflation, and rentier allocation. According to official data from the Statistical Centre of Iran, the Gini coefficient has ranged roughly between 0.36 and 0.41 over the past decade. The distribution of wealth reflects an acute cleavage between a politically connected economic elite (*aghazadehs*) benefiting from preferential exchange rates and import monopolies, and millions of working-class families pushed below the absolute poverty line, sparking repeated nationwide economic strikes and protests.
+In Iran, economic inequality has been aggravated by currency depreciation, chronic inflation, and rentier allocation. According to official data from the Statistical Centre of Iran, the Gini coefficient has been around 0.4 for most of the past decade. The distribution of wealth reflects an acute cleavage between a politically connected economic elite (*aghazadehs*) benefiting from preferential exchange rates and import monopolies, and millions of working-class families pushed below the absolute poverty line, sparking repeated nationwide economic strikes and protests.
 
 ## Sources
 - Piketty, Thomas. *Capital in the Twenty-First Century*. Cambridge: Harvard University Press, 2014.
