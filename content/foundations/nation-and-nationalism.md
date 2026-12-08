@@ -36,7 +36,7 @@ Political scientists commonly distinguish between two contrasting models of nati
 
 ## Examples
 
-- **Anti-colonial revolutions, mid-20th century**: movements across India, Algeria, and Southeast Asia mobilized nationalist anti-imperialist solidarity to overthrow European colonial dominance and establish independent republics.
+- **Anti-colonial revolutions, mid-20th century**: movements across India, Algeria, and Southeast Asia mobilized nationalist anti-imperialist solidarity to overthrow European colonial dominance and establish independent states.
 - **Breakup of Yugoslavia, 1990s**: the collapse of federal communist rule unleashed aggressive ethnic nationalism among Serbs, Croats, and Bosniaks, resulting in devastating wars, ethnic cleansing, and state fragmentation.
 - **Iran**: Iranian national identity represents a complex synthesis of pre-Islamic heritage, Persian linguistic and literary traditions, Shia religious culture, and anti-colonial sovereignty. Modern Iranian nationalism was articulated during the 1906 Constitutional Revolution and reached peak popular mobilization under Mohammad Mossadegh during the 1951–1953 nationalization of oil, defending sovereign rights against foreign concessionary dominance.
 

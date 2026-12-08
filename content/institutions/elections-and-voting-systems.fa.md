@@ -52,11 +52,11 @@ description: انتخابات سازوکار اصلی گزینش نمایندگ�
 
 ## منابع
 
-- United Nations. *Universal Declaration of Human Rights*. 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights. Accessed 24 November 2026.
+- United Nations. *Universal Declaration of Human Rights*. 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights. Accessed 8 December 2026.
 - United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - Levitsky, Steven, and Lucan A. Way. *Competitive Authoritarianism: Hybrid Regimes After the Cold War*. Cambridge University Press, 2010.
 - Norris, Pippa. *Electoral Engineering: Voting Rules and Political Behavior*. Cambridge University Press, 2004.
-- International IDEA. *Electoral System Design: The New International IDEA Handbook*. Stockholm: International IDEA, 2005. https://www.idea.int/publications/catalogue/electoral-system-design-new-international-idea-handbook. Accessed 24 November 2026.
+- International IDEA. *Electoral System Design: The New International IDEA Handbook*. Stockholm: International IDEA, 2005. https://www.idea.int/publications/catalogue/electoral-system-design-new-international-idea-handbook. Accessed 8 December 2026.
 
 ## مطالعه‌ی بیشتر
 

@@ -36,8 +36,8 @@ description: گروه‌های ذی‌نفع تشکل‌های سازمان‌ی
 
 ## نمونه‌ها
 
-- **ایالات متحده**: پیچیده‌ترین و پرهزینه‌ترین صحنه‌ی لابی‌گری جهان؛ سازمان‌هایی نظیر انجمن ملی سلاح (NRA)، ایپک (AIPAC)، و لابی شرکت‌های داروسازی صدها میلیون دلار صرف تأثیر بر کنگره می‌کنند.
-- **اتحادیه‌ی اروپا**: شهر بروکسل میزبان بیش از ۱۲ هزار گروه لابی ثبت‌شده در «سامانه‌ی شفافیت اتحادیه اروپا» است که برای تغییر مقررات کمیسیون اروپا رقابت می‌کنند.
+- **ایالات متحده**: یکی از سازمان‌یافته‌ترین و پرهزینه‌ترین صحنه‌های لابی‌گری جهان؛ سازمان‌هایی نظیر انجمن ملی سلاح (NRA)، ایپک (AIPAC)، و لابی شرکت‌های داروسازی مبالغ کلانی صرف اثرگذاری بر قانون‌گذاری و انتخابات می‌کنند.
+- **اتحادیه‌ی اروپا**: در آوریل ۲۰۲۶ حدود ۱۷ هزار سازمان در «سامانه‌ی شفافیت اتحادیه‌ی اروپا» ثبت بودند (Transparency International EU, 2026) که می‌کوشند بر قانون‌گذاری و سیاست‌های اتحادیه اثر بگذارند.
 - **ایران**: اصناف سنتی و بازاریان همواره یکی از قدرتمندترین گروه‌های ذی‌نفع بوده‌اند که در انقلاب مشروطه و انقلاب ۱۳۵۷ نقشی کلیدی ایفا کردند. در ایران معاصر، اتحادیه‌های کارگری رسمی (خانه‌ی کارگر) تحت نظارت دولتی فعالیت می‌کنند، در حالی که سندیکاهای مستقل کارگری (نظیر سندیکای شرکت واحد و کارگران هفت‌تپه) بدون شناسایی رسمی فعالیت کرده و با فشارهای امنیتی روبه‌رو بوده‌اند.
 
 ## منابع
@@ -47,6 +47,8 @@ description: گروه‌های ذی‌نفع تشکل‌های سازمان‌ی
 - Baumgartner, Frank R., and Beth L. Leech. *Basic Interests*. Princeton University Press, 1998.
 - Salisbury, Robert H. "An Exchange Theory of Interest Groups." *Midwest Journal of Political Science* 13, no. 1 (1969): 1–32.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge University Press, 2008.
+- Mills, C. Wright. *The Power Elite*. New York: Oxford University Press, 1956.
+- Transparency International EU. "Who really has the EU's ear? Introducing the new Integrity Watch EU lobbyists tool." 29 May 2026. https://transparency.eu/who-really-has-the-eus-ear-introducing-the-new-integrity-watch-eu-lobbyists-tool/. Accessed 8 December 2026.
 
 ## مطالعه‌ی بیشتر
 

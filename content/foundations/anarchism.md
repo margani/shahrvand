@@ -17,7 +17,7 @@ Although rarely adopted as the official governing framework of a nation-state, a
 
 Despite internal variations, anarchist theory is unified by several foundational commitments (Proudhon, 1840; Bakunin, 1873; Kropotkin, 1902):
 
-- **Anti-statism**: the conviction that the state possesses no legitimate authority; its laws are backed by violence, and its institutions exist to protect the privileges of ruling classes. Pierre-Joseph Proudhon famously declared, "To be governed is to be watched, inspected, spied upon, directed, law-driven... and fleeced" (Proudhon, 1851).
+- **Anti-statism**: the conviction that the state possesses no legitimate authority; its laws are backed by violence, and its institutions exist to protect the privileges of ruling classes. Pierre-Joseph Proudhon famously declared, "To be governed is to be kept in sight, inspected, spied upon, directed, law-driven, numbered..." (Proudhon, 1851).
 - **Voluntary association**: human social order should emerge from freely negotiated contracts and mutual agreements between individuals and self-governing local communes, not state mandates.
 - **Mutual aid**: Peter Kropotkin argued in *Mutual Aid: A Factor of Evolution* (1902) that evolutionary biology shows cooperation and mutual support, rather than violent competition, are the primary drivers of animal and human societal flourishing.
 - **Direct action**: rejecting participation in parliamentary [elections](../institutions/elections-and-voting-systems) and conventional political parties, anarchists advocate direct action — strikes, boycotts, civil disobedience, and alternative cooperative institutions — to dismantle oppression directly.
@@ -37,13 +37,14 @@ Despite internal variations, anarchist theory is unified by several foundational
 
 ## Examples
 
-- **The Paris Commune, 1871**: during the Franco-Prussian War, citizens of Paris established a radical self-governing municipal council with worker-managed enterprises and recallable delegates, serving as an inspiring historical model for both anarchists and socialists.
+- **The Paris Commune, 1871**: in the aftermath of the Prussian siege of Paris during the Franco-Prussian War, citizens of Paris established a radical self-governing municipal council with worker-managed enterprises and recallable delegates, serving as an inspiring historical model for both anarchists and socialists.
 - **Revolutionary Spain, 1936–1939**: during the Spanish Civil War, the anarcho-syndicalist union CNT organized vast swathes of Catalonia and Aragon, collectivizing agricultural land, running public transportation, and fighting fascism without a centralized state apparatus (Orwell, 1938).
 - **Rojava (Autonomous Administration of North and East Syria)**: influenced by Murray Bookchin's libertarian municipalism and "democratic confederalism," Kurdish and allied communities developed a decentralized governance system based on local neighborhood communes and gender equality.
 
 ## Sources
 
 - Proudhon, Pierre-Joseph. *What Is Property?* 1840. Translated by Donald R. Kelley and Bonnie G. Smith. Cambridge: Cambridge University Press, 1994.
+- Proudhon, Pierre-Joseph. *General Idea of the Revolution in the Nineteenth Century*. 1851. Translated by John Beverley Robinson. 1923.
 - Bakunin, Mikhail. *Statism and Anarchy*. 1873. Edited by Marshall Shatz. Cambridge: Cambridge University Press, 1990.
 - Kropotkin, Peter. *Mutual Aid: A Factor of Evolution*. London: Heinemann, 1902.
 - Orwell, George. *Homage to Catalonia*. London: Secker and Warburg, 1938.

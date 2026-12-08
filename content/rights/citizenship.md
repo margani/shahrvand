@@ -39,15 +39,17 @@ Non-citizens can also acquire citizenship through **naturalization**, a legal pr
 
 - **Ancient Athens vs. Rome**: Athens practiced an exclusionary, highly participatory direct citizenship restricted to free native males; the Roman Republic and Empire transformed citizenship into a legal status (*civitas*) that could be extended to conquered peoples, providing legal protection across imperial territories.
 - **Statelessness and the Rohingya**: stripped of Myanmar citizenship under the 1982 Citizenship Law, over one million Rohingya people were rendered stateless, denying them travel documents, higher education, and legal protection, culminating in mass displacement in 2017.
-- **Iran**: citizenship is governed under the Civil Code primarily by *jus sanguinis* (Article 976), granting Iranian nationality automatically to children of Iranian fathers. Until recent legal reforms in 2019, Iranian mothers married to foreign nationals (such as Afghan refugees) could not pass citizenship to their children born in Iran, creating widespread documentation and residency vulnerabilities for thousands of children.
+- **Iran**: citizenship is governed under the Civil Code primarily by *jus sanguinis* (Article 976), granting Iranian nationality automatically to children of Iranian fathers. Before a 2019 reform, children born in Iran to Iranian mothers and foreign fathers (many of them Afghan) could not apply for nationality until adulthood, leaving many without documents. The reform lets mothers apply for their children, but it is still not automatic as it is through the father, and it requires clearance from the Intelligence Ministry and the intelligence organisation of the Revolutionary Guards.
 
 ## Sources
 
 - Marshall, T. H. *Citizenship and Social Class and Other Essays*. Cambridge: Cambridge University Press, 1950.
 - Arendt, Hannah. *The Origins of Totalitarianism*. New York: Harcourt, Brace & World, 1951.
 - Shachar, Ayelet. *The Birthright Lottery: Citizenship and Global Inequality*. Cambridge, MA: Harvard University Press, 2009.
-- Pocock, J. G. A. "The Ideal of Citizenship since Classical Times." In *The Citizenship Debates*, edited by Gershon Shafir, 31–41. Minneapolis: University of Minnesota Press, 1998.
+- Pocock, J. G. A. "The Ideal of Citizenship since Classical Times." In *The Citizenship Debates*, edited by Gershon Shafir. Minneapolis: University of Minnesota Press, 1998.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
+- Human Rights Watch. *Reforms Will Grant Nationality to Children of Iranian Women*. 3 October 2019. https://www.hrw.org/news/2019/10/03/reforms-will-grant-nationality-children-iranian-women (Accessed 8 December 2026).
+- Human Rights Watch. *“An Open Prison without End”: Myanmar’s Mass Detention of Rohingya in Rakhine State*. 8 October 2020. https://www.hrw.org/report/2020/10/08/open-prison-without-end/myanmars-mass-detention-rohingya-rakhine-state (Accessed 8 December 2026).
 
 ## Further reading
 

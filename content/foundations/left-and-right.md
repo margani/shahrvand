@@ -46,14 +46,14 @@ Because modern political issues cannot be reduced to a single axis, political sc
 
 ## Sources
 
-- Bobbio, Norberto. *Left and Right: The Significance of a Political Distinction*. Translated by Allan Cameron. Chicago: University of Chicago Press, 1996.
-- Lukes, Steven. "Epilogue: The Grand Dichotomy of the Twentieth Century." In *The Left-Right Dimension*, edited by Norberto Bobbio. University of Chicago Press, 1996.
+- Bobbio, Norberto. *Left and Right: The Significance of a Political Distinction*. Translated by Allan Cameron. Cambridge: Polity Press, 1996.
+- Lukes, Steven. "Epilogue: The Grand Dichotomy of the Twentieth Century." In *The Cambridge History of Twentieth-Century Political Thought*, edited by Terence Ball and Richard Bellamy, 602–626. Cambridge University Press, 2003. https://doi.org/10.1017/chol9780521563543.030 (Accessed 8 December 2026).
 - Heywood, Andrew. *Political Ideologies: An Introduction*. 7th ed. London: Red Globe Press, 2021.
 - Kitschelt, Herbert. *The Transformation of European Social Democracy*. Cambridge: Cambridge University Press, 1994.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 
 ## Further reading
 
-- Bobbio, Norberto. *Left and Right*. University of Chicago Press, 1996 — the definitive philosophical treatment of the divide.
+- Bobbio, Norberto. *Left and Right*. Polity Press, 1996 — the definitive philosophical treatment of the divide.
 - Freeden, Michael. *Ideology: A Very Short Introduction*. Oxford University Press, 2003.
 - Related topics: [Political ideologies](political-ideologies), [Liberalism](liberalism), [Socialism and social democracy](socialism-and-social-democracy), [Conservatism](conservatism).

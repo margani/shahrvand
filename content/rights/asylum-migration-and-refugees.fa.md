@@ -16,11 +16,11 @@ description: تمایز حقوقی میان مهاجر و پناهنده، تع�
 ## چگونه کار می‌کند
 مدیریت بین‌المللی و داخلی مهاجرت بر اصول و نهادهای حقوقی مشخصی استوار است:
 
-۱. **کنوانسیون ۱۹۵۱ پناهندگان و پروتکل ۱۹۶۷**: ۱۴۶ دولت عضو کنوانسیون و ۱۴۷ دولت عضو پروتکل‌اند (۱۴۹ دولت دست‌کم عضو یکی از این دو). این اسناد وضعیت پناهندگی را تعریف می‌کنند و حقوق پناهندگان در کشور میزبان، از جمله دسترسی به دادگاه، آموزش و مدارک هویتی، را برمی‌شمرند.
-۲. **اصل عدم بازگرداندن (Non-refoulement)**: سنگ‌بنای حقوق بین‌الملل پناهندگان (مادهٔ ۳۳ کنوانسیون ۱۹۵۱) که دولت‌ها را از اخراج یا بازگرداندن پناهندگان به سرزمینی که جان یا آزادی‌شان در آن در خطر است منع می‌کند.
-۳. **رسیدگی به پناهندگی و حمایت موقت**: درخواست‌های پناهندگی معمولاً به‌صورت فردی از سوی مقامات ملی، و در برخی کشورها از سوی کمیساریای عالی پناهندگان، بررسی می‌شود؛ در ورودهای گسترده، دولت‌ها گاه به کل یک گروه حمایت می‌دهند، یا به‌صورت موقت (مانند کاری که اتحادیهٔ اروپا در ۲۰۲۲ برای گریختگان از اوکراین کرد) یا بر پایهٔ شناسایی گروهی (*prima facie*).
-۴. **روادید و مهاجرت کاری**: مهاجرت اقتصادی عمدتاً تابع قواعد خود هر دولت است—سهمیهٔ روادید، نظام‌های امتیازی مهارت یا توافق‌های دوجانبهٔ کارگر مهمان—نه تعهدات حمایت بین‌المللی؛ هرچند کارگران مهاجر از حقوق بنیادین بشری و کاری برخوردار می‌مانند.
-۵. **برون‌سپاری و کنترل مرزها**: بسیاری از کشورهای ثروتمند سیاست‌های بازدارنده‌ای به کار می‌گیرند—از جمله جریمهٔ شرکت‌های حمل‌ونقل، موانع فیزیکی و توافق با کشورهای ترانزیت یا ثالث، که برخی شامل رسیدگی به درخواست‌ها در خارج از خاک خودشان است—تا مانع رسیدن پناهجویان به سرزمین خود شوند.
+1. **کنوانسیون ۱۹۵۱ پناهندگان و پروتکل ۱۹۶۷**: ۱۴۶ دولت عضو کنوانسیون و ۱۴۷ دولت عضو پروتکل‌اند (۱۴۹ دولت دست‌کم عضو یکی از این دو). این اسناد وضعیت پناهندگی را تعریف می‌کنند و حقوق پناهندگان در کشور میزبان، از جمله دسترسی به دادگاه، آموزش و مدارک هویتی، را برمی‌شمرند.
+2. **اصل عدم بازگرداندن (Non-refoulement)**: سنگ‌بنای حقوق بین‌الملل پناهندگان (مادهٔ ۳۳ کنوانسیون ۱۹۵۱) که دولت‌ها را از اخراج یا بازگرداندن پناهندگان به سرزمینی که جان یا آزادی‌شان در آن در خطر است منع می‌کند.
+3. **رسیدگی به پناهندگی و حمایت موقت**: درخواست‌های پناهندگی معمولاً به‌صورت فردی از سوی مقامات ملی، و در برخی کشورها از سوی کمیساریای عالی پناهندگان، بررسی می‌شود؛ در ورودهای گسترده، دولت‌ها گاه به کل یک گروه حمایت می‌دهند، یا به‌صورت موقت (مانند کاری که اتحادیهٔ اروپا در ۲۰۲۲ برای گریختگان از اوکراین کرد) یا بر پایهٔ شناسایی گروهی (*prima facie*).
+4. **روادید و مهاجرت کاری**: مهاجرت اقتصادی عمدتاً تابع قواعد خود هر دولت است—سهمیهٔ روادید، نظام‌های امتیازی مهارت یا توافق‌های دوجانبهٔ کارگر مهمان—نه تعهدات حمایت بین‌المللی؛ هرچند کارگران مهاجر از حقوق بنیادین بشری و کاری برخوردار می‌مانند.
+5. **برون‌سپاری و کنترل مرزها**: بسیاری از کشورهای ثروتمند سیاست‌های بازدارنده‌ای به کار می‌گیرند—از جمله جریمهٔ شرکت‌های حمل‌ونقل، موانع فیزیکی و توافق با کشورهای ترانزیت یا ثالث، که برخی شامل رسیدگی به درخواست‌ها در خارج از خاک خودشان است—تا مانع رسیدن پناهجویان به سرزمین خود شوند.
 
 ## نکات مورد مناقشه
 سیاست‌های مهاجرت و پناهندگی مناقشات عمیق فلسفی و عملی برمی‌انگیزد.
@@ -38,10 +38,12 @@ description: تمایز حقوقی میان مهاجر و پناهنده، تع�
 - United Nations Treaty Collection. *Convention relating to the Status of Refugees* (Geneva, 28 July 1951), status of ratification. https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-2&chapter=5&Temp=mtdsg2&clang=_en (Accessed 8 December 2026).
 - United Nations Treaty Collection. *Protocol relating to the Status of Refugees* (New York, 31 January 1967), status of ratification. https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-5&chapter=5&Temp=mtdsg2&clang=_en (Accessed 8 December 2026).
 - United Nations. *Universal Declaration of Human Rights* (Article 14). 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights (Accessed 8 December 2026).
-- UNHCR. *Over one million sea arrivals reach Europe in 2015*. 30 December 2015. https://webarchive.archive.unhcr.org/20160217204155mp_/http://www.unhcr.org/5683d0b56.html
+- UNHCR. *Over one million sea arrivals reach Europe in 2015*. 30 December 2015.
 - UNHCR. *Global Trends 2025*. UNHCR, June 2026.
-- UNHCR. *Mid-Year Trends 2025*. UNHCR, November 2025.
+- UNHCR. *Mid-Year Trends 2025*. UNHCR, November 2025. https://www.uno-fluechtlingshilfe.de/fileadmin/user_upload/mid-year-trends-report-2025.pdf (copy hosted by UNO-Fluechtlingshilfe; Accessed 8 December 2026).
 - UNHCR. *Iran–Afghanistan Returns Emergency Response*, update no. 33, as of 12 September 2026. https://www.ecoi.net/en/file/local/2145851/Iran-Afghanistan%20Returns%20Emergency%20Response%2033%20-%2012%20September%202026.pdf (Accessed 8 December 2026).
+- European Council. *EU-Turkey statement, 18 March 2016*. Press release 144/16 (copy hosted by Statewatch). https://www.statewatch.org/news/2016/march/eu-turkey-statement-18-3-16.pdf (Accessed 8 December 2026).
+- European Commission. *The European Union and Tunisia: political agreement on a comprehensive partnership package*. 16 July 2023. https://enlargement.ec.europa.eu/news/european-union-and-tunisia-political-agreement-comprehensive-partnership-package-2023-07-16_en (Accessed 8 December 2026).
 - Betts, Alexander, and Paul Collier. *Refuge: Rethinking Refugee Policy in a Changing World*. Oxford: Oxford University Press, 2017.
 - Miller, David. *Strangers in Our Midst: The Political Philosophy of Immigration*. Cambridge: Harvard University Press, 2016.
 

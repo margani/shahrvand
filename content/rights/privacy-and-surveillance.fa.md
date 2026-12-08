@@ -15,7 +15,7 @@ description: حریم خصوصی حق رهایی از مداخله‌ی خودس
 
 ### ابعاد چهارگانه‌ی حق حریم خصوصی
 
-حقوق اساسی و معاهدات بین‌المللی حریم خصوصی را به چهار قلمرو تقسیم می‌کنند (Westin, 1967; Bygrave, 2002):
+حریم خصوصی را اغلب زیر چهار عنوان هم‌پوشان بررسی می‌کنند:
 
 - **حریم فیزیکی و مکانی**: مصونیت جسم انسان از بازرسی‌های تحقیرآمیز و ممنوعیت تفتیش خانه و محل کار بدون حکم دادگاه.
 - **حریم ارتباطات**: محرمانگی نامه‌ها، تماس‌های تلفنی و پیام‌های خصوصی در پیام‌رسان‌ها.
@@ -35,7 +35,7 @@ description: حریم خصوصی حق رهایی از مداخله‌ی خودس
 
 ## نمونه‌ها
 
-- **اشتازی در آلمان شرقی (۱۹۵۰–۱۹۸۹)**: مخوف‌ترین نظام نظارتی قرن بیستم؛ با ۹۰ هزار مأمور رسمی و ۱۷۰ هزار مخبر غیررسمی، برای یک‌سوم جمعیت کشور پرونده‌های جاسوسی سری تشکیل داد.
+- **اشتازی در آلمان شرقی (۱۹۵۰–۱۹۸۹)**: از فراگیرترین نظام‌های شناخته‌شده‌ی نظارت داخلی؛ تا ۱۹۸۹ حدود ۹۱ هزار کارمند تمام‌وقت و حدود ۱۸۹ هزار همکار غیررسمی (*Inoffizielle Mitarbeiter*) داشت.
 - **مقررات حفاظت از داده‌های اروپا (GDPR، ۲۰۱۸)**: پیشرفته‌ترین نظام حقوقی جهان برای مهار شرکت‌های دیجیتال؛ با اعطای «حق فراموش‌شدن» و جریمه‌های سنگین نقض محرمانگی داده‌ها.
 - **ایران**: زیرساخت‌های ارتباطی کشور تحت نظارت نهادهای امنیتی سامان یافته است؛ پروژه‌ی «شبکه‌ی ملی اطلاعات» امکان قطع یا کُند کردن اینترنت جهانی در هنگام اعتراضات را فراهم آورده، فیلترینگ گسترده اعمال می‌شود و پلتفرم‌های بومی تحت نظارت دولت هدایت می‌شوند.
 
@@ -47,6 +47,9 @@ description: حریم خصوصی حق رهایی از مداخله‌ی خودس
 - United Nations. *International Covenant on Civil and Political Rights* (Article 17). 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - UN General Assembly. Resolution 68/167: *The right to privacy in the digital age*. 2013. https://undocs.org/A/RES/68/167. Accessed 24 November 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge University Press, 2008.
+- Bundesarchiv. *Hauptamtlicher Mitarbeiter* (MfS-Lexikon). https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/hauptamtlicher-mitarbeiter/ (Accessed 8 December 2026).
+- Bundesarchiv, Stasi Records Archive. *The Unofficial Collaborators of the MfS*. https://www.bundesarchiv.de/en/stasi-records-archive/education/what-was-the-state-security/the-unofficial-collaborators-of-the-mfs/ (Accessed 8 December 2026).
+- Freedom House. *Freedom on the Net 2025: Iran*. 2025. https://freedomhouse.org/country/iran/freedom-net/2025 (Accessed 8 December 2026).
 
 ## مطالعه‌ی بیشتر
 

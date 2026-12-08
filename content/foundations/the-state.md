@@ -22,7 +22,7 @@ The state is the main framework through which political power is organised today
 
 The defining feature of a state is sovereignty: supreme authority within its territory and independence from external control. Sovereignty has two faces:
 
-- **Internal sovereignty**: the state's authority over everyone within its borders. The sociologist Max Weber defined the state as the entity that "successfully claims the monopoly of the legitimate use of physical force within a given territory" (Weber, 1919).
+- **Internal sovereignty**: the state's authority over everyone within its borders. The sociologist Max Weber defined the state as the entity that "(successfully) claims the monopoly of the legitimate use of physical force within a given territory" (Weber, 1919).
 - **External sovereignty**: recognition by other states that this entity governs its territory independently. The United Nations system is built on this principle (UN Charter, Article 2).
 
 ### How states form
@@ -33,7 +33,7 @@ States have arisen through conquest, colonisation, revolution, negotiation, or t
 
 - **Is the state necessary?** Anarchists argue that the state is inherently coercive and should be replaced by voluntary association. Socialists in the Marxist tradition have viewed the state as a tool of class domination, though they disagree on whether it should be seized and transformed or abolished. Liberals and conservatives generally accept the state as necessary but differ on how large and active it should be.
 - **Failed states**: when a government loses effective control of its territory, the entity may be described as a "failed state." This label is contested: critics argue it reflects the perspective of powerful states and ignores why institutions collapsed, often due to colonialism or external intervention.
-- **Whose sovereignty?** The concept of state sovereignty can conflict with human rights. The doctrine of "Responsibility to Protect" (R2P), endorsed by the UN General Assembly in 2005, holds that sovereignty entails a responsibility to protect populations from genocide, war crimes, ethnic cleansing, and crimes against humanity — and that the international community may act when a state manifestly fails to do so (UN General Assembly Resolution 60/1, 2005).
+- **Whose sovereignty?** The concept of state sovereignty can conflict with human rights. The doctrine of "Responsibility to Protect" (R2P), endorsed by the UN General Assembly in 2005, holds that sovereignty entails a responsibility to protect populations from genocide, war crimes, ethnic cleansing, and crimes against humanity — and that the international community may take collective action through the UN Security Council when a state manifestly fails to do so (UN General Assembly Resolution 60/1, 2005).
 
 ## Examples
 
@@ -46,7 +46,7 @@ States have arisen through conquest, colonisation, revolution, negotiation, or t
 - Montevideo Convention on the Rights and Duties of States. 26 December 1933. https://www.jus.uio.no/english/services/library/treaties/01/1-02/rights-duties-states.html. Accessed 24 November 2026.
 - Weber, Max. "Politics as a Vocation." 1919. In *From Max Weber: Essays in Sociology*, edited by H. H. Gerth and C. Wright Mills. New York: Oxford University Press, 1946.
 - United Nations. *Charter of the United Nations*. 1945. https://www.un.org/en/about-us/un-charter. Accessed 24 November 2026.
-- UN General Assembly. *2005 World Summit Outcome*. Resolution 60/1. 2005. https://www.un.org/en/development/desa/population/migration/generalassembly/docs/globalcompact/A_RES_60_1.pdf. Accessed 24 November 2026.
+- UN General Assembly. *2005 World Summit Outcome*. Resolution 60/1. 2005. https://docs.un.org/en/A/RES/60/1. Accessed 8 December 2026.
 - Osiander, Andreas. "Sovereignty, International Relations, and the Westphalian Myth." *International Organization* 55, no. 2 (2001): 251–287.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 

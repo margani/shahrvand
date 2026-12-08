@@ -16,7 +16,7 @@ For individual citizens, foreign policy decisions determine whether their nation
 ## How it works
 The international system functions through several structural principles and institutions:
 
-1. **State Sovereignty and Anarchy**: Originating in the 1648 Peace of Westphalia, state sovereignty asserts that each state possesses exclusive political authority within its borders. Anarchy means that in the absence of a global police force, states must ultimately rely on "self-help."
+1. **State Sovereignty and Anarchy**: Conventionally traced to the 1648 Peace of Westphalia, state sovereignty asserts that each state possesses exclusive political authority within its borders. Anarchy means that in the absence of a global police force, states must ultimately rely on "self-help."
 2. **Balance of Power and Polarity**: States manage security through alliances and military deterrence. The international system can be unipolar (dominated by one superpower, as in the post-Cold War US era), bipolar (the US-Soviet Cold War), or multipolar (multiple competing powers, as in 19th-century Europe and increasingly today).
 3. **The Security Dilemma**: Coined by John Herz, this concept describes how actions taken by one state to increase its own security (such as building up arms) inadvertently threaten neighbours, triggering reciprocal military expansion and heightening the risk of unintended conflict.
 4. **International Law and Regimes**: Treaties, customary international law, and multilateral forums (such as the United Nations and the International Court of Justice) provide rules and norms that facilitate cooperation and reduce transaction costs.
@@ -25,7 +25,7 @@ The international system functions through several structural principles and ins
 ## Contested points
 The governing logic of international politics is contested among three foundational paradigms:
 
-Realists (such as Hans Morgenthau and Kenneth Waltz) argue that international politics is an unending, zero-sum struggle for survival and power under anarchy. In their view, moral values and international institutions are largely illusions; states act exclusively out of national self-interest, and peace is maintained only through a robust balance of military power and deterrence.
+Realists (such as Hans Morgenthau and Kenneth Waltz) argue that international politics is an unending, zero-sum struggle for survival and power under anarchy. In their view, moral values and international institutions count for little against power; states act chiefly out of national self-interest, and peace is maintained only through a robust balance of military power and deterrence.
 
 Liberals and Neoliberal Institutionalists (such as Robert Keohane and Joseph Nye) contest this pessimism. They argue that economic interdependence, democratic governance ("democratic peace theory"), and international institutions enable durable cooperation. By creating shared rules, monitoring compliance, and fostering trade, international institutions can mitigate anarchy and generate positive-sum collective outcomes.
 

@@ -26,7 +26,7 @@ At its most basic, politics answers three questions: Who decides? By what rules?
 
 There is no single agreed definition of politics. Two prominent views illustrate the range:
 
-- **Politics as the art of government.** On this view, politics is what governments and state officials do: legislating, taxing, waging war, conducting diplomacy. This is the older, narrower meaning, found in Aristotle's *Politics* (c. 350 BCE), where he called the human being a "political animal" because people naturally live in organised communities.
+- **Politics as the art of government.** On this view, politics is what governments and state officials do: legislating, taxing, waging war, conducting diplomacy. The word itself goes back to the Greek *polis*, or city-state, whose affairs are the subject of Aristotle's *Politics* (c. 350 BCE), where he called the human being a "political animal" because people naturally live in organised communities.
 - **Politics as power relations everywhere.** A broader view, associated with the political scientist Harold Lasswell, defines politics as "who gets what, when, how" (Lasswell, 1936). Feminist scholars extended this further: Kate Millett argued in *Sexual Politics* (1970) that power relations in families and workplaces are also political.
 
 Neither view is "correct" in a factual sense; each highlights different aspects of collective life. This site uses the broader sense — decisions about shared rules, wherever they occur — while focusing on government and public institutions.
@@ -35,7 +35,7 @@ Neither view is "correct" in a factual sense; each highlights different aspects 
 
 - **Athens, 5th century BCE**: Male citizens voted directly on laws in the *ekklesia* (assembly), one of the earliest documented democratic systems. Women, enslaved people, and non-citizens were excluded.
 - **Iran, 1906–1911**: The Constitutional Revolution (انقلاب مشروطه) established Iran's first parliament (Majles) and constitution, shifting some power from the Qajar monarchy to elected representatives.
-- **South Africa, 1994**: The first universal-suffrage election ended the apartheid system, in which political rights had been restricted by race since 1948.
+- **South Africa, 1994**: The first universal-suffrage election ended the apartheid system, formalised from 1948 on top of earlier racial restrictions on political rights.
 
 ## Sources
 

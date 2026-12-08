@@ -26,11 +26,11 @@ Historically, political scientists classify parties into several organisational 
 
 Political scientist Giovanni Sartori (1976) developed the foundational framework classifying party systems:
 
-- **Dominant-party systems**: one party regularly wins elections and controls government over decades despite open competition (e.g., the Liberal Democratic Party in Japan for much of the post-1955 era; the African National Congress in South Africa since 1994).
+- **Dominant-party systems**: one party regularly wins elections and controls government over decades despite open competition (e.g., the Liberal Democratic Party in Japan for much of the post-1955 era; the African National Congress in South Africa, which held a parliamentary majority from 1994 to 2024 and has since led a coalition).
 - **Two-party systems**: two major parties dominate elections and alternate in power, typically encouraged by first-past-the-post [voting rules](elections-and-voting-systems) (e.g., the United States and the United Kingdom).
 - **Moderate multi-party systems**: between three and five main parties compete, generally forming moderate coalitions near the political center (e.g., Germany, the Netherlands).
 - **Polarized multi-party systems**: numerous parties compete across wide ideological chasms, often featuring anti-system or radical fringes that make consensus difficult.
-- **Single-party (monopoly) systems**: only one ruling party is legally permitted or possesses monopolistic state control, characteristic of authoritarian and totalitarian states (e.g., the Communist Party of China).
+- **Single-party (monopoly) systems**: only one ruling party is legally permitted or possesses monopolistic state control, characteristic of authoritarian and totalitarian states (e.g., the Communist Party of China or of the former Soviet Union).
 
 ## Contested points
 
@@ -42,7 +42,7 @@ Political scientist Giovanni Sartori (1976) developed the foundational framework
 
 - **United States**: a classic two-party system structured by single-member districts and direct primaries, where the Democratic and Republican parties have monopolized national politics since the mid-19th century.
 - **Germany**: a moderate multi-party system shaped by mixed-member proportional representation, where parties such as the Christian Democrats (CDU/CSU) and Social Democrats (SPD) regularly govern through formal coalition agreements with smaller parties (FDP, Greens).
-- **Iran**: under Mohammad Reza Shah, Iran shifted from a competitive royal-monitored system to a mandatory single-party regime with the creation of the Rastakhiz (Resurgence) Party in 1975, which dissolved all legal opposition parties until the 1979 revolution.
+- **Iran**: under Mohammad Reza Shah, Iran moved to a single-party system in 1975: the existing officially sanctioned parties (including Iran Novin and Mardom) were dissolved into the new Rastakhiz (Resurgence) Party, which citizens were pressed to join.
 
 ## Sources
 

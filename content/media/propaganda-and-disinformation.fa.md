@@ -16,11 +16,11 @@ description: روش‌ها، روان‌شناسی و ساختار نهادی ن
 ## چگونه کار می‌کند
 کارزارهای معاصر پروپاگاندا از روان‌شناسی رفتار و معماری شبکه‌های اجتماعی برای نفوذ بهره می‌برند:
 
-۱. **تحریک عاطفی (Emotional Priming)**: ساخت پیام‌هایی با بار احساسی شدید مانند ترس، خشم یا نفرت. بررسی‌های شناختی نشان می‌دهد که پیام‌های برانگیزانندهٔ ترس، خردورزی انتقادی را دور می‌زنند و سریع‌تر هم‌رسانی می‌شوند.
-۲. **پروپاگاندای محاسباتی (Computational Propaganda)**: بهره‌گیری از ارتش ربات‌های مجازی، مزارع سایبری و حساب‌های جعلی هماهنگ برای داغ کردن یک کلیدواژه یا ترند، تا تصویری دروغین از خواست همگانی (astroturfing) ساخته شود.
-۳. **الگوی شیلنگ آتش‌نشانی دروغ (Firehose of Falsehood)**: پژوهشگران نشان داده‌اند که پروپاگاندای مدرن حجم عظیمی از دروغ‌های مکرر و گاه متناقض را به سرعت در فضای رسانه‌ای پمپاژ می‌کند. هدف لزوماً باورپذیر کردن یک دروغ نیست، بلکه سردرگم کردن مردم است تا به این نتیجه برسند که حقیقت اصلاً یافت‌شدنی نیست.
-۴. **پول‌شویی اطلاعاتی (Information Laundering)**: تولید خبر دروغ در اتاق‌های گفتگوی حاشیه‌ای یا پایگاه‌های گمنام، بازنشر آن در وبلاگ‌های همسو، و در نهایت تبدیل آن به منبع سخنان سیاستمداران شناخته‌شده.
-۵. **ریزهدف‌گیری (Microtargeting)**: استفاده از داده‌های کاربران شبکه‌های دیجیتال برای ارسال پیام‌های فریبکارانهٔ شخصی‌سازی‌شده متناسب با ترس‌ها و تعصبات هر قشر خاص.
+1. **تحریک عاطفی (Emotional Priming)**: ساخت پیام‌هایی با بار احساسی شدید مانند ترس، خشم یا نفرت. بررسی‌های شناختی نشان می‌دهد که پیام‌های برانگیزانندهٔ ترس، خردورزی انتقادی را دور می‌زنند و سریع‌تر هم‌رسانی می‌شوند.
+2. **پروپاگاندای محاسباتی (Computational Propaganda)**: بهره‌گیری از ارتش ربات‌های مجازی، مزارع سایبری و حساب‌های جعلی هماهنگ برای داغ کردن یک کلیدواژه یا ترند، تا تصویری دروغین از خواست همگانی (astroturfing) ساخته شود.
+3. **الگوی شیلنگ آتش‌نشانی دروغ (Firehose of Falsehood)**: پژوهشگران نشان داده‌اند که پروپاگاندای مدرن حجم عظیمی از دروغ‌های مکرر و گاه متناقض را به سرعت در فضای رسانه‌ای پمپاژ می‌کند. هدف لزوماً باورپذیر کردن یک دروغ نیست، بلکه سردرگم کردن مردم است تا به این نتیجه برسند که حقیقت اصلاً یافت‌شدنی نیست.
+4. **پول‌شویی اطلاعاتی (Information Laundering)**: تولید خبر دروغ در اتاق‌های گفتگوی حاشیه‌ای یا پایگاه‌های گمنام، بازنشر آن در وبلاگ‌های همسو، و در نهایت تبدیل آن به منبع سخنان سیاستمداران شناخته‌شده.
+5. **ریزهدف‌گیری (Microtargeting)**: استفاده از داده‌های کاربران شبکه‌های دیجیتال برای ارسال پیام‌های فریبکارانهٔ شخصی‌سازی‌شده متناسب با ترس‌ها و تعصبات هر قشر خاص.
 
 ## نکات مورد مناقشه
 تنظیم‌گری و مقابله با اطلاعات نادرست چالش‌های عمیق حقوقی و اخلاقی در جوامع آزاد به همراه دارد.
@@ -34,16 +34,17 @@ description: روش‌ها، روان‌شناسی و ساختار نهادی ن
 ## نمونه‌ها
 یک نمونهٔ برجستهٔ قرن بیستم، وزارت تبلیغات رایش در آلمان نازی به رهبری یوزف گوبلس بود. این دستگاه با استفاده از رادیو، سینما و مطبوعات، کارزاری گسترده برای غیرانسانی جلوه دادن یهودیان و توجیه تجاوزگری نظامی و هولوکاست به راه انداخت.
 
-در دوران معاصر، آژانس تحقیقات اینترنتی روسیه (IRA) در سن‌پترزبورگ از طریق شبکه‌ای هماهنگ از حساب‌های جعلی در انتخابات ۲۰۱۶ آمریکا و جریان اشغال کریمه در ۲۰۱۴ کارزارهای روانی به راه انداخت تا با دامن زدن به مناقشات نژادی و هویتی، شکاف‌های داخلی جامعهٔ هدف را تشدید کند.
+در دوران معاصر، آژانس تحقیقات اینترنتی روسیه (IRA) در سن‌پترزبورگ از طریق شبکه‌ای هماهنگ از حساب‌های جعلی کارزارهای گسترده‌ی نفوذ در شبکه‌های اجتماعی، از جمله پیرامون انتخابات ۲۰۱۶ آمریکا، به راه انداخت تا با دامن زدن به مناقشات نژادی و هویتی، شکاف‌های داخلی جامعهٔ هدف را تشدید کند.
 
-در ایران، دستگاه پروپاگاندای رسمی با هدایت شورای عالی امنیت ملی، صدا و سیما و قرارگاه‌های سایبری سپاه فعالیت می‌کند. نهادهای پژوهشی مستقل شبکه‌های گسترده‌ای از وب‌سایت‌های جعلی بین‌المللی وابسته به حکومت ایران (مانند اتحادیهٔ بین‌المللی رسانه‌های مجازی - IUVM) را شناسایی کرده‌اند که کارزار اطلاعات گمراه‌کننده پیش می‌بردند. در داخل کشور نیز، دستگاه‌های حاکمیتی با طرح «جهاد تبیین» روایت‌های دولتی را ترویج کرده و هم‌زمان گزارش‌های رسانه‌های مستقل پیرامون اعتراضات مردمی، فساد مالی و بحران‌های زیست‌محیطی را با برچسب «تشویش اذهان عمومی» و «نشر اکاذیب» سرکوب می‌کنند.
+در ایران، نهادهای رسمی و صدا و سیما روایت‌های حکومت را ترویج می‌کنند. پژوهشگران مستقل همچنین وب‌سایت‌هایی را شناسایی کرده‌اند که پیام‌های رسمی ایران را بدون روشن کردن خاستگاه آن به مخاطبان خارجی می‌رسانند، مانند مجموعه‌ای با نام «اتحادیهٔ بین‌المللی رسانه‌های مجازی» (IUVM) که در سال ۲۰۱۸ افشا شد. در داخل کشور نیز، دستگاه‌های حاکمیتی با طرح «جهاد تبیین» روایت‌های دولتی را ترویج کرده و هم‌زمان گزارش‌های رسانه‌های مستقل پیرامون اعتراضات مردمی، فساد مالی و بحران‌های زیست‌محیطی را با برچسب «تشویش اذهان عمومی» و «نشر اکاذیب» سرکوب می‌کنند.
 
 ## منابع
-- Wardle, Claire, and Hossein Derakhshan. *Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making*. Strasbourg: Council of Europe, 2017. https://rm.coe.int/information-disorder-report-november-2017/1680764666 (Accessed 24 November 2026).
-- Paul, Christopher, and Miriam Matthews. "The Russian 'Firehose of Falsehood' Propaganda Model." *RAND Corporation*, 2016. https://www.rand.org/pubs/perspectives/PE198.html (Accessed 24 November 2026).
+- Wardle, Claire, and Hossein Derakhshan. *Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making*. Strasbourg: Council of Europe, 2017. https://rm.coe.int/information-disorder-report-november-2017/1680764666 (Accessed 8 December 2026).
+- Paul, Christopher, and Miriam Matthews. *The Russian "Firehose of Falsehood" Propaganda Model: Why It Might Work and Options to Counter It*. RAND Corporation, PE-198, 2016. https://www.rand.org/pubs/perspectives/PE198.html (Accessed 8 December 2026).
 - Woolley, Samuel C., and Philip N. Howard, eds. *Computational Propaganda: Political Parties, Politicians, and Automated Networks on Social Media*. Oxford: Oxford University Press, 2018.
 - Jowett, Garth S., and Victoria O'Donnell. *Propaganda & Persuasion*. 7th ed. Thousand Oaks: SAGE Publications, 2018.
-- Citizen Lab. *Burned After Reading: Endless Mayfly's Ephemeral Disinformation Campaign*. Toronto: Munk School of Global Affairs, University of Toronto, 2019. https://citizenlab.ca/2019/05/burned-after-reading-endless-mayflys-ephemeral-disinformation-campaign/ (Accessed 24 November 2026).
+- Citizen Lab. *Burned After Reading: Endless Mayfly's Ephemeral Disinformation Campaign*. Toronto: Munk School of Global Affairs, University of Toronto, 2019. https://citizenlab.ca/research/burned-after-reading-endless-mayflys-ephemeral-disinformation-campaign/ (Accessed 8 December 2026).
+- DFRLab. "#TrollTracker: An Iranian Messaging Laundromat." 29 August 2018. https://dfrlab.org/2018/08/29/trolltracker-an-iranian-messaging-laundromat/ (Accessed 8 December 2026).
 
 ## مطالعه‌ی بیشتر
 - Stanley, Jason. *How Propaganda Works*. Princeton: Princeton University Press, 2015.

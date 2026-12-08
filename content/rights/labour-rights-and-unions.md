@@ -45,6 +45,7 @@ In Iran, independent trade unions face severe legal and security barriers. Iran 
 - Human Rights Watch. *Iran: Release Detained Teacher Activists*. 5 May 2022. https://www.hrw.org/news/2022/05/05/iran-release-detained-teacher-activists (Accessed 8 December 2026).
 - International Transport Workers' Federation. *Trade unionists Reza Shahabi and Hassan Saeidi freed from Iranian prison*. September 2024. https://www.itfglobal.org/en/news/trade-unionists-reza-shahabi-and-hassan-saeidi-freed-iranian-prison (Accessed 8 December 2026).
 - Nomani, Farhad, and Sohrab Behdad. *Class and Labor in Iran: Did the Revolution Matter?* Syracuse: Syracuse University Press, 2006.
+- Institute of National Remembrance (Poland). "The Anniversary of Solidarity: A Legacy of Freedom." https://eng.ipn.gov.pl/en/news/11979,The-Anniversary-of-Solidarity-A-Legacy-of-Freedom.html (Accessed 8 December 2026).
 
 ## Further reading
 - Visser, Jelle. *Trade Unions in the Balance*. Geneva: ILO ACTRAV Working Paper, 2019.

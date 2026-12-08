@@ -15,7 +15,7 @@ description: قانون اساسی مجموعه‌ی بنیادین قواعدی
 
 ### قوانین اساسی مدون و نامدون
 
-بیشتر دولت‌ها دارای سندی واحد و مدون هستند — الگویی که پس از تصویب قانون اساسی ایالات متحده در ۱۷۸۸ رواج یافت. چند کشور معدود — به‌ویژه بریتانیا، نیوزیلند و اسرائیل — قانون اساسی نامدون دارند و بر مجموعه‌ای از قوانین موضوعه، آرای قضایی و عرف‌های سیاسی تکیه می‌کنند.
+بیشتر دولت‌ها دارای سندی واحد و مدون هستند — الگویی که پس از تصویب قانون اساسی ایالات متحده در ۱۷۸۸ رواج یافت. چند کشور معدود — به‌ویژه بریتانیا، نیوزیلند و اسرائیل — قانون اساسی نامدون دارند: به جای یک سند واحد، بر مجموعه‌ای از قوانین موضوعه (از جمله «قوانین پایه»ی مکتوب در اسرائیل)، آرای قضایی و عرف‌های سیاسی تکیه می‌کنند.
 
 ### مؤلفه‌های اصلی
 
@@ -45,9 +45,9 @@ description: قانون اساسی مجموعه‌ی بنیادین قواعدی
 
 - Bickel, Alexander M. *The Least Dangerous Branch: The Supreme Court at the Bar of Politics*. Indianapolis: Bobbs-Merrill, 1962.
 - Tocqueville, Alexis de. *Democracy in America*. 1835. Translated by H. C. Mansfield and D. Winthrop. Chicago: University of Chicago Press, 2000.
-- United States Constitution. 1788. National Archives. https://www.archives.gov/founding-docs/constitution. Accessed 24 November 2026.
-- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989. Accessed 24 November 2026.
-- Constitution of the Republic of South Africa. 1996. https://www.justice.gov.za/legislation/constitution/saconstitution-web-eng.pdf. Accessed 24 November 2026.
+- United States Constitution. 1788. National Archives. https://www.archives.gov/founding-docs/constitution. Accessed 8 December 2026.
+- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989. Accessed 8 December 2026.
+- Constitution of the Republic of South Africa. 1996. https://www.justice.gov.za/legislation/constitution/saconstitution-web-eng.pdf. Accessed 8 December 2026.
 - Ginsburg, Tom, and Aziz Z. Huq. *How to Save a Constitutional Democracy*. Chicago: University of Chicago Press, 2018.
 
 ## مطالعه‌ی بیشتر

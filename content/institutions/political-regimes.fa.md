@@ -18,10 +18,10 @@ description: نظام‌های سیاسی در شیوه‌ی توزیع قدرت
 دانشمندان علوم سیاسی رژیم‌ها را به سه دسته‌ی اصلی و یک گونه‌ی میانه تقسیم می‌کنند (Linz, 2000; Dahl, 1971):
 
 - **نظام‌های دموکراتیک (Democratic)**: نظام‌هایی که در آنها حاکمان از طریق [انتخابات](elections-and-voting-systems) آزاد، منصفانه و رقابتی با حق رأی همگانی برگزیده می‌شوند:
-  - *دموکراسی‌های لیبرال*: علاوه بر انتخابات آزاد، تفکیک قوا، دادگاه‌های مستقل و آزادی‌های فردی و رسانه‌ای را تضمین می‌کنند (مفهوم پلی‌آرشی دال).
+  - *دموکراسی‌های لیبرال*: علاوه بر انتخابات آزاد، تفکیک قوا، دادگاه‌های مستقل و آزادی‌های فردی و رسانه‌ای را تضمین می‌کنند (مفهومی نزدیک به «پلی‌آرشی» دال، هرچند نه یکسان با آن).
   - *دموکراسی‌های انتخاباتی (ناقص)*: انتخابات برگزار می‌شود، اما حقوق مدنی و حاکمیت قانون در آنها دچار ضعف‌های جدی است (Zakaria, 1997).
 - **نظام‌های اقتدارگرا (Authoritarian)**: حکومت‌هایی با تکثرگرایی سیاسی بسیار محدود که اپوزیسیون مستقل را برنمی‌تابند. برخلاف نظام‌های توتالیتر، حاکمان اقتدارگرا ممکن است خودمختاری اقتصادی، مذهبی یا اجتماعی محدودی را تا زمانی که تهدیدی برای انحصار سیاسی حکومت نباشد تحمل کنند (Linz, 2000).
-- **نظام‌های تمامیت‌خواه یا توتالیتر (Totalitarian)**: افراطی‌ترین شکل استبداد که در پی نفوذ همه‌جانبه در زیست عمومی و خصوصی شهروندان از طریق ایدئولوژی رسمی فراگیر، حزب انحصاری و دستگاه سرکوب و نظارت گسترده است (Arendt, 1951).
+- **نظام‌های تمامیت‌خواه یا توتالیتر (Totalitarian)**: افراطی‌ترین شکل استبداد که در پی نفوذ همه‌جانبه در زیست عمومی و خصوصی شهروندان از طریق ایدئولوژی رسمی فراگیر، حزب انحصاری و دستگاه سرکوب و نظارت گسترده است (Arendt, 1951; Friedrich and Brzezinski, 1956).
 
 ### رژیم‌های ترکیبی یا اقتدارگرایی رقابتی
 
@@ -44,6 +44,7 @@ description: نظام‌های سیاسی در شیوه‌ی توزیع قدرت
 - Linz, Juan J. *Totalitarian and Authoritarian Regimes*. Boulder: Lynne Rienner Publishers, 2000.
 - Dahl, Robert A. *Polyarchy: Participation and Opposition*. New Haven: Yale University Press, 1971.
 - Arendt, Hannah. *The Origins of Totalitarianism*. New York: Harcourt, Brace & World, 1951.
+- Friedrich, Carl J., and Zbigniew K. Brzezinski. *Totalitarian Dictatorship and Autocracy*. Cambridge, MA: Harvard University Press, 1956.
 - Levitsky, Steven, and Lucan A. Way. *Competitive Authoritarianism: Hybrid Regimes After the Cold War*. Cambridge University Press, 2010.
 - Levitsky, Steven, and Daniel Ziblatt. *How Democracies Die*. New York: Crown, 2018.
 - Zakaria, Fareed. "The Rise of Illiberal Democracy." *Foreign Affairs* 76, no. 6 (1997): 22–43.

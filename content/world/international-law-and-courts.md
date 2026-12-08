@@ -39,10 +39,17 @@ Iran is not a party to the ICC's Rome Statute, yet has often used the ICJ. Its c
 ## Sources
 - International Court of Justice. *Statute of the International Court of Justice*. San Francisco: United Nations, 1945. https://www.icj-cij.org/statute (Accessed 8 December 2026).
 - International Criminal Court. *Rome Statute of the International Criminal Court*. Rome, 1998. https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf (Accessed 8 December 2026).
-- International Criminal Court. *Deif* (case page: warrant withdrawn after his death). https://www.icc-cpi.int/defendant/deif
+- International Criminal Court. *Deif* (case page: warrant withdrawn after his death).
+- International Criminal Court. *ICC First verdict: Thomas Lubanga guilty of conscripting and enlisting children under the age of 15 and using them to participate in hostilities*. 2012. https://www.icc-cpi.int/news/icc-first-verdict-thomas-lubanga-guilty-conscripting-and-enlisting-children-under-age-15-and (Accessed 8 December 2026).
+- International Criminal Court. *Al Bashir* (case page). https://www.icc-cpi.int/darfur/albashir (Accessed 8 December 2026).
+- International Criminal Court. *Situation in Ukraine: ICC judges issue arrest warrants against Vladimir Vladimirovich Putin and Maria Alekseyevna Lvova-Belova*. 17 March 2023. https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and (Accessed 8 December 2026).
 - Lawfare. *ICC Issues Arrest Warrants for Netanyahu, Gallant, and Deif*. https://www.lawfaremedia.org/article/icc-issues-arrest-warrants-for-netanyahu--gallant--and-deif (Accessed 8 December 2026).
-- International Court of Justice. *Certain Iranian Assets (Islamic Republic of Iran v. United States of America)*, case page. https://www.icj-cij.org/case/164
+- International Court of Justice. *Certain Iranian Assets (Islamic Republic of Iran v. United States of America)*, case page. https://www.icj-cij.org/case/164 (Accessed 8 December 2026).
 - Just Security. *After ICJ's Certain Iranian Assets Judgment, Iran and the United States Both Claim Victory*. 2023. https://justsecurity.org/85982/after-icjs-certain-iranian-assets-judgment-iran-and-united-states-both-claim-victory (Accessed 8 December 2026).
+- International Court of Justice. *Aerial Incident of 3 July 1988 (Islamic Republic of Iran v. United States of America)*, case page. https://www.icj-cij.org/case/79 (Accessed 8 December 2026).
+- International Court of Justice. *Alleged Violations of the 1955 Treaty of Amity, Economic Relations, and Consular Rights (Islamic Republic of Iran v. United States of America)*, case page (order of 3 October 2018). https://www.icj-cij.org/case/175 (Accessed 8 December 2026).
+- Al-Monitor. "Swedish court confirms life sentence for Iran ex-prison official." December 2023. https://www.al-monitor.com/originals/2023/12/swedish-court-confirms-life-sentence-iran-ex-prison-official (Accessed 8 December 2026).
+- Al Jazeera. "Iran, Sweden exchange prisoners in Omani-mediated deal." 15 June 2024. https://www.aljazeera.com/news/2024/6/15/iran-sweden-exchange-prisoners-in-omani-mediated-deal (Accessed 8 December 2026).
 - Shaw, Malcolm N. *International Law*. 9th ed. Cambridge: Cambridge University Press, 2021.
 - Goldsmith, Jack L., and Eric A. Posner. *The Limits of International Law*. Oxford: Oxford University Press, 2005.
 - Sands, Philippe. *East West Street: On the Origins of "Genocide" and "Crimes Against Humanity"*. New York: Alfred A. Knopf, 2016.

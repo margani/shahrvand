@@ -31,18 +31,18 @@ In contrast, social democratic defenders argue that universal welfare programs a
 Another debate involves the challenge of demographic aging and immigration. As populations age and the ratio of retirees to active workers increases, financing pensions and long-term elderly care becomes acutely strained, sparking disputes over raising the retirement age versus expanding immigration to bolster the working-age tax base.
 
 ## Examples
-The foundational institutional blueprint for the modern comprehensive welfare state was the 1942 Beveridge Report in the United Kingdom. Written by economist William Beveridge, it proposed tackling the "Five Giant Evils" of Want, Disease, Ignorance, Squalor, and Idleness, culminating in the post-war creation of the National Health Service (NHS) in 1948 and universal family allowances.
+The foundational institutional blueprint for the modern comprehensive welfare state was the 1942 Beveridge Report in the United Kingdom. Written by economist William Beveridge, it proposed tackling the "Five Giant Evils" of Want, Disease, Ignorance, Squalor, and Idleness, culminating in the post-war creation of the National Health Service (NHS) in 1948 and family allowances for second and later children.
 
 In Scandinavia, Sweden's *Folkhemmet* ("the People's Home") policy, initiated by the Social Democrats in the 1930s, established a universalist welfare state combining free university education, national dental care, subsidised housing, and extensive paid parental leave, resulting in low poverty and high female labour force participation.
 
-In Iran, the welfare system is fragmented and oil-dependent. Following the 1979 Revolution, the state established religious foundations such as the Foundation of the Oppressed (*Bonyad-e Mostazafan*) and the Imam Khomeini Relief Committee (*Komiteh-ye Emdad*), alongside the Social Security Organization (Tamin-e Ejtemaie). Rather than providing universal tax-funded social rights, the Iranian state historically distributed welfare through universal subsidies on bread, fuel, and electricity, and discretionary handouts to regime loyalists. Rampant inflation and international sanctions have severely degraded the purchasing power of state pensions and healthcare coverage, leading to recurring strikes by retired workers demanding index-linked pensions.
+In Iran, the welfare system is fragmented and oil-dependent. Following the 1979 Revolution, the state established religious foundations such as the Foundation of the Oppressed (*Bonyad-e Mostazafan*) and the Imam Khomeini Relief Committee (*Komiteh-ye Emdad*), alongside the Social Security Organization (Tamin-e Ejtemaie). Rather than providing universal tax-funded social rights, the Iranian state historically distributed welfare through universal subsidies on bread, fuel, and electricity, and aid through foundations and committees that critics say favour government loyalists. Rampant inflation and international sanctions have severely degraded the purchasing power of state pensions and healthcare coverage, leading to recurring strikes by retired workers demanding index-linked pensions.
 
 ## Sources
 - Esping-Andersen, Gøsta. *The Three Worlds of Welfare Capitalism*. Princeton: Princeton University Press, 1990.
 - Beveridge, William. *Social Insurance and Allied Services* (The Beveridge Report). London: HMSO, Cmd. 6404, 1942.
 - Korpi, Walter. *The Democratic Class Struggle*. London: Routledge & Kegan Paul, 1983.
-- Harris, Kevan. *A Social Revolution: Politics and the Welfare State in Iran*. Oakland: University of California Press, 2017. https://doi.org/10.1525/luminos.38 (Accessed 24 November 2026).
-- International Labour Organization. *World Social Protection Report 2020–22: Social protection at the crossroads for a better world*. Geneva: ILO, 2021. https://www.ilo.org/publications/world-social-protection-report-2020-22 (Accessed 24 November 2026).
+- Harris, Kevan. *A Social Revolution: Politics and the Welfare State in Iran*. Oakland: University of California Press, 2017. https://www.ucpress.edu/books/a-social-revolution/paper (Accessed 8 December 2026).
+- International Labour Organization. *World Social Protection Report 2020–22: Social protection at the crossroads – in pursuit of a better future*. Geneva: ILO, 2021. https://www.ilo.org/publications/flagship-reports/world-social-protection-report-2020-22-social-protection-crossroads-%E2%80%93 (Accessed 8 December 2026).
 
 ## Further reading
 - Titmuss, Richard M. *Social Policy: An Introduction*. London: Allen & Unwin, 1974.

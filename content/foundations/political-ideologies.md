@@ -31,7 +31,7 @@ The widespread division of politics into "left" and "right" originated during th
 ## Contested points
 
 - **Are ideologies inherently dangerous dogmas?** Thinkers like Karl Popper (1945) warned that rigid ideologies encourage dogmatism, intolerance of criticism, and totalitarian coercion by claiming to possess absolute historical truth. Defenders counter that everyone possesses an underlying ideological worldview whether conscious of it or not, and that articulate ideologies make political values transparent and debatable.
-- **The "End of Ideology" thesis**: in the late 1950s and again after the collapse of the Soviet Union in 1989 (Fukuyama, 1992), scholars suggested that ideological conflict had ended with the universal triumph of liberal democratic capitalism. However, subsequent resurgences of populism, nationalism, socialist revival, and political Islam demonstrated that ideological contestation remains vigorous.
+- **The "End of Ideology" thesis**: in the late 1950s and again around the end of the Cold War, as communist rule collapsed in 1989–1991 (Fukuyama, 1992), scholars suggested that ideological conflict had ended with the universal triumph of liberal democratic capitalism. However, subsequent resurgences of populism, nationalism, socialist revival, and political Islam demonstrated that ideological contestation remains vigorous.
 - **Ideology vs. pragmatism**: politicians frequently claim to be purely "pragmatic" problem-solvers rather than ideological. Political scientists note that definitions of what is "practical" or "common sense" always reflect implicit ideological assumptions about what outcomes are desirable.
 
 ## Examples

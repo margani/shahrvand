@@ -9,7 +9,7 @@ Fact, opinion, and analysis represent three fundamentally distinct categories of
 
 ## Why it matters
 
-The conflation of fact, opinion, and analysis is the primary driver of political polarization, public confusion, and democratic decay. When political actors or media commentators present partisan opinions as objective facts, or dismiss verified facts as mere "opinions" or "fake news," public debate loses its shared factual foundation. Citizens cannot engage in meaningful democratic deliberation or hold government accountable if they cannot agree on verifiable baseline realities: election tallies, scientific data, public spending figures, or statutory legal texts.
+The conflation of fact, opinion, and analysis can feed political polarization and public confusion and weaken democratic debate. When political actors or media commentators present partisan opinions as objective facts, or dismiss verified facts as mere "opinions" or "fake news," public debate loses its shared factual foundation. Citizens cannot engage in meaningful democratic deliberation or hold government accountable if they cannot agree on verifiable baseline realities: election tallies, scientific data, public spending figures, or statutory legal texts.
 
 ## How it works
 
@@ -39,7 +39,7 @@ Professional news organizations historically maintained institutional separation
 
 ## Examples
 
-- **U.S. Presidential Election (2020)**: demonstrated the democratic crisis of fact denial; certified vote counts and over 60 judicial rulings verified the election outcome (facts), yet widespread political claims alleging systemic fraud were treated by millions of citizens as factual, culminating in the January 6 Capitol riot.
+- **U.S. Presidential Election (2020)**: demonstrated the democratic crisis of fact denial; the vote counts were certified and almost all of the more than 60 lawsuits challenging the result failed (facts), yet widespread political claims alleging systemic fraud were treated by millions of citizens as factual, culminating in the January 6 Capitol riot.
 - **Public health reporting**: the biological composition of vaccines and clinical trial safety data are empirical facts; evaluating public health trade-offs regarding lockdowns is analysis; asserting whether mandates infringe upon individual liberty is a matter of political and moral opinion.
 - **Iran**: political discourse in official and public spheres exhibits sharp contests between state framing and independent analysis. Economic indicators (such as inflation rates published by the Central Bank of Iran) represent empirical data; explanations attributing inflation to foreign sanctions versus domestic fiscal mismanagement represent competing analytical arguments; and declarations assigning moral blame represent political opinion.
 
@@ -49,10 +49,11 @@ Professional news organizations historically maintained institutional separation
 - Ward, Stephen J. A. *Global Journalism Ethics*. Montreal: McGill-Queen's University Press, 2010.
 - Frankfurt, Harry G. *On Bullshit*. Princeton: Princeton University Press, 2005.
 - McIntyre, Lee. *Post-Truth*. Cambridge, MA: MIT Press, 2018.
-- Central Bank of the Islamic Republic of Iran. Economic Trends & Reports. https://www.cbi.ir. Accessed 24 November 2026.
+- Central Bank of the Islamic Republic of Iran. Economic Trends & Reports. https://www.cbi.ir. Accessed 8 December 2026.
+- NBC News. "How Trump's challenges to the 2020 election unfolded in the courtroom." 2 November 2024. https://www.nbcnews.com/politics/2024-election/trumps-challenges-2020-election-unfolded-courtroom-rcna175490 (Accessed 8 December 2026).
 
 ## Further reading
 
 - McIntyre, Lee. *Post-Truth*. MIT Press, 2018 — clear analysis of how factual consensus is undermined in modern politics.
-- Ward, Stephen J. A. *The Invention of Journalism Ethics: The Path to Objectivity and Beyond*. McGill-Queen's University Press, 2005.
+- Ward, Stephen J. A. *The Invention of Journalism Ethics: The Path to Objectivity and Beyond*. McGill-Queen's University Press, 2004.
 - Related topics: [How news is made](how-news-is-made), [Evaluating sources](evaluating-sources).

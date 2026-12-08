@@ -15,7 +15,7 @@ In contemporary democratic societies, ordinary citizens cannot directly witness 
 
 ### News values: What makes an event news?
 
-In their classic sociological study, Johan Galtung and Mari Holmboe Ruge (1965) identified key "news values" — criteria that editors and journalists consciously and unconsciously use to select stories:
+In their classic sociological study, Johan Galtung and Mari Holmboe Ruge (1965) set out an influential list of factors that make foreign events more likely to become news, such as unambiguity, unexpectedness, negativity and reference to elite nations or elite persons. Later discussions of "news values" build on that work; commonly cited criteria include:
 - **Impact and scale**: how many people are affected by the event.
 - **Proximity**: geographical and cultural closeness to the intended audience.
 - **Conflict and drama**: political battles, scandals, and dramatic confrontations receive far greater prominence than gradual, constructive developments.
@@ -34,7 +34,7 @@ A typical news story moves through four institutional stages (Schudson, 2011):
 
 - **Objectivity vs. Advocacy**: the traditional 20th-century ideal of journalistic "objectivity" demands that reporters remain detached, presenting "both sides" neutrally. Critics argue that mechanical balance often creates "false equivalence" (e.g., balancing overwhelming scientific consensus on climate change with denialist lobby claims). Many journalists today advocate "fairness and truth-seeking" over performative neutrality.
 - **Commercial incentives and the attention economy**: as the collapse of print advertising forced media outlets into digital subscription and click-driven models, newsrooms faced intense commercial pressure to produce sensationalist clickbait, outrage-inducing headlines, and celebrity gossip at the expense of substantive investigative reporting.
-- **State ownership vs. Corporate oligopoly**: state-owned broadcasters (e.g., BBC, PBS) face accusations of pro-government bias or dependency on state funding. Conversely, corporate media conglomerates (e.g., News Corp) face criticism that wealthy media proprietors manipulate editorial policy to protect their private business empires and tax privileges (Herman and Chomsky, 1988).
+- **Public funding vs. Corporate oligopoly**: publicly funded and public-service broadcasters (e.g., the BBC, or PBS in the United States) face accusations of political bias or dependency on public funding. Conversely, corporate media conglomerates (e.g., News Corp) face criticism that wealthy media proprietors manipulate editorial policy to protect their private business empires and tax privileges (Herman and Chomsky, 1988).
 
 ## Examples
 

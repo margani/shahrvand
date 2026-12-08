@@ -752,3 +752,9 @@ html[lang="fa"] #quartz-body {
 .ps-who {
   opacity: 0.8;
 }
+
+// Persian lists were typed as "۱." which Markdown reads as plain text, so a list ran into one
+// paragraph. The content now uses real lists; this keeps their numbers Persian.
+html[lang="fa"] article ol {
+  list-style-type: persian;
+}

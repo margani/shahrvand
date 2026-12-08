@@ -32,18 +32,19 @@ Conversely, left-leaning critics and political economists, drawing upon Edward H
 A third perspective argues that the most damaging bias is newsroom conventions: the drive toward sensationalism, novel conflict, personality clashes, and "both-sidesism" (giving equal weight to opposing claims even when empirical evidence heavily favours one side).
 
 ## Examples
-During the debate over the United States federal estate tax in the late 1990s and early 2000s, Republican political strategist Frank Luntz advised opponents to reframe the measure as the "death tax." By shifting the conceptual frame from an egalitarian tax on vast inherited fortunes to a punitive tax on death itself, public opposition surged across all income brackets.
+During the debate over the United States federal estate tax in the late 1990s and early 2000s, Republican political strategist Frank Luntz advised opponents to reframe the measure as the "death tax." By shifting the conceptual frame from an egalitarian tax on vast inherited fortunes to a punitive tax on death itself, the campaign helped build opposition that reached well beyond the few households whose estates were large enough to pay it.
 
-In international reporting, coverage of the Israeli-Palestinian conflict frequently exemplifies divergent framing. Israeli and Western media frames historically prioritized security against terrorism and rocket fire, whereas Arab and international human rights organizations framed the situation around military occupation, apartheid, and civilian dispossession under international law.
+In international reporting, coverage of the Israeli-Palestinian conflict frequently exemplifies divergent framing. Israeli and Western media frames historically prioritized security against terrorism and rocket fire, whereas Arab media and many international human rights organisations framed the situation around military occupation and civilian dispossession under international law, and some of those organisations have also described it as apartheid, a characterisation Israel rejects.
 
 In Iran, state media framing of popular protests illustrates systemic narrative construction. During the widespread 2022 protests following the death of Jina Mahsa Amini, official outlets consistently framed demonstrations not as spontaneous civil dissent regarding human rights and bodily autonomy, but as foreign-engineered "riots" (اغتشاشات). Conversely, independent diaspora media framed the movement through the lens of feminist revolution and popular liberation ("Woman, Life, Freedom").
 
 ## Sources
 - Entman, Robert M. "Framing: Toward Clarification of a Fractured Paradigm." *Journal of Communication*, Vol. 43, No. 4, 1993, pp. 51–58. https://doi.org/10.1111/j.1460-2466.1993.tb01304.x (Accessed 24 November 2026).
-- Iyengar, Shanto. *Is Anyone Responsible? How Television Frames Political Issues*. Chicago: University of Chicago Press, 1991. https://press.uchicago.edu/ucp/books/book/chicago/I/bo3684128.html (Accessed 24 November 2026).
+- Iyengar, Shanto. *Is Anyone Responsible? How Television Frames Political Issues*. Chicago: University of Chicago Press, 1991.
 - Herman, Edward S., and Noam Chomsky. *Manufacturing Consent: The Political Economy of the Mass Media*. New York: Pantheon Books, 1988.
 - Graetz, Michael J., and Ian Shapiro. *Death by a Thousand Cuts: The Fight over Taxing Inherited Wealth*. Princeton: Princeton University Press, 2005. https://press.princeton.edu/books/hardcover/9780691121932/death-by-a-thousand-cuts (Accessed 24 November 2026).
-- Human Rights Watch. *Iran: Crackdown on Protests Over Woman's Death*. New York: Human Rights Watch, 20 September 2022. https://www.hrw.org/news/2022/09/20/iran-crackdown-protests-over-womans-death (Accessed 24 November 2026).
+- Al Jazeera. "Iran's Khamenei blames Israel, US in first comments on protests." 3 October 2022. https://www.aljazeera.com/news/2022/10/3/irans-khamenei-blames-israel-us-in-first-comments-on-protests (Accessed 8 December 2026).
+- Human Rights Watch. "Iran: Security Forces Fire On, Kill Protesters." 5 October 2022. https://www.hrw.org/news/2022/10/05/iran-security-forces-fire-kill-protesters (Accessed 8 December 2026).
 
 ## Further reading
 - Lakoff, George. *Don't Think of an Elephant! Know Your Values and Frame the Debate*. White River Junction: Chelsea Green Publishing, 2004.

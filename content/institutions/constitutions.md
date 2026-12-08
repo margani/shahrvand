@@ -13,9 +13,9 @@ Constitutions establish the rules of the political game. They specify who can ho
 
 ## How it works
 
-### Written and unwritten constitutions
+### Codified and uncodified constitutions
 
-Most states have a single written document, an arrangement widespread since the United States Constitution was adopted in 1788. A few states — notably the United Kingdom, New Zealand, and Israel — have unwritten constitutions, relying instead on a web of statutes, judicial rulings, and conventions.
+Most states have a single written document, an arrangement widespread since the United States Constitution was adopted in 1788. A few states — notably the United Kingdom, New Zealand, and Israel — have uncodified constitutions: instead of one document, they rely on a web of statutes (including, in Israel, written Basic Laws), judicial rulings, and conventions.
 
 ### Core components
 
@@ -45,9 +45,9 @@ Many systems allow courts to assess whether laws comply with the constitution. T
 
 - Bickel, Alexander M. *The Least Dangerous Branch: The Supreme Court at the Bar of Politics*. Indianapolis: Bobbs-Merrill, 1962.
 - Tocqueville, Alexis de. *Democracy in America*. 1835. Translated by H. C. Mansfield and D. Winthrop. Chicago: University of Chicago Press, 2000.
-- United States Constitution. 1788. National Archives. https://www.archives.gov/founding-docs/constitution. Accessed 24 November 2026.
-- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989. Accessed 24 November 2026.
-- Constitution of the Republic of South Africa. 1996. https://www.justice.gov.za/legislation/constitution/saconstitution-web-eng.pdf. Accessed 24 November 2026.
+- United States Constitution. 1788. National Archives. https://www.archives.gov/founding-docs/constitution. Accessed 8 December 2026.
+- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989. Accessed 8 December 2026.
+- Constitution of the Republic of South Africa. 1996. https://www.justice.gov.za/legislation/constitution/saconstitution-web-eng.pdf. Accessed 8 December 2026.
 - Ginsburg, Tom, and Aziz Z. Huq. *How to Save a Constitutional Democracy*. Chicago: University of Chicago Press, 2018.
 
 ## Further reading

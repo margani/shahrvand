@@ -39,7 +39,7 @@ Civil society requires a permissive legal environment to function effectively. U
 
 - **Poland, 1980–1989**: the independent trade union *Solidarność* (Solidarity), led by Lech Wałęsa, mobilized millions of workers and intellectuals outside state control, playing a pivotal role in the peaceful collapse of the communist regime.
 - **United States, 1950s–1960s**: the American Civil Rights Movement, anchored in Black churches, student groups, and community organizations, dismantled legal segregation through non-violent boycotts, marches, and strategic legal challenges.
-- **Iran**: civic organization has a long and resilient history, from traditional guilds and bazaar networks during the 1906 Constitutional Revolution to professional associations (the Iranian Bar Association founded in 1931), women's rights campaigns (such as the One Million Signatures Campaign, 2006), and charitable foundations. Iranian civil organizations frequently navigate state licensing requirements and national security scrutiny.
+- **Iran**: civic organization has a long and resilient history, from traditional guilds and bazaar networks during the 1906 Constitutional Revolution to professional associations (such as the Iranian Bar Association, which gained independence from the Ministry of Justice under a 1953 law), women's rights campaigns (such as the One Million Signatures Campaign, 2006), and charitable foundations. Iranian civil organizations frequently navigate state licensing requirements and national security scrutiny.
 
 ## Sources
 

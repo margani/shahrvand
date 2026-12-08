@@ -39,7 +39,7 @@ description: شهروندی جایگاه حقوقی و سیاسی عضویت ک�
 
 - **آتن باستان در برابر روم**: آتن شهروندی را امتیازی انحصاری برای مردان آزاد بومی می‌دانست؛ اما امپراتوری روم شهروندی (*Civitas*) را به عنوان جایگاهی حقوقی به اقوام فتح‌شده اعطا کرد تا امنیت آنان در سراسر قلمرو تضمین شود.
 - **روهینگیا در میانمار**: با لغو تابعیت مسلمانان روهینگیا طبق قانون شهروندی ۱۹۸۲ میانمار، بیش از یک میلیون انسان بی‌تابعیت شدند و از حقوق اولیه‌ی آموزش و درمان محروم ماندند که زمینه‌ساز پاک‌سازی قومی شد.
-- **ایران**: تابعیت در قانون مدنی ایران (ماده ۹۷۶) عمدتاً بر پایه‌ی اصل خون از طریق پدر استوار است. سال‌ها فرزندان حاصل از ازدواج زنان ایرانی با مردان غیرایرانی (به‌ویژه مهاجران افغانستانی) فاقد شناسنامه بودند، تا اینکه در سال ۱۳۹۸ قانونی برای اعطای تابعیت به این فرزندان پس از استعلام امنیتی تصویب شد.
+- **ایران**: تابعیت در قانون مدنی ایران (ماده ۹۷۶) عمدتاً بر پایه‌ی اصل خون از طریق پدر استوار است. پیش از اصلاحیهٔ ۱۳۹۸، فرزندان متولد ایران از مادر ایرانی و پدر خارجی (بسیاری از آنان افغانستانی) تا بزرگسالی نمی‌توانستند درخواست تابعیت دهند و بسیاری بی‌مدرک می‌ماندند. این اصلاحیه به مادران امکان می‌دهد برای فرزندانشان درخواست دهند، اما برخلاف انتقال از راه پدر هنوز خودبه‌خود نیست و به تأیید امنیتی وزارت اطلاعات و سازمان اطلاعات سپاه پاسداران نیاز دارد.
 
 ## منابع
 
@@ -48,6 +48,8 @@ description: شهروندی جایگاه حقوقی و سیاسی عضویت ک�
 - Shachar, Ayelet. *The Birthright Lottery: Citizenship and Global Inequality*. Harvard University Press, 2009.
 - Pocock, J. G. A. "The Ideal of Citizenship since Classical Times." In *The Citizenship Debates*. University of Minnesota Press, 1998.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge University Press, 2008.
+- Human Rights Watch. *Reforms Will Grant Nationality to Children of Iranian Women*. 3 October 2019. https://www.hrw.org/news/2019/10/03/reforms-will-grant-nationality-children-iranian-women (Accessed 8 December 2026).
+- Human Rights Watch. *“An Open Prison without End”: Myanmar’s Mass Detention of Rohingya in Rakhine State*. 8 October 2020. https://www.hrw.org/report/2020/10/08/open-prison-without-end/myanmars-mass-detention-rohingya-rakhine-state (Accessed 8 December 2026).
 
 ## مطالعه‌ی بیشتر
 

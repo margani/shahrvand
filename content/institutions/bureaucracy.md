@@ -36,9 +36,9 @@ Historically, states transitioned from the "spoils system" (patronage, where win
 
 ## Examples
 
-- **Imperial China (Keju examination system)**: for over a millennium (605–1905 CE), the Chinese imperial state recruited civil servants through grueling competitive examinations testing Confucian classics, pioneering the world's first merit-based bureaucratic administration.
-- **United Kingdom (Northcote-Trevelyan Reforms, 1854)**: established the British Civil Service as a permanent, politically neutral corps recruited by competitive examination, serving successive Conservative and Labour governments with equal loyalty.
-- **Iran**: modern bureaucratic central administration was founded during the 1920s and 1930s under Reza Shah, establishing ministries, national civil registry (*Sabt-e Ahval*), and uniform state courts. Following the 1979 Revolution, the civil service expanded dramatically, incorporating ideological vetting (*Gozinesh*) to evaluate political and religious loyalty alongside technical qualifications, while parallel revolutionary foundations (*bonyads*) took control of vast swaths of national assets alongside the formal state ministries.
+- **Imperial China (Keju examination system)**: for over a millennium (605–1905 CE), the Chinese imperial state recruited civil servants through grueling competitive examinations testing Confucian classics, building what is often described as the world's first merit-based bureaucracy.
+- **United Kingdom (Northcote-Trevelyan Reforms, 1854)**: the 1854 report recommended recruitment by competitive examination and promotion on merit; its proposals, adopted gradually, shaped a permanent, politically neutral British Civil Service serving successive Conservative and Labour governments with equal loyalty.
+- **Iran**: modern central administration was greatly expanded and consolidated in the 1920s and 1930s under Reza Shah, including ministries and a uniform state court system; some institutions are older, such as the civil registry (*Sabt-e Ahval*), whose department was created in Tehran in 1918. Following the 1979 Revolution, the civil service expanded dramatically, incorporating ideological vetting (*Gozinesh*) to evaluate political and religious loyalty alongside technical qualifications, while parallel revolutionary foundations (*bonyads*) took control of vast swaths of national assets alongside the formal state ministries.
 
 ## Sources
 
@@ -47,9 +47,10 @@ Historically, states transitioned from the "spoils system" (patronage, where win
 - Niskanen, William A. *Bureaucracy and Representative Government*. Chicago: Aldine-Atherton, 1971.
 - Hood, Christopher. "A Public Management for All Seasons?" *Public Administration* 69, no. 1 (1991): 3–19.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
+- "Census i. In Iran." *Encyclopaedia Iranica*. https://www.iranicaonline.org/?p=7486. Accessed 8 December 2026.
 
 ## Further reading
 
 - Weber, Max. "Bureaucracy" in *From Max Weber: Essays in Sociology*. Oxford University Press, 1946.
 - Peters, B. Guy. *The Politics of Bureaucracy: An Introduction to Comparative Public Administration*. 7th ed. Routledge, 2018.
-- Related topics: [The state](the-state), [Separation of powers](separation-of-powers).
+- Related topics: [The state](../foundations/the-state), [Separation of powers](separation-of-powers).

@@ -33,7 +33,7 @@ When institutional channels are blocked or captured—or under authoritarian rul
 - United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights (Accessed 24 November 2026).
 - United Nations Human Rights Committee. *General Comment No. 37: Article 21 (Right of Peaceful Assembly)*. 2020. https://undocs.org/CCPR/C/GC/37 (Accessed 24 November 2026).
 - Sharp, Gene. *The Politics of Nonviolent Action*. Boston: Porter Sargent, 1973.
-- United Nations Human Rights Council. *Report of the Independent International Fact-Finding Mission on the Islamic Republic of Iran*. A/HRC/55/67, March 2024. https://www.ohchr.org/en/hr-bodies/hrc/ffm-iran (Accessed 24 November 2026).
+- United Nations Human Rights Council. *Report of the Independent International Fact-Finding Mission on the Islamic Republic of Iran*. A/HRC/55/67, 2 February 2024. https://documents.un.org/doc/undoc/gen/g24/008/67/pdf/g2400867.pdf (Accessed 8 December 2026).
 
 ## Further reading
 - Arendt, Hannah. "Civil Disobedience." In *Crises of the Republic*. New York: Harcourt Brace Jovanovich, 1972.

@@ -31,13 +31,13 @@ Historian Robert Paxton emphasized that fascism is best understood not merely as
 
 - **Generic fascism vs. Nazi uniqueness**: scholars debate whether Italian Fascism (Mussolini) and German National Socialism (Hitler) belong to the same ideological genus. While Italian Fascism emphasized total state supremacy ("Everything in the State, nothing outside the State, nothing against the State"), German Nazism subordinated even the state apparatus to biological, pseudoscientific racial purity and anti-Semitism. Most comparative political scientists treat Nazism as a radical, racialized variant of the broader fascist family.
 - **Fascism as an insult vs. analytical category**: in contemporary public discourse, the label "fascist" is frequently used as a loose political insult to discredit conservative or authoritarian opponents. Political scientists insist on rigorous definitions, warning that careless usage trivializes historical atrocities and obscures the distinct traits of actual neo-fascist movements.
-- **Capitalism and fascism**: Marxist theorists historically characterized fascism as "the open terrorist dictatorship of the most reactionary elements of finance capital." Liberal and conservative historians counter that fascist regimes aggressively subordinated corporate capital to ideological warfare and state commands, demonstrating that fascism was a revolutionary ideological force in its own right.
+- **Capitalism and fascism**: the Communist International defined fascism as "the open terrorist dictatorship of the most reactionary, most chauvinistic and most imperialist elements of finance capital" (quoted in Dimitrov, 1935). Liberal and conservative historians counter that fascist regimes aggressively subordinated corporate capital to ideological warfare and state commands, demonstrating that fascism was a revolutionary ideological force in its own right.
 
 ## Examples
 
 - **Italy under Benito Mussolini (1922–1943)**: the birthplace of modern fascism; following the 1922 March on Rome, Mussolini dismantled parliamentary democracy, banned opposition parties, established a corporatist state, and launched imperialist conquests in Ethiopia.
 - **Nazi Germany under Adolf Hitler (1933–1945)**: the most extreme and catastrophic manifestation of fascism, combining state terror, industrial rearmament, territorial expansionism, and the systematic industrial genocide of six million European Jews and millions of others.
-- **Spain under Francisco Franco (1939–1975)**: while incorporating the fascist *Falange* movement during the Spanish Civil War, Franco's regime transitioned into a traditional military and Catholic authoritarian dictatorship, maintaining neutrality in World War II.
+- **Spain under Francisco Franco (1939–1975)**: while incorporating the fascist *Falange* movement during the Spanish Civil War, Franco's regime transitioned into a traditional military and Catholic authoritarian dictatorship, staying formally out of World War II while openly sympathizing with the Axis and sending volunteers (the Blue Division) to fight alongside Germany against the Soviet Union.
 
 ## Sources
 
@@ -45,10 +45,11 @@ Historian Robert Paxton emphasized that fascism is best understood not merely as
 - Paxton, Robert O. *The Anatomy of Fascism*. New York: Alfred A. Knopf, 2004.
 - Eco, Umberto. "Ur-Fascism." *The New York Review of Books*, 22 June 1995.
 - Payne, Stanley G. *A History of Fascism, 1914–1945*. Madison: University of Wisconsin Press, 1995.
-- Arendt, Hannah. *The Origins of Totalitarianism*. New York: Harcourt, Brace & World, 1951.
+- Arendt, Hannah. *The Origins of Totalitarianism*. New York: Harcourt, Brace and Company, 1951.
+- Dimitrov, Georgi. "The Fascist Offensive and the Tasks of the Communist International in the Struggle of the Working Class against Fascism." Report to the Seventh World Congress of the Communist International, 1935. https://www.marxists.org/reference/archive/dimitrov/works/1935/08_02.htm. Accessed 8 December 2026.
 
 ## Further reading
 
 - Paxton, Robert O. *The Anatomy of Fascism*. Knopf, 2004 — the most acclaimed contemporary historical analysis of fascist movements.
-- Griffin, Roger, ed. *Fascism: A Reader*. Oxford University Press, 1995.
+- Griffin, Roger, ed. *Fascism* (Oxford Readers). Oxford University Press, 1995.
 - Related topics: [Authoritarianism and totalitarianism](authoritarianism-and-totalitarianism), [Nation and nationalism](nation-and-nationalism).

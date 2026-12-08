@@ -5,7 +5,7 @@ description: Corruption is the abuse of entrusted power for private gain, while 
 
 ## Definition
 
-Corruption is broadly defined by political scientists and international legal bodies as the abuse of entrusted public [power](../foundations/power-and-authority) or public office for private or partisan gain (Transparency International; Rose-Ackerman, 1999). It encompasses bribery, embezzlement, nepotism, extortion, and state capture. Accountability is the fundamental constitutional principle and institutional mechanism requiring public officials — elected and appointed — to report, justify, and face legal or political consequences for their decisions, expenditure, and conduct (Schedler, 1999).
+Corruption is widely defined as the abuse of entrusted public [power](../foundations/power-and-authority) or public office for private or partisan gain (Transparency International; Rose-Ackerman, 1999). It encompasses bribery, embezzlement, nepotism, extortion, and state capture. Accountability is the fundamental constitutional principle and institutional mechanism requiring public officials — elected and appointed — to report, justify, and face legal or political consequences for their decisions, expenditure, and conduct (Schedler, 1999).
 
 ## Why it matters
 
@@ -33,7 +33,7 @@ These pillars operate through two axes:
 
 ## Contested points
 
-- **Cultural relativism vs. Universal standards**: some critics argue that what Western observers label "nepotism" or "corruption" in developing nations represents traditional cultural obligations to assist family and kinship networks. The United Nations Convention Against Corruption (UNCAC, 2003) decisively rejected this, codifying universal definitions ratified by 190 states, emphasizing that bribery and embezzlement harm citizens regardless of cultural tradition.
+- **Cultural relativism vs. Universal standards**: some critics argue that what Western observers label "nepotism" or "corruption" in developing nations represents traditional cultural obligations to assist family and kinship networks. Against this, the United Nations Convention Against Corruption (UNCAC, adopted 2003) sets common standards, including on bribery and embezzlement, and had 193 parties as of 22 September 2026. It does not give a single general definition of corruption.
 - **Root cause: State regulation vs. Unregulated markets**: free-market economists argue that excessive state licensing, subsidies, and bureaucratic red tape create artificial monopolies that breed bribery (Robert Klitgaard's formula: *Corruption = Monopoly + Discretion - Accountability*). Conversely, critical political economists argue that unregulated privatization and political campaign spending enable corporate capture of public governance.
 - **Anti-corruption campaigns as political weapons**: in authoritarian and competitive authoritarian regimes, anti-corruption crackdowns are frequently weaponized by ruling elites to purge political rivals, silence dissidents, and consolidate personal power rather than establishing genuine rule of law.
 
@@ -41,7 +41,7 @@ These pillars operate through two axes:
 
 - **Singapore**: transformed from a deeply corrupt colonial port in the 1950s into one of the world's least corrupt countries through the independent Corrupt Practices Investigation Bureau (CPIB), competitive market-level salaries for civil servants, and uncompromising enforcement across all political ranks.
 - **Brazil (*Operação Lava Jato* / Operation Car Wash, 2014)**: a massive judicial investigation uncovering billions of dollars in systemic kickbacks between state oil company Petrobras, major construction conglomerates, and top politicians, demonstrating both the power and political vulnerabilities of independent judicial crusades.
-- **Iran**: anti-corruption is a prominent official theme, yet institutional corruption remains widespread, driven by dual state structures, lack of media transparency, and opaque economic holdings controlled by foundations (*bonyads*) and military affiliates. High-profile embezzlement cases (such as the 2011 $2.6 billion banking scandal and petrochemical graft trials) regularly lead to show trials and executions, while critics argue that without free press oversight and independent civil society, systemic corruption cannot be uprooted.
+- **Iran**: anti-corruption is a prominent official theme, yet institutional corruption remains widespread, driven by dual state structures, lack of media transparency, and opaque economic holdings controlled by foundations (*bonyads*) and military affiliates. High-profile cases do reach court: in the roughly $2.6 billion bank fraud uncovered in 2011, the main defendant was executed in 2014. Critics argue that without free press oversight and independent civil society, systemic corruption cannot be uprooted.
 
 ## Sources
 
@@ -49,11 +49,14 @@ These pillars operate through two axes:
 - Schedler, Andreas. "Conceptualizing Accountability." In *The Self-Restraining State: Power and Accountability in New Democracies*, edited by Andreas Schedler, Larry Diamond, and Marc F. Plattner, 13–28. Boulder: Lynne Rienner, 1999.
 - Klitgaard, Robert. *Controlling Corruption*. Berkeley: University of California Press, 1988.
 - Johnston, Michael. *Syndromes of Corruption: Wealth, Power, and Democracy*. Cambridge: Cambridge University Press, 2005.
-- United Nations. *Convention Against Corruption* (UNCAC). 2003. https://www.unodc.org/unodc/en/corruption/uncac.html. Accessed 24 November 2026.
+- United Nations Office on Drugs and Crime. *UNCAC: Signature and ratification status*. https://www.unodc.org/unodc/en/corruption/ratification-status.html (Accessed 8 December 2026).
+- United Nations. *Convention Against Corruption* (UNCAC). 2003. https://www.unodc.org/unodc/en/corruption/uncac.html. Accessed 8 December 2026.
+- Transparency International. "What is corruption?" https://www.transparency.org/en/what-is-corruption. Accessed 8 December 2026.
+- "Iran hangs man convicted of $2.6bn bank scam." *Dawn* (AFP), 2014. https://www.dawn.com/news/1108402. Accessed 8 December 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 
 ## Further reading
 
 - Rose-Ackerman, Susan, and Bonnie J. Palifka. *Corruption and Government: Causes, Consequences, and Reform*. 2nd ed. Cambridge University Press, 2016.
-- Mungiu-Pippidi, Alina. *The Quest for Good Governance: How Societies Build Control of Corruption*. Cambridge University Press, 2015.
+- Mungiu-Pippidi, Alina. *The Quest for Good Governance: How Societies Develop Control of Corruption*. Cambridge University Press, 2015.
 - Related topics: [Rights and the rule of law](../rights/rights-and-rule-of-law), [The judiciary and courts](judiciary-and-courts).

@@ -19,7 +19,7 @@ Regional organisations vary along a spectrum from intergovernmental cooperation 
 1. **Intergovernmental Cooperation**: Member states retain full veto power and sovereignty, coordinating through unanimity or consensus (such as the Association of Southeast Asian Nations, ASEAN, under its "ASEAN Way" of non-interference).
 2. **Economic Integration Stages**: Scholars classify economic blocs into preferential trade areas, free trade areas (eliminating internal tariffs), customs unions (adding a common external tariff), common markets (allowing free movement of labour and capital), and economic and monetary unions (sharing a single currency, such as the Eurozone).
 3. **Supranational Institutions**: In deep integration models like the European Union (EU), member states delegate legislative, executive, and judicial authority to shared bodies—such as the European Commission, the directly elected European Parliament, and the Court of Justice of the European Union—whose rulings take precedence over conflicting national statutes.
-4. **Collective Security and Political Monitoring**: Organisations such as the African Union (AU) and the Organization of American States (OAS) adopt regional peace charters, deploy regional peacekeeping forces, and suspend members experiencing unconstitutional coups.
+4. **Collective Security and Political Monitoring**: Organisations such as the African Union (AU) and the Organization of American States (OAS) adopt democratic charters and can suspend members after unconstitutional seizures of power; the AU also deploys peace support operations.
 
 ## Contested points
 Regional integration raises persistent debates over democratic legitimacy, sovereignty, and unequal power.
@@ -36,8 +36,8 @@ In Southeast Asia, ASEAN (founded in 1967, expanded to 11 member states with Tim
 Iran participates selectively in regional organisations, shaped by ideological alliances and Western sanctions. As a founding member of the Economic Cooperation Organization (ECO, established in 1985 with Turkey and Pakistan and later expanded to Central Asia), Iran also became a full member of the Shanghai Cooperation Organisation (SCO) in 2023 and joined BRICS in 2024 to deepen trade and diplomatic ties outside Western-led institutions.
 
 ## Sources
-- European Union. *Consolidated Version of the Treaty on European Union*. EUR-Lex, 2016. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12016M%0ATXT (Accessed 24 November 2026).
-- Association of Southeast Asian Nations. *The ASEAN Charter*. Jakarta: ASEAN Secretariat, 2007. https://asean.org/wp-content/uploads/2021/08/The-ASEAN-Charter.pdf (Accessed 24 November 2026).
+- European Union. *Consolidated Version of the Treaty on European Union*. EUR-Lex, 2016. https://eur-lex.europa.eu/eli/treaty/teu_2016/oj (Accessed 8 December 2026).
+- Association of Southeast Asian Nations. *The ASEAN Charter*. Jakarta: ASEAN Secretariat, 2007. https://asean.org/wp-content/uploads/images/archive/publications/ASEAN-Charter.pdf (Accessed 8 December 2026).
 - African Union. *Constitutive Act of the African Union*. Lomé, 2000. https://au.int/en/treaties/constitutive-act-african-union (Accessed 24 November 2026).
 - Acharya, Amitav. *Constructing a Security Community in Southeast Asia: ASEAN and the Problem of Regional Order*. 3rd ed. London: Routledge, 2014.
 - Hurrell, Andrew. "Regionalism in Theoretical Perspective." In *Regionalism in World Politics*, edited by Louise Fawcett and Andrew Hurrell. Oxford: Oxford University Press, 1995.

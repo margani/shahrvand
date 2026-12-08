@@ -37,15 +37,15 @@ A celebrated example of democratic oratory is Abraham Lincoln's Gettysburg Addre
 
 In contrast, George W. Bush's January 2002 State of the Union address demonstrated the strategic use of rhetorical framing. By grouping Iran, Iraq, and North Korea under the phrase "Axis of Evil," the speech constructed a unified existential adversary, rhetorically laying the groundwork for preventive military intervention in Iraq in 2003.
 
-In Iran, political speeches by the Supreme Leader and state officials are highly ritualised ideological performances. Addresses delivered at Friday prayers or state anniversaries consistently deploy binary oppositions contrasting "the pious, steadfast Iranian nation" with "global arrogance" (استکبار جهانی) led by the United States. Speeches frame domestic economic hardships not as failures of state economic policy, but as part of an ongoing "hybrid war" (جنگ ترکیبی) waged by foreign adversaries, delegitimising domestic protests as foreign-orchestrated sedition.
+In Iran, political speeches by the Supreme Leader and state officials are highly ritualised ideological performances. Addresses delivered at Friday prayers or state anniversaries often deploy binary oppositions contrasting "the pious, steadfast Iranian nation" with "global arrogance" (استکبار جهانی) led by the United States. Speeches frame domestic economic hardships not as failures of state economic policy, but as part of an ongoing "hybrid war" (جنگ ترکیبی) waged by foreign adversaries, delegitimising domestic protests as foreign-orchestrated sedition.
 
 ## Sources
 - Aristotle. *Rhetoric*. Translated by W. Rhys Roberts. Mineola: Dover Publications, 2004.
-- Lincoln, Abraham. "Gettysburg Address." 19 November 1863. Library of Congress. https://www.loc.gov/item/mal4356500/ (Accessed 24 November 2026).
-- Bush, George W. "State of the Union Address." 29 January 2002. The White House. https://georgewbush-whitehouse.archives.gov/news/releases/2002/01/20020129-11.html (Accessed 24 November 2026).
+- Lincoln, Abraham. "Gettysburg Address." 19 November 1863. Library of Congress. https://www.loc.gov/exhibits/gettysburg-address/ (Accessed 8 December 2026).
+- Bush, George W. "State of the Union Address." 29 January 2002. The White House. https://georgewbush-whitehouse.archives.gov/news/releases/2002/01/20020129-11.html (Accessed 8 December 2026).
 - Lakoff, George. *Moral Politics: How Liberals and Conservatives Think*. 3rd ed. Chicago: University of Chicago Press, 2016.
-- Khamenei, Ali. "Speech on the Anniversary of the Death of Ayatollah Khomeini." *Khamenei.ir*, 4 June 2023. https://english.khamenei.ir/ (Accessed 24 November 2026).
+- Al Jazeera. "Iran's Khamenei blames Israel, US in first comments on protests." 3 October 2022. https://www.aljazeera.com/news/2022/10/3/irans-khamenei-blames-israel-us-in-first-comments-on-protests (Accessed 8 December 2026).
 
 ## Further reading
-- charteris-Black, Jonathan. *Politicians and Rhetoric: The Persuasive Power of Metaphor*. 2nd ed. London: Palgrave Macmillan, 2011.
+- Charteris-Black, Jonathan. *Politicians and Rhetoric: The Persuasive Power of Metaphor*. 2nd ed. London: Palgrave Macmillan, 2011.
 - Wills, Garry. *Lincoln at Gettysburg: The Words That Remade America*. New York: Simon & Schuster, 1992.

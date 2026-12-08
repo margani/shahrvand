@@ -37,8 +37,8 @@ In constitutional democracies, the public budget proceeds through four mandatory
 
 ## Examples
 
-- **English Civil War and Bill of Rights (1689)**: King Charles I's attempts to levy taxes without parliamentary approval precipitated the Civil War; the 1689 Bill of Rights explicitly established that levying money for the Crown without grant of Parliament is illegal, enshrining the principle of legislative budgetary control.
-- **The Nordic social model (Sweden, Denmark)**: maintains high overall tax burdens (averaging over 40% of GDP) with progressive income taxes and value-added taxes, financing universal free childcare, healthcare, free higher education, and comprehensive pension systems.
+- **English Civil War and Bill of Rights (1689)**: King Charles I's attempts to levy taxes without parliamentary approval were among the causes of the Civil War; the 1689 Bill of Rights later declared that levying money for the Crown by pretence of prerogative, without grant of Parliament, is illegal, enshrining the principle of legislative budgetary control.
+- **The Nordic social model (Sweden, Denmark)**: maintains high overall tax burdens (averaging over 40% of GDP) with progressive income taxes and value-added taxes, financing subsidised childcare, universal healthcare, free higher education, and comprehensive pension systems.
 - **Iran**: exemplifies the dynamics of an oil-dependent rentier budget. Oil and gas revenues have historically financed large state subsidies, a vast civil service, and security expenditures. Fluctuations in international oil prices and comprehensive international economic sanctions have produced severe fiscal deficits, driving reliance on money printing, high inflation, and volatile debates in the Majles over subsidy cuts and budget transparency.
 
 ## Sources

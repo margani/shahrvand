@@ -20,29 +20,32 @@ Interpreting political data rigorously requires examining core methodological co
 2. **Sampling Frame and Weighting**: Credible pollsters adjust raw responses using demographic weighting (by age, gender, education, region, and past voting behaviour) to reflect the broader population census.
 3. **Question Wording and Order**: Minor shifts in phrasing dramatically influence responses. Asking whether citizens support "welfare assistance" versus "help for the poor" consistently produces divergent results.
 4. **Likely Voters vs. Registered Voters**: Polls conducted months before an election typically survey all adults or registered voters, whereas surveys close to voting day model "likely voters," introducing assumptions about turnout.
-5. **Poll Aggregation**: Single polls are vulnerable to sampling outliers. Methodologists rely on aggregated polling averages (such as those compiled by FiveThirtyEight) to filter out statistical noise and pollster house effects.
+5. **Poll Aggregation**: Single polls are vulnerable to sampling outliers. Methodologists rely on aggregated polling averages (such as those formerly compiled by FiveThirtyEight, which closed in 2025) to filter out statistical noise and pollster house effects.
 
 ## Contested points
 The predictive power and societal influence of public opinion polling remain intensely debated.
 
-One major dispute concerns declining response rates. Decades ago, telephone surveys enjoyed high response rates; today, response rates often drop below 5%, as citizens ignore unknown callers. Defenders of modern polling argue that advanced algorithmic weighting, mixed-mode methods (texting, online panels, phone), and multilevel regression with poststratification (MRP) successfully compensate for low participation. Critics counter that non-response bias is growing, arguing that voters with low institutional trust systematically avoid pollsters, leading to systematic undercounting of populist candidates.
+One major dispute concerns declining response rates. Decades ago, telephone surveys enjoyed high response rates; today they are in single digits (Pew Research Center reported 6% for its typical telephone surveys in 2018), as many people ignore unknown callers. Defenders of modern polling argue that advanced algorithmic weighting, mixed-mode methods (texting, online panels, phone), and multilevel regression with poststratification (MRP) successfully compensate for low participation. Critics counter that non-response bias is growing, arguing that voters with low institutional trust systematically avoid pollsters, leading to systematic undercounting of populist candidates.
 
 Another controversy centres on the media's obsession with "horse-race" journalism. Critics argue that focusing disproportionately on who is ahead or behind treats politics like a sports spectacle, crowding out substantive discussions of policy platforms, corruption, and governance records.
 
 ## Examples
 A historic polling failure occurred in the 1948 US presidential election. Polling firms stopped surveying weeks before the vote, assuming Republican Thomas Dewey had an insurmountable lead; *The Chicago Daily Tribune* famously printed the erroneous headline "Dewey Defeats Truman," only for Harry Truman to win decisively.
 
-More recently, the 2016 US presidential election and the 2016 UK Brexit referendum illustrated polling misinterpretations. While national polling in the US correctly predicted Hillary Clinton winning the popular vote by approximately two points, state-level polls failed to weight by educational attainment, missing the concentration of non-college-educated voters in critical Rust Belt swing states.
+More recently, the 2016 US presidential election and the 2016 UK Brexit referendum illustrated polling misinterpretations. In the US, national polls showed Hillary Clinton a few points ahead, and she did win the popular vote by about two points; many state-level polls, however, did not weight by educational attainment, missing the concentration of non-college-educated voters in critical Rust Belt swing states.
 
-In Iran, independent public polling is severely restricted by state security apparatuses. In 2002, pollsters Hossein Ghazian, Abbas Abdi, and Behrooz Geranpayeh of the Ayandeh polling institute were arrested and imprisoned after publishing a poll showing that 74% of respondents favoured resuming dialogue with the United States. Today, independent polling organisations operating from abroad, such as the Group for Analyzing and Measuring Attitudes in Iran (GAMAAN), utilize digital surveying and encrypted networks to assess Iranian public opinion, providing alternative data on secularisation and political regime attitudes.
+In Iran, independent public polling is severely restricted by state security apparatuses. In 2002, after a published poll showed that about three-quarters of respondents favoured resuming political dialogue with the United States, pollsters were arrested: Abbas Abdi and Hossein Ghazian of the Ayandeh institute, who were sentenced to prison terms in 2003, and Behrouz Geranpayeh, who headed a separate national polling institute. Today, independent polling organisations operating from abroad, such as the Group for Analyzing and Measuring Attitudes in Iran (GAMAAN), utilize digital surveying and encrypted networks to assess Iranian public opinion, providing alternative data on secularisation and political regime attitudes.
 
 ## Sources
 - Asher, Herbert. *Polling and the Public: What Every Citizen Should Know*. 9th ed. Washington, D.C.: CQ Press, 2017.
-- Pew Research Center. "Key things to know about election polling in the United States." *Pew Research Center*, 2024. https://www.pewresearch.org/methods/2024/08/28/key-things-to-know-about-election-polling-in-the-united-states/ (Accessed 24 November 2026).
+- Keeter, Scott, and Courtney Kennedy. "Key things to know about U.S. election polling in 2024." Pew Research Center, 28 August 2024. https://www.pewresearch.org/short-reads/2024/08/28/key-things-to-know-about-us-election-polling-in-2024/ (Accessed 8 December 2026).
+- Pew Research Center. "Response rates in telephone surveys have resumed their decline." 27 February 2019. https://www.pewresearch.org/short-reads/2019/02/27/response-rates-in-telephone-surveys-have-resumed-their-decline/ (Accessed 8 December 2026).
+- Pew Research Center. "What political pollsters learned from the 2016 election." 4 May 2017. https://www.pewresearch.org/short-reads/2017/05/04/qa-political-polls-and-the-2016-election/ (Accessed 8 December 2026).
 - Silver, Nate. *The Signal and the Noise: Why So Many Predictions Fail—but Some Don't*. New York: Penguin Press, 2012.
-- BBC News. "Iran reformist pollsters jailed." *BBC News*, 2 February 2003. http://news.bbc.co.uk/2/hi/middle_east/2718165.stm (Accessed 24 November 2026).
-- Maleki, Ammar, and Pooyan Tamimi Arab. *Iranians' Attitudes Toward Religion: A 2020 Survey Report*. The Netherlands: GAMAAN, 2020. https://gamaan.org/2020/09/19/iranians-attitudes-toward-religion-2020/ (Accessed 24 November 2026).
+- RFE/RL. "Iran: Pollsters Get Jail Terms For Publishing Pro-U.S. Survey." 2 February 2003. https://www.rferl.org/a/1102095.html (Accessed 8 December 2026).
+- Reporters sans frontières. "Le directeur de l'institut de sondage incarcéré." October 2002. https://rsf.org/fr/le-directeur-de-linstitut-de-sondage-incarc%C3%A9r%C3%A9 (Accessed 8 December 2026).
+- Maleki, Ammar, and Pooyan Tamimi Arab. *Iranians' Attitudes Toward Religion: A 2020 Survey Report*. The Netherlands: GAMAAN, 2020. https://gamaan.org/2020/08/25/iranians-attitudes-toward-religion-a-2020-survey-report/ (Accessed 8 December 2026).
 
 ## Further reading
-- Gelman, Andrew, et al. *Data Analysis Using Regression and Multilevel/Hierarchical Models*. Cambridge: Cambridge University Press, 2006.
+- Gelman, Andrew, and Jennifer Hill. *Data Analysis Using Regression and Multilevel/Hierarchical Models*. Cambridge: Cambridge University Press, 2006.
 - Zaller, John R. *The Nature and Origins of Mass Opinion*. Cambridge: Cambridge University Press, 1992.

@@ -15,9 +15,9 @@ description: فمینیسم جنبش و نظریه‌ای سیاسی است که
 
 ### امواج تاریخی فمینیسم
 
-مورخان تحول اندیشه‌ی فمینیستی را معمولاً در قالب چهار موج بررسی می‌کنند (Freedman, 2002):
+مورخان تحول اندیشه‌ی فمینیستی را معمولاً در قالب چهار موج بررسی می‌کنند:
 
-- **موج اول (اواخر سده‌ی نوزدهم و اوایل بیستم)**: تمرکز بر حقوق اساسی قانونی و سیاسی؛ به‌ویژه حق رأی (Suffrage)، حق مالکیت برای زنان متأهل و دسترسی به آموزش عالی (مری ولستون‌کرافت، املین پنکهرست).
+- **موج اول (اواخر سده‌ی نوزدهم و اوایل بیستم)**: تمرکز بر حقوق اساسی قانونی و سیاسی؛ به‌ویژه حق رأی (Suffrage)، حق مالکیت برای زنان متأهل و دسترسی به آموزش عالی (املین پنکهرست؛ مری ولستون‌کرافت در سده‌ی هجدهم از پیشگامان مهم آن بود).
 - **موج دوم (دهه‌های ۱۹۶۰ تا ۱۹۸۰)**: ورود به نابرابری‌های فرهنگی و ساختاری با شعار معروف «امر شخصی، سیاسی است» (Carol Hanisch). بررسی تبعیض در محیط کار، حقوق باروری، خشونت خانگی و تقسیم ناعادلانه‌ی کارهای خانگی (سیمون دوبووار، بتی فریدان).
 - **موج سوم (دهه‌ی ۱۹۹۰ تا ۲۰۰۰)**: تأکید بر تنوع تجربه‌ها و مفهوم «تقاطع‌یافتگی» (Intersectionality) کیمبرلی کرنشاو؛ این ایده که نابرابری جنسیتی با نژاد، طبقه، ملیت و توان‌خواهی هم‌پوشانی دارد و نمی‌توان زنان را گروهی یکدست پنداشت (Crenshaw, 1989).
 - **موج چهارم (دهه‌ی ۲۰۱۰ تاکنون)**: با اتکا به شبکه‌های دیجیتال (مانند جنبش جهانی #MeToo) برای مبارزه با آزار جنسی و پاسخ‌گو کردن مردان قدرتمند در رسانه‌ها و نهادها.
@@ -44,13 +44,13 @@ description: فمینیسم جنبش و نظریه‌ای سیاسی است که
 
 - Beauvoir, Simone de. *The Second Sex*. 1949. Translated by Constance Borde and Sheila Malovany-Chevallier. New York: Vintage Books, 2011.
 - Crenshaw, Kimberlé. "Demarginalizing the Intersection of Race and Sex." *University of Chicago Legal Forum* 1989, no. 1 (1989): 139–167.
-- Freedman, Jane. *Feminism*. Buckingham: Open University Press, 2002.
+- Freedman, Jane. *Feminism*. Buckingham: Open University Press, 2001.
 - Mohanty, Chandra Talpade. "Under Western Eyes: Feminist Scholarship and Colonial Discourses." *Feminist Review*, no. 30 (1988): 61–88.
 - United Nations. *Convention on the Elimination of All Forms of Discrimination Against Women* (CEDAW). 1979. https://www.un.org/womenwatch/daw/cedaw/. Accessed 24 November 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 
 ## مطالعه‌ی بیشتر
 
-- Freedman, Jane. *Feminism*. Open University Press, 2002 — مروری موجز و علمی بر تاریخ و مکاتب فمینیسم.
+- Freedman, Jane. *Feminism*. Open University Press, 2001 — مروری موجز و علمی بر تاریخ و مکاتب فمینیسم.
 - Butler, Judith. *Gender Trouble*. Routledge, 1990.
 - موضوعات مرتبط: [حقوق و حاکمیت قانون](../rights/rights-and-rule-of-law)، [جامعه مدنی](civil-society).
