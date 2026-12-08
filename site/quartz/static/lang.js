@@ -194,7 +194,6 @@
       watching.observe(document.body, { childList: true, subtree: true })
     })
   }
-  // Sticky title row: shift `top` up by the breadcrumb row so only the title row stays visible.
   function stick() {
     // How much of the window the sticky top bar covers, so anchored headings can stop below it.
     var bar = document.querySelector(".sidebar.left")
@@ -205,7 +204,7 @@
     if (tools && window.innerWidth <= 800) cover = Math.max(cover, tools.getBoundingClientRect().bottom)
     document.documentElement.style.setProperty("--ps-cover", cover + "px")
   }
-  // The browser aims an anchor jump before the fonts and the title row have their final size, so the
+  // The browser aims an anchor jump before the fonts and the top bar have their final size, so the
   // heading ends under the top of the window or far below it. Put it in place while the page settles,
   // and stop for good as soon as the reader touches the page, so nobody is pulled back.
   var settling = []
