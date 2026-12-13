@@ -49,3 +49,4 @@ description: روش‌ها، روان‌شناسی و ساختار نهادی ن
 ## مطالعه‌ی بیشتر
 - Stanley, Jason. *How Propaganda Works*. Princeton: Princeton University Press, 2015.
 - Pomerantsev, Peter. *This Is Not Propaganda: Adventures in the War Against Reality*. New York: PublicAffairs, 2019.
+- موضوعات مرتبط: [راستی‌آزمایی ادعاها](verifying-claims)، [استدلال و مغالطه](arguments-and-fallacies).

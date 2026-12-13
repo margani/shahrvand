@@ -49,3 +49,4 @@ In Iran, official bodies and the state broadcaster IRIB promote the government's
 ## Further reading
 - Stanley, Jason. *How Propaganda Works*. Princeton: Princeton University Press, 2015.
 - Pomerantsev, Peter. *This Is Not Propaganda: Adventures in the War Against Reality*. New York: PublicAffairs, 2019.
+- Related topics: [Verifying claims](verifying-claims), [Arguments and fallacies](arguments-and-fallacies).

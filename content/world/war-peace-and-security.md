@@ -36,7 +36,7 @@ Post-1945 Western Europe demonstrates a transition from recurrent war to positiv
 
 The 1980–1988 Iran–Iraq War was one of the deadliest conventional wars since 1945, claiming hundreds of thousands of lives. Iraqi forces repeatedly used chemical weapons against Iranian troops and Kurdish civilians, notably in Halabja in 1988, violating the 1925 Geneva Protocol. Fighting ended after both governments accepted UN Security Council Resolution 598 in 1988.
 
-Today, wars in Sudan, Syria, and Ukraine illustrate the persistence of civil proxy conflicts and interstate invasion alongside rising global military spending documented annually by the Stockholm International Peace Research Institute (SIPRI).
+In recent years, the civil war in Sudan since April 2023 and Russia's full-scale invasion of Ukraine since 2022 illustrate the persistence of both proxy conflict and interstate invasion. Syria's long civil war showed the same mix until the fall of Bashar al-Assad's government in December 2024. Global military spending has risen with them: the Stockholm International Peace Research Institute (SIPRI) estimates that it reached $2,887 billion in 2025, a real-terms rise of 2.9% and the eleventh consecutive annual increase.
 
 ## Sources
 - Clausewitz, Carl von. *On War*. Translated by Michael Howard and Peter Paret. Princeton: Princeton University Press, 1976 [1832].
@@ -44,6 +44,7 @@ Today, wars in Sudan, Syria, and Ukraine illustrate the persistence of civil pro
 - International Committee of the Red Cross. *The Geneva Conventions of 1949 and their Additional Protocols*. ICRC Treaty Database. https://ihl-databases.icrc.org/en/ihl-treaties (Accessed 1 December 2026).
 - Uppsala Conflict Data Program. *UCDP Definitions and Armed Conflict Dataset*. Uppsala University. https://www.uu.se/en/department/peace-and-conflict-research/research/ucdp (Accessed 1 December 2026).
 - Stockholm International Peace Research Institute. *SIPRI Yearbook*. Oxford: Oxford University Press. https://www.sipri.org/yearbook (Accessed 1 December 2026).
+- Stockholm International Peace Research Institute. *Global military spending rise continues as European and Asian expenditures surge*. Press release, 27 April 2026. https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge (Accessed 13 December 2026).
 - United Nations Development Programme. *Human Development Report 1994*. New York: Oxford University Press, 1994.
 
 ## Further reading

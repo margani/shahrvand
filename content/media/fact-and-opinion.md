@@ -56,4 +56,4 @@ Professional news organizations historically maintained institutional separation
 
 - McIntyre, Lee. *Post-Truth*. MIT Press, 2018 — clear analysis of how factual consensus is undermined in modern politics.
 - Ward, Stephen J. A. *The Invention of Journalism Ethics: The Path to Objectivity and Beyond*. McGill-Queen's University Press, 2004.
-- Related topics: [How news is made](how-news-is-made), [Evaluating sources](evaluating-sources).
+- Related topics: [How news is made](how-news-is-made), [Evaluating sources](evaluating-sources), [Verifying claims](verifying-claims).

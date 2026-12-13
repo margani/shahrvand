@@ -48,3 +48,4 @@ description: راهنمایی کاربردی برای سنجش اعتبار، ت
 ## مطالعه‌ی بیشتر
 - Wardle, Claire, and Hossein Derakhshan. *Information Disorder*. Council of Europe Report, 2017.
 - Kovach, Bill, and Tom Rosenstiel. *Blur: How to Know What's True in the Age of Information Overload*. New York: Bloomsbury, 2010.
+- موضوعات مرتبط: [راستی‌آزمایی ادعاها](verifying-claims)، [سوگیری و چارچوب‌بندی](bias-and-framing).
