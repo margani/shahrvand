@@ -7,6 +7,7 @@
 //    topic index), but not the build date. A rebuild that changes nothing therefore yields a
 //    byte-identical sw.js and the browser installs nothing; any real change yields a new
 //    one. Hashing the build date in would reinstall the whole site on every deploy.
+import { execFileSync } from "node:child_process"
 import { createHash } from "node:crypto"
 import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs"
 import { join, relative, sep } from "node:path"
@@ -77,8 +78,13 @@ const manifest = files.map((r) => [
 const cacheKey = sha(createHash("sha256").update(JSON.stringify(manifest))).slice(0, 10)
 
 const built = new Date().toISOString()
+// Which commit is live: the content hash above does not move for a code-only merge, so it
+// cannot show whether a merge was deployed. Workers Builds sets the variable.
+const commit =
+  process.env.WORKERS_CI_COMMIT_SHA || execFileSync("git", ["rev-parse", "HEAD"]).toString().trim()
 const version = {
   version: content,
+  commit,
   built,
   // about/ holds site pages (what's new), not topics.
   documents: docs.filter((d) => d.endsWith(".md") && !d.endsWith(".fa.md") && !d.startsWith("about/")).length,
