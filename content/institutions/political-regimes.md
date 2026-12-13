@@ -53,4 +53,4 @@ Between pure democracy and closed dictatorship lies the widespread category of h
 
 - Linz, Juan J. *Totalitarian and Authoritarian Regimes*. Lynne Rienner Publishers, 2000 — the defining theoretical work on non-democratic rule.
 - Levitsky, Steven, and Daniel Ziblatt. *How Democracies Die*. Crown, 2018 — analysis of contemporary democratic backsliding.
-- Related topic: [Civil society and public participation](../foundations/civil-society).
+- Related topics: [Democracy](../foundations/democracy), [Civil society and public participation](../foundations/civil-society).

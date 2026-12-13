@@ -104,7 +104,7 @@ export const isHome = (slug: string) => slug === "index" || slug === "index.fa"
 export function Home({ fileData, allFiles }: QuartzComponentProps) {
   const fa = isFa(fileData.slug as string)
   const t = (en: string, faText: string) => (fa ? faText : en)
-  const path = pathsOf(allFiles, fa)[0]
+  const [path, ...more] = pathsOf(allFiles, fa)
   if (!path) throw new Error("roadmap: no learning path under content/paths/")
   const sections = sectionsOf(allFiles, fa)
   const n = num(path.steps.length, fa)
@@ -139,6 +139,21 @@ export function Home({ fileData, allFiles }: QuartzComponentProps) {
             </li>
           ))}
         </ul>
+        {more.length > 0 && (
+          <div class="rm-more">
+            <h2>{t("More paths", "مسیرهای دیگر")}</h2>
+            <ul>
+              {more.map((p) => (
+                <li>
+                  <A slug={p.slug}>{p.title}</A>
+                  <span>
+                    {t(`${p.steps.length} stations`, `${num(p.steps.length, true)} ایستگاه`)}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
       <section class="rm-card rm-road" id="path">
         <h2>

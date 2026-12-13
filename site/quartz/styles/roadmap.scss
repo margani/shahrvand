@@ -316,6 +316,33 @@ a.rm-btn.rm-btn-quiet.internal {
 .rm-chips span {
   unicode-bidi: isolate;
 }
+// Paths after the first: one line each under the chips, the main path keeps the big card.
+.rm-more {
+  margin-top: 24px;
+  background: var(--card);
+  border-radius: 16px;
+  padding: 16px 20px;
+}
+.rm-more h2 {
+  font-size: 1rem;
+  margin: 0 0 8px;
+}
+.rm-more li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 6px 0;
+}
+.rm-more li a {
+  font-weight: 700;
+}
+.rm-more li span {
+  flex: none;
+  font-size: 0.85rem;
+  color: var(--darkgray);
+  unicode-bidi: isolate;
+}
 .rm-stations li {
   display: flex;
   gap: 16px;

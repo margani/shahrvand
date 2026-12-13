@@ -53,4 +53,4 @@ description: نظام‌های سیاسی در شیوه‌ی توزیع قدرت
 
 - Linz, Juan J. *Totalitarian and Authoritarian Regimes*. Lynne Rienner Publishers, 2000 — متن محوری در طبقه‌بندی انواع رژیم‌های غیردموکراتیک.
 - Levitsky, Steven, and Daniel Ziblatt. *How Democracies Die*. Crown, 2018 — بررسی چگونگی فرسایش دموکراسی‌ها از درون.
-- موضوع مرتبط: [جامعه مدنی و مشارکت عمومی](../foundations/civil-society).
+- موضوعات مرتبط: [دموکراسی](../foundations/democracy)، [جامعهٔ مدنی و مشارکت عمومی](../foundations/civil-society).

@@ -49,3 +49,4 @@ description: راهنمای ساختاری و بلاغی برای تحلیل خ�
 ## مطالعه‌ی بیشتر
 - Charteris-Black, Jonathan. *Politicians and Rhetoric: The Persuasive Power of Metaphor*. 2nd ed. London: Palgrave Macmillan, 2011.
 - Wills, Garry. *Lincoln at Gettysburg: The Words That Remade America*. New York: Simon & Schuster, 1992.
+- موضوع مرتبط: [استدلال و مغالطه](arguments-and-fallacies).

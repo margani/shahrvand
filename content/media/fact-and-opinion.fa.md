@@ -56,4 +56,4 @@ description: تمایز میان واقعیت‌های آزمون‌پذیر، �
 
 - McIntyre, Lee. *Post-Truth*. MIT Press, 2018 — کتابی روشن در بررسی علل زوال حقیقت در رسانه‌ها.
 - Ward, Stephen J. A. *The Invention of Journalism Ethics*. McGill-Queen's University Press, 2004.
-- موضوعات مرتبط: [خبر چگونه ساخته می‌شود](how-news-is-made)، [ارزیابی منابع](evaluating-sources).
+- موضوعات مرتبط: [خبر چگونه ساخته می‌شود](how-news-is-made)، [ارزیابی منابع](evaluating-sources)، [راستی‌آزمایی ادعاها](verifying-claims).

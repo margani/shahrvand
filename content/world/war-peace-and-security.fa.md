@@ -36,7 +36,7 @@ description: چگونگی شکل‌گیری خشونت سازمان‌یافته
 
 جنگ هشت‌سالهٔ ایران و عراق (۱۳۵۹–۱۳۶۷) از خونین‌ترین جنگ‌های متعارف پس از ۱۹۴۵ بود. نیروهای عراقی با نقض پروتکل ۱۹۲۵ ژنو بارها علیه نیروهای ایرانی و غیرنظامیان کرد (از جمله در حلبچه در ۱۹۸۸) سلاح شیمیایی به کار بردند. این جنگ سرانجام با پذیرش قطعنامهٔ ۵۹۸ شورای امنیت پایان یافت.
 
-در دوران معاصر، جنگ‌های سودان، سوریه و اوکراین استمرار جنگ‌های نیابتی و تهاجم ارضی را در کنار رشد بودجه‌های نظامی جهان—رصدشده در سالنامهٔ مؤسسهٔ پژوهش‌های صلح استکهلم (SIPRI)—نشان می‌دهند.
+در سال‌های اخیر، جنگ داخلی سودان از آوریل ۲۰۲۳ و تهاجم تمام‌عیار روسیه به اوکراین از ۲۰۲۲، استمرار هم جنگ نیابتی و هم تهاجم میان دولت‌ها را نشان می‌دهند. جنگ داخلی طولانی سوریه هم تا سقوط دولت بشار اسد در دسامبر ۲۰۲۴ همین آمیزه را نشان می‌داد. هزینه‌های نظامی جهان هم‌پای این جنگ‌ها بالا رفته است: مؤسسهٔ پژوهش‌های صلح استکهلم (SIPRI) برآورد می‌کند که این هزینه‌ها در ۲۰۲۵ به ۲٬۸۸۷ میلیارد دلار رسید، یعنی رشد واقعی ۲٫۹ درصدی و یازدهمین سال پیاپی افزایش.
 
 ## منابع
 - Clausewitz, Carl von. *On War*. Translated by Michael Howard and Peter Paret. Princeton: Princeton University Press, 1976 [1832].
@@ -44,6 +44,7 @@ description: چگونگی شکل‌گیری خشونت سازمان‌یافته
 - International Committee of the Red Cross. *The Geneva Conventions of 1949 and their Additional Protocols*. ICRC Treaty Database. https://ihl-databases.icrc.org/en/ihl-treaties (Accessed 1 December 2026).
 - Uppsala Conflict Data Program. *UCDP Definitions and Armed Conflict Dataset*. Uppsala University. https://www.uu.se/en/department/peace-and-conflict-research/research/ucdp (Accessed 1 December 2026).
 - Stockholm International Peace Research Institute. *SIPRI Yearbook*. Oxford: Oxford University Press. https://www.sipri.org/yearbook (Accessed 1 December 2026).
+- Stockholm International Peace Research Institute. *Global military spending rise continues as European and Asian expenditures surge*. Press release, 27 April 2026. https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge (Accessed 13 December 2026).
 - United Nations Development Programme. *Human Development Report 1994*. New York: Oxford University Press, 1994.
 
 ## مطالعه‌ی بیشتر

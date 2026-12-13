@@ -13,6 +13,7 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 ## foundations
 
 - [x] foundations/what-is-politics: What is politics? / سیاست چیست؟
+- [x] foundations/democracy: Democracy / دموکراسی
 - [x] foundations/power-and-authority: Power and authority / قدرت و اقتدار
 - [x] foundations/the-state: The state / دولت
 - [x] foundations/legitimacy: Legitimacy / مشروعیت
@@ -72,6 +73,8 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] media/how-news-is-made: How news is made / خبر چگونه ساخته می‌شود
 - [x] media/fact-and-opinion: Fact, opinion and analysis / واقعیت، نظر و تحلیل
 - [x] media/evaluating-sources: Evaluating sources / ارزیابی منابع
+- [x] media/verifying-claims: Verifying claims / راستی‌آزمایی ادعاها
+- [x] media/arguments-and-fallacies: Arguments and fallacies / استدلال و مغالطه
 - [x] media/bias-and-framing: Bias and framing / سوگیری و چارچوب‌بندی
 - [x] media/propaganda-and-disinformation: Propaganda and disinformation / پروپاگاندا و اطلاعات نادرست
 - [x] media/reading-polls-and-statistics: Reading polls and statistics / خواندن نظرسنجی‌ها و آمار

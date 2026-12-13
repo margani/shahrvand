@@ -5,6 +5,13 @@ description: The version of the documents you are reading and what changed in ea
 
 The box above shows which version of the documents this page was built from. Below, each change links to the pull request that made it.
 
+## 13 December 2026
+
+- Two new learning paths: "Reading political news critically" (11 stations) and "Ideas and ideologies" (14 stations). The home page lists them under "More paths", and a topic shows its place in every path it belongs to. ([#33](https://github.com/margani/shahrvand/pull/33))
+- Three new topics with Persian twins: democracy, verifying claims, and arguments and fallacies. ([#33](https://github.com/margani/shahrvand/pull/33))
+- The page on war, peace and security no longer counts Syria among today's wars after the fall of the Assad government in December 2024, and gives SIPRI's figure for world military spending in 2025. Several media pages now link to the new topics. ([#33](https://github.com/margani/shahrvand/pull/33))
+- A new site icon and link preview image, in place of the Quartz defaults. ([#33](https://github.com/margani/shahrvand/pull/33))
+
 ## 8 December 2026
 
 - Every topic now says that its text is machine-written and not yet reviewed by a person. ([#31](https://github.com/margani/shahrvand/pull/31))

@@ -49,3 +49,4 @@ In Iran, political speeches by the Supreme Leader and state officials are highly
 ## Further reading
 - Charteris-Black, Jonathan. *Politicians and Rhetoric: The Persuasive Power of Metaphor*. 2nd ed. London: Palgrave Macmillan, 2011.
 - Wills, Garry. *Lincoln at Gettysburg: The Words That Remade America*. New York: Simon & Schuster, 1992.
+- Related topic: [Arguments and fallacies](arguments-and-fallacies).

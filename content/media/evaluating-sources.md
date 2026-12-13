@@ -48,3 +48,4 @@ In Iran, state broadcaster IRIB presents official narratives that human rights m
 ## Further reading
 - Wardle, Claire, and Hossein Derakhshan. *Information Disorder*. Council of Europe Report, 2017.
 - Kovach, Bill, and Tom Rosenstiel. *Blur: How to Know What's True in the Age of Information Overload*. New York: Bloomsbury, 2010.
+- Related topics: [Verifying claims](verifying-claims), [Bias and framing](bias-and-framing).
