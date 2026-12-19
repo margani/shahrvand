@@ -1,50 +1,59 @@
 ---
 title: Capitalism and markets
-description: The structural principles, institutional foundations, and social consequences of capitalist economic organisation.
+description: What capitalism is, how markets and prices work, and why people disagree about its effects.
 ---
 
 ## Definition
-Capitalism is an economic system based on private ownership of the means of production, voluntary exchange, wage labour, and the coordination of production and consumption through decentralized price mechanisms in competitive markets. In a capitalist economy, investment decisions, resource allocation, and technological innovation are driven primarily by the pursuit of capital accumulation and profit.
+**Capitalism** is an economic system in which most productive assets (land, factories, machines, software, patents) are privately owned, most people work for a wage, and decisions about what to produce and where to invest are largely guided by prices and the search for profit.
 
-Markets are social and institutional arrangements where buyers and sellers interact to exchange goods, services, and assets. While markets have existed across human history in ancient and medieval societies, capitalism emerged when markets expanded to commodify fundamental elements of human existence: land, labour, and money.
+A **market** is any arrangement through which buyers and sellers exchange goods, services or assets: a village bazaar, a stock exchange, an online platform. Markets are much older than capitalism. What is distinctive about capitalism is how far markets reach, including markets for work, land and money. The historian and anthropologist Karl Polanyi called these three "fictitious commodities": they are bought and sold, although they were not made in order to be sold.
+
+No actual economy is purely capitalist. Every one mixes private markets with public ownership, taxation, regulation and unpaid work in households.
 
 ## Why it matters
-Capitalism is the dominant economic system structuring global society today. Over the past two centuries, capitalist industrialisation has driven unprecedented increases in material wealth, scientific advancement, lifespans, and productive capacity across the world.
+Most of the world's economies today are capitalist to a large degree, including many governed by parties that call themselves socialist. Over the past two centuries, market-based industrial economies have produced very large rises in output and living standards. They have also been accompanied by financial crises, wide gaps in wealth, harsh working conditions in many places and serious environmental damage.
 
-However, capitalist development has also generated profound political and social tensions. It produces recurring cycles of financial instability, structural wealth inequality, and environmental degradation. The collision between the capitalist imperative for continuous market expansion and the democratic demand for social security and environmental protection constitutes the primary dynamic of modern politics.
+Much of modern politics is an argument about which of these results come from capitalism itself, which come from particular policies, and what governments should do about them. The familiar [left and right](../foundations/left-and-right) divide is largely built on that argument.
 
 ## How it works
-Capitalist market economies operate through several interlocking institutional pillars:
+Economists and sociologists usually point to a few connected institutions:
 
-1. **Private Property and Contract Law**: Secure, legally enforceable property rights allow individuals and corporations to own capital, enter legally binding agreements, and retain profits.
-2. **The Price Mechanism**: Prices determined by supply and demand act as an information system, signaling scarcity and abundance. Rising prices incentivise suppliers to expand production, while falling prices redirect investment.
-3. **Wage Labour**: The majority of the population, lacking sufficient capital assets to live independently, sells its labour power to employers in exchange for wages or salaries.
-4. **Capital Accumulation and Competition**: Firms compete for consumer market share. To survive competitive pressure, businesses are compelled to reinvest profits into technological innovation, productivity improvements, and cost reduction.
-5. **The Financial System**: Banks, stock exchanges, and bond markets mobilize societal savings and allocate investment capital to entrepreneurial ventures and corporations.
+1. **Property and contracts**: Law and courts define who owns what and enforce agreements. Without a [state](../foundations/the-state) that does this reliably, long-term investment is risky.
+2. **Prices**: Prices pass information around. If a harvest fails, the price of grain rises; buyers economise and other suppliers have a reason to sell more. No central planner needs to know all the details.
+3. **Wage labour**: Most people do not own enough capital to live from it, so they sell their working time to an employer.
+4. **Competition and accumulation**: Firms compete for customers and reinvest profits to cut costs or create new products. Those that fail to adapt lose money and may close.
+5. **Finance**: Banks, stock markets and bond markets move savings into loans and investment. Credit speeds up growth, and when too much of it goes bad it can also cause crises.
+6. **Public rules and services**: Competition law, labour law, central banks, schools, roads and social insurance shape how markets behave. How large this role should be is the core political question.
+
+Markets can also **fail** in ways economists of many schools recognise. A firm with a monopoly can charge more than it could under competition; a factory may pollute a river without paying for the harm (an **externality**); and some things, such as street lighting, are hard to sell one buyer at a time (**public goods**). Governments can fail too, for example when officials lack information or serve narrow interests.
 
 ## Contested points
-The moral legitimacy and long-term viability of capitalism remain subject to fundamental disputes.
+**Free-market and classical liberal** thinkers, such as Friedrich Hayek and Milton Friedman, argue that markets coordinate knowledge no planner could collect, reward innovation and give people a sphere of choice independent of the state. Friedman argued that capitalism is a necessary condition for political freedom, though not a sufficient one: many capitalist countries have been dictatorships. See [liberalism](../foundations/liberalism).
 
-Proponents of free-market capitalism, within classical liberal and neoliberal traditions, argue that capitalism is the only economic system compatible with individual liberty and efficient resource distribution. They argue that voluntary market transactions create mutual gains, that the profit motive unleashes human creativity, and that competitive markets democratise consumption by producing higher-quality goods at lower costs.
+**Socialists and Marxists** argue that the relation between owners and workers is unequal from the start. In Marx's theory, profit comes from value that workers produce but are not paid for. Competition also tends to concentrate ownership, and the drive to accumulate treats people and nature as inputs to be used up. Mainstream economists mostly reject the labour theory of value, but many share concerns about unequal bargaining power and concentration.
 
-Critics from the socialist and Marxist traditions contend that capitalism is fundamentally exploitative and contradictory. They argue that profit is extracted from the unpaid labour of workers, that market competition inevitably leads to corporate monopolisation, and that the relentless drive for capital accumulation treats human beings and planetary ecosystems as disposable commodities.
+**Social democrats and institutionalists** argue that there is more than one capitalism. Peter Hall and David Soskice distinguished "liberal market economies" such as the United States and Britain, where firms coordinate mainly through markets, from "coordinated market economies" such as Germany, where unions, employer associations and long-term finance play a larger role. See [socialism and social democracy](../foundations/socialism-and-social-democracy) and [the welfare state](welfare-state).
 
-A third major position, articulated in social democratic and institutionalist economics (such as the "varieties of capitalism" literature), argues that capitalism is not monolithic. They distinguish between deregulated "Liberal Market Economies" (such as the US and UK) and "Coordinated Market Economies" (such as Germany and the Nordic states), which integrate robust collective bargaining, codetermination in corporate boards, and comprehensive welfare systems to balance market efficiency with social equity.
+**Environmental critics** add that prices often leave out damage to the climate and ecosystems. Some think this can be fixed with carbon pricing and regulation; others argue that an economy built on endless growth cannot stay within ecological limits.
 
 ## Examples
-The Industrial Revolution in 18th- and 19th-century Great Britain marked the historic transition to industrial capitalism. The enclosure of common lands forced rural peasants into growing industrial cities to work in textile factories, generating immense productive output while creating harsh working conditions that prompted the rise of trade unions and factory legislation.
+**Britain's industrial revolution** (18th and 19th centuries) is the classic case of early industrial capitalism. Enclosure turned shared rural land into private property, industry grew and towns filled with wage workers. Historians still debate how much enclosure itself pushed people off the land, and how quickly workers' living standards improved. Harsh conditions helped give rise to trade unions and factory laws; see [labour rights and unions](../rights/labour-rights-and-unions).
 
-In the late 20th century, the transformation of China under Deng Xiaoping after 1978 illustrated a state-directed variant of capitalism, termed "socialism with Chinese characteristics." By establishing special economic zones, welcoming foreign private investment, and allowing domestic entrepreneurship while maintaining Communist Party political dominance, China lifted hundreds of millions out of extreme poverty and became the world's second-largest economy.
+**China** began market reforms in 1978 under Deng Xiaoping: farm households gained control over what they grew, special economic zones drew foreign investment and private firms spread, while the Communist Party kept its political monopoly and large state firms. The government calls this "socialism with Chinese characteristics"; many scholars describe it as a form of state capitalism. The World Bank estimates that the number of people in China living on less than $1.90 a day fell by close to 800 million over four decades.
 
-In Iran, modern capitalism has been shaped by oil dependency, state intervention, and post-revolutionary nationalisation. Following the 1979 Revolution, banks and major manufacturing enterprises were nationalised. During the 1990s and 2000s, privatisation, expanded in the 2000s under a new reading of Article 44 of the Constitution, did not, in the view of many researchers, lead to competitive private markets; instead, many state assets were acquired by quasi-governmental bonyads and military-industrial conglomerates, resulting in a crony capitalist environment marked by monopolies, speculative banking, and worker strikes in sectors like oil and petrochemicals.
+**Sweden** shows that private ownership of most firms can go together with high taxes, strong unions and extensive public services.
+
+**Iran** after the 1979 Revolution nationalised banks and many large industries. Privatisation began in the 1990s and expanded in the 2000s after a new interpretation of Article 44 of the Constitution. Many researchers argue that it did not create competitive private markets, because many assets went to public or semi-public bodies, including foundations (*bonyads*) and firms linked to the military. Critics call the result crony capitalism, meaning that success depends heavily on political connections. See [political economy](political-economy) and [resource curse and rentier states](resource-curse-and-rentier-states).
 
 ## Sources
 - Smith, Adam. *The Wealth of Nations*. Edited by Edwin Cannan. New York: Modern Library, 1937 [1776].
 - Polanyi, Karl. *The Great Transformation: The Political and Economic Origins of Our Time*. New York: Farrar & Rinehart, 1944.
+- Friedman, Milton. *Capitalism and Freedom*. Chicago: University of Chicago Press, 1962.
 - Hall, Peter A., and David Soskice, eds. *Varieties of Capitalism: The Institutional Foundations of Comparative Advantage*. Oxford: Oxford University Press, 2001.
 - Naughton, Barry. *The Chinese Economy: Adaptation and Growth*. 2nd ed. Cambridge: MIT Press, 2018.
+- World Bank. "Lifting 800 Million People Out of Poverty – New Report Looks at Lessons from China's Experience." 1 April 2022. https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience (Accessed 19 December 2026).
 - Nomani, Farhad, and Sohrab Behdad. *Class and Labor in Iran: Did the Revolution Matter?* Syracuse: Syracuse University Press, 2006.
 
 ## Further reading
+- Marx, Karl. *Capital: A Critique of Political Economy*. Vol. 1. London: Penguin Classics, 1990 [1867].
 - Piketty, Thomas. *Capital in the Twenty-First Century*. Cambridge: Harvard University Press, 2014.
-- Friedman, Milton. *Capitalism and Freedom*. Chicago: University of Chicago Press, 1962.

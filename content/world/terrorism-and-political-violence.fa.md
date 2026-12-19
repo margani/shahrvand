@@ -44,7 +44,7 @@ description: خشونت سیاسی چیست، چرا تعریف «تروریسم
 - United Nations. Press release on Security Council Resolution 1566, 8 October 2004. https://www.un.org/press/en/2004/sc8214.doc.htm (Accessed 19 December 2026).
 - Institute for Economics and Peace. *Global Terrorism Index 2026*. https://www.visionofhumanity.org/wp-content/uploads/2026/03/Global-Terrorism-Index-2026-Report.pdf (Accessed 19 December 2026).
 - United Nations, Sixth Committee, 81st session, plenary record (state of the draft comprehensive convention). https://transcripts.un.org/en/ga/c6/81/2 (Accessed 19 December 2026).
-- European External Action Service. EU statement, interactive dialogue with the Special Rapporteur on human rights while countering terrorism, 2026. https://eeas.europa.eu/delegations/un-geneva/hrc61-eu-statement-interactive-dialogue-special-rapporteur-promotion-and-protection-human-rights-and_en (Accessed 19 December 2026).
+- T.M.C. Asser Instituut. Interview with UN Special Rapporteur Ben Saul on human rights in counter-terrorism. https://www.asser.nl/news/interview-un-special-rapporteur-ben-saul-we-must-ensure-human-rights-are-mainstreamed-throughout-all-counter-terrorism-programming/ (Accessed 19 December 2026).
 - Wikipedia. "Definition of terrorism." https://en.wikipedia.org/wiki/Definition_of_terrorism (Accessed 19 December 2026).
 - Wikipedia. "United Nations Security Council Resolution 1373." https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1373 (Accessed 19 December 2026).
 - Wikipedia. "2011 Norway attacks." https://en.wikipedia.org/wiki/2011_Norway_attacks (Accessed 19 December 2026).

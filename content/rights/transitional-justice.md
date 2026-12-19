@@ -41,12 +41,14 @@ There is no fixed recipe. Some countries hold trials quickly; others wait decade
 - **Who is guilty?** How far down the chain should responsibility go: to those who ordered, those who carried out, those who informed or benefited? Broad purges can punish people for mere membership and empty institutions of skilled staff. Narrow ones can leave abusers in office.
 - **Reconciliation.** Some see it as the goal. Others argue that the state cannot ask victims to forgive, and that the realistic aim is that former enemies can live under the same law.
 
+- **Does it work?** It is hard to measure. Countries that use these tools differ in many other ways, so it is difficult to show whether trials or commissions caused later peace or democracy. Expectations also differ: a victim may judge a process by whether a missing relative's body is found, a government by whether violence stops.
+
 ## Examples
 
 - **South Africa.** After apartheid, the Truth and Reconciliation Commission, set up by a 1995 law, held public hearings and could grant amnesty to individuals who applied; it granted 849 applications and refused 5,392. Families including that of the murdered activist Steve Biko challenged the amnesty scheme, but the Constitutional Court upheld it in 1996. Reparations were slow and smaller than the commission had recommended.
 - **Argentina.** The national commission on the disappeared reported in 1984 with 8,960 documented cases, a figure it warned might be incomplete. Leaders of the military juntas were tried in 1985. Later laws in 1986 and 1987 shielded many officers, but in 2005 the Supreme Court struck down those laws and prosecutions resumed.
 - **Colombia.** The 2016 peace agreement with the FARC guerrillas created the Special Jurisdiction for Peace. Those who admit responsibility can receive up to eight years of restorative work instead of ordinary prison. In September 2025 it sentenced seven former FARC leaders over kidnappings, and then twelve former military officers over the killing of civilians falsely presented as rebels. Supporters see this as acknowledgment and repair; opponents, such as the Democratic Center party, argue that it allows impunity.
-- **Syria.** After the fall of Bashar al-Assad's government in December 2024, a national commission for transitional justice was set up, and the first trial of a former official opened in Damascus in April 2026. Human Rights Watch has criticised the commission's mandate for covering only abuses by the former government, and has raised concerns about Syrian law, including the death penalty. The process was still at an early stage as of December 2026.
+- **Syria.** After the fall of Bashar al-Assad's government in December 2024, a national commission for transitional justice was set up, and the first trial of a former official, Atef Najib, opened in Damascus in April 2026; in August the court convicted him of murder and torture and sentenced him to death. Human Rights Watch has criticised the commission's mandate for covering only abuses by the former government, and has raised concerns about Syrian law, including the death penalty. The process was still at an early stage as of December 2026.
 
 ## Sources
 
@@ -59,6 +61,7 @@ There is no fixed recipe. Some countries hold trials quickly; others wait decade
 - Wikipedia. "Special Jurisdiction for Peace." https://en.wikipedia.org/wiki/Special_Jurisdiction_for_Peace. Accessed 19 December 2026.
 - Human Rights Watch. *Submission to the Universal Periodic Review of the Syrian Arab Republic*. 2026. https://www.hrw.org/sites/default/files/media_2026/07/UPR54_Syria_HRW.pdf. Accessed 19 December 2026.
 - SANA. "Damascus court opens first trial session for 26 defendants in transitional justice case." November 2026. https://sana.sy/en/syria/2359387/. Accessed 19 December 2026.
+- Wikipedia. "Atef Najib." https://en.wikipedia.org/wiki/Atef_Najib. Accessed 19 December 2026.
 
 ## Further reading
 

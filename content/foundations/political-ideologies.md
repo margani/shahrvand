@@ -1,55 +1,72 @@
 ---
 title: Political ideologies
-description: Political ideologies are coherent sets of ideas and beliefs that explain how society works and provide a roadmap for how it should be governed.
+description: Political ideologies are linked sets of ideas that explain how society works, judge it, and say how it should be changed or kept.
 ---
 
 ## Definition
 
-A political ideology is a coherent system of ideas, values, and beliefs that provides a comprehensive framework for understanding how human society functions and offers a normative blueprint for how political [power](power-and-authority) should be organized. Ideologies explain the current social and political order, evaluate whether that order is just or flawed, and mobilize collective action to preserve or transform it. Key modern ideologies include liberalism, socialism, conservatism, nationalism, and various forms of religious politics.
+A **political ideology** is a fairly connected set of ideas and values that does three things: it describes how society works, judges whether that is good or bad, and says what should be done with political [power](power-and-authority). [Liberalism](liberalism), [conservatism](conservatism), [socialism](socialism-and-social-democracy), [nationalism](nation-and-nationalism), [anarchism](anarchism), [fascism](fascism), [feminism](feminism-and-politics), [environmentalism](environmentalism) and various forms of [religious politics](religion-and-politics) are the usual examples.
+
+The word is used in two ways, and it helps to keep them apart. In everyday speech "ideological" often means blinkered or dogmatic. In political science it is usually neutral: an ideology is a way of organising political ideas, and it can be held carefully or carelessly.
 
 ## Why it matters
 
-Ideologies shape how people interpret everyday news, formulate public policies, and choose among competing candidates in [elections](../institutions/elections-and-voting-systems). They provide the intellectual vocabulary behind laws, tax debates, welfare systems, and foreign policy alliances. Without an understanding of political ideologies, citizens often perceive political debates as chaotic clashes of personalities rather than structured disputes between fundamentally different views of human nature, freedom, equality, and justice.
+Ideologies shape which problems people notice and which solutions look sensible. Two people can see the same rise in rents: one sees a shortage caused by planning rules, another sees landlords taking advantage of tenants, a third sees newcomers competing with locals. Each reading points to a different policy. Knowing the main ideologies lets you hear the assumptions behind a speech, a party programme or a news story, and argue with them instead of only with the personalities.
 
 ## How it works
 
-### Core components of an ideology
+### The parts of an ideology
 
-Political theorists identify three central dimensions in every political ideology (Heywood, 2021; Freeden, 1996):
+Textbooks often describe three parts (Heywood, 2021):
 
-- **A critique of the present**: an analysis explaining why certain social conditions (poverty, moral decline, inequality, tyranny) exist.
-- **A vision of the ideal future**: an inspiring picture of a good society, whether organized around personal liberty, collective solidarity, tradition, or religious righteousness.
-- **A theory of political action**: a strategy outlining how to get from the present to the desired future, whether through gradual legislative reform, civil disobedience, or revolutionary upheaval.
+- **A critique of the present**: why things such as poverty, disorder, inequality or oppression exist.
+- **A vision of a good society**: organised around liberty, equality, tradition, the nation, faith or ecological balance.
+- **A theory of change**: how to get there, whether by elections and legislation, civil disobedience, education, or revolution.
 
-### The Left-Right political spectrum
+Michael Freeden offers a useful way to see how ideologies differ (Freeden, 1996). Each has **core concepts** that it cannot do without, surrounded by **adjacent** and more marginal ones. Many ideologies use the same words, such as "freedom", "equality" or "the people", but give them different meanings and different priority. For a classical liberal, freedom mainly means not being interfered with; for many socialists, it also means having the resources to act. See [freedom and liberty](freedom-and-liberty) and [justice and equality](justice-and-equality).
 
-The widespread division of politics into "left" and "right" originated during the French National Assembly of 1789, where members who supported the monarchy and traditional hierarchy sat on the right of the assembly presiding officer, while those who favored revolutionary change and egalitarian reform sat on the left.
-- **The Left**: generally prioritizes social and economic equality, public services, collective welfare, and reform of established hierarchies.
-- **The Right**: generally emphasizes individual enterprise, private property, the preservation of established traditions, and social order.
-- **Multi-dimensional models**: contemporary political scientists emphasize that a simple one-dimensional line cannot capture modern politics; views on economic freedom (state intervention vs. free markets) often crosscut views on social or cultural issues (individual autonomy vs. traditional moral order).
+Some ideologies are **"thin"**: they have a small core and borrow the rest from a fuller ideology. [Populism](populism) and nationalism are often described this way, which is why they can appear on the left and on the right.
+
+### Left, right and more
+
+The familiar division into [left and right](left-and-right) comes from where deputies sat in the French revolutionary assembly of 1789. Broadly, the left stresses equality and reform of hierarchies, and the right stresses order, tradition and property. One line cannot hold everything, so analysts often separate economic questions (state or market) from cultural ones (personal autonomy or traditional order).
+
+### Ideologies and people
+
+Few people hold a complete, consistent ideology. Voters mix ideas, and parties compromise to win [elections](../institutions/elections-and-voting-systems) or build coalitions. Ideologies are best treated as maps of tendencies, not boxes into which every person fits.
 
 ## Contested points
 
-- **Are ideologies inherently dangerous dogmas?** Thinkers like Karl Popper (1945) warned that rigid ideologies encourage dogmatism, intolerance of criticism, and totalitarian coercion by claiming to possess absolute historical truth. Defenders counter that everyone possesses an underlying ideological worldview whether conscious of it or not, and that articulate ideologies make political values transparent and debatable.
-- **The "End of Ideology" thesis**: in the late 1950s and again around the end of the Cold War, as communist rule collapsed in 1989–1991 (Fukuyama, 1992), scholars suggested that ideological conflict had ended with the universal triumph of liberal democratic capitalism. However, subsequent resurgences of populism, nationalism, socialist revival, and political Islam demonstrated that ideological contestation remains vigorous.
-- **Ideology vs. pragmatism**: politicians frequently claim to be purely "pragmatic" problem-solvers rather than ideological. Political scientists note that definitions of what is "practical" or "common sense" always reflect implicit ideological assumptions about what outcomes are desirable.
+- **Are ideologies dangerous?** Karl Popper (1945) warned that theories claiming to know the laws of history can justify crushing criticism in their name. Others reply that everyone works from some assumptions, and that stating them openly makes them easier to challenge. A common middle view is that the danger lies less in having an ideology than in refusing any correction and any limit on power.
+- **Has ideology ended?** Daniel Bell argued in *The End of Ideology* (1960) that the great ideological passions of the nineteenth century were exhausted in the West. After communist rule collapsed in 1989–1991, Francis Fukuyama (1992) argued that liberal democracy had no convincing rival as an ideal. Critics point to later nationalism, populism, political Islam and new left movements. Fukuyama's claim was about ideals, not about an end of events, and is often simplified.
+- **"I am just practical."** Politicians often say they follow evidence, not ideology. Evidence can show what a policy is likely to do, but not which outcomes matter most, and that choice rests on values.
+- **Does the list travel?** The standard list grew out of European history. Scholars of other regions note that it can miss or distort traditions such as African socialism, Confucian-inspired political thought or Islamist movements, which borrow from it but are not copies of it.
 
 ## Examples
 
-- **France, 1789**: the French Revolution served as the crucible of modern ideological politics, producing early formulations of liberalism (human rights and popular sovereignty), radical egalitarianism, and modern conservatism.
-- **Cold War (1947–1991)**: global political competition between the United States and the Soviet Union was fought primarily along ideological lines, contrasting liberal capitalism with Marxist-Leninist state socialism.
-- **Iran, 20th century**: modern Iranian history illustrates profound ideological contestation: constitutional liberalism during the 1906 Revolution, anti-imperialist nationalism and socialism (Mossadegh's National Front and the Tudeh Party), Pahlavi state-modernist nationalism, and the synthesis of anti-monarchical populism with Shia political theology (*velayat-e faqih*) in 1979.
+- **France, 1789**: arguments over rights, the king's powers and the Church helped form the vocabulary of modern liberalism, radical egalitarianism and conservatism.
+- **The [Cold War](../history/cold-war) (about 1947–1991)**: the rivalry between the United States and the Soviet Union was about power and security, and was also framed as a contest between liberal capitalism and Marxist-Leninist socialism.
+- **India**: since independence, parties and movements have drawn on secular nationalism, socialism, Hindu nationalism and caste-based demands for social justice, showing that imported labels only partly fit.
+- **Tanzania**: Julius Nyerere's *Ujamaa* combined socialist ideas with an appeal to African village life; its economic results are widely judged to have been poor, while its contribution to national unity is often praised.
+- **Iran, twentieth century**: constitutionalism in 1906, Mossadegh's national movement, the socialism of the Tudeh Party, Pahlavi state nationalism, and the Islamist doctrine of *velayat-e faqih* (guardianship of the jurist) that shaped the state after 1979.
+
+### Reading the word in the news
+
+When a report calls a person or policy "ideological", ask what is being claimed. Sometimes the writer means that a set of ideas guides the decision, which is true of almost any decision. Often the word is a criticism: the other side has ideology, while "we" only have common sense. Both sides can do this.
+
+Take a dispute over whether a city should run its own water supply. One side may argue that water is a basic need and should answer to voters. The other may argue that a private operator under strict rules will invest more and waste less. Each mixes values (who should be responsible?) with factual claims (which arrangement leaks less, costs less, or reaches more homes?). Separate the two. Evidence can narrow the factual disagreement, but it cannot by itself settle how much weight to give public control, choice or cost. A good test of your own reading is whether people on each side would accept your summary of what they want.
 
 ## Sources
 
 - Freeden, Michael. *Ideologies and Political Theory: A Conceptual Approach*. Oxford: Clarendon Press, 1996.
 - Heywood, Andrew. *Political Ideologies: An Introduction*. 7th ed. London: Red Globe Press, 2021.
 - Popper, Karl. *The Open Society and Its Enemies*. London: Routledge, 1945.
+- Bell, Daniel. *The End of Ideology: On the Exhaustion of Political Ideas in the Fifties*. Glencoe, IL: Free Press, 1960.
 - Fukuyama, Francis. *The End of History and the Last Man*. New York: Free Press, 1992.
 - Abrahamian, Ervand. *Iran Between Two Revolutions*. Princeton: Princeton University Press, 1982.
 
 ## Further reading
 
-- Heywood, Andrew. *Political Ideologies: An Introduction*. 7th ed. Red Globe Press, 2021 — the premier student introduction to world political ideologies.
+- Heywood, Andrew. *Political Ideologies: An Introduction*. 7th ed. Red Globe Press, 2021: a widely used student introduction.
 - Freeden, Michael. *Ideology: A Very Short Introduction*. Oxford University Press, 2003.
-- Related topic: [Liberalism](liberalism).
+- Related topics: [Left and right](left-and-right), [Political culture](political-culture), [Classic political thinkers](political-theory-classics).

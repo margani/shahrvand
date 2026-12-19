@@ -1,56 +1,71 @@
 ---
 title: The judiciary and judicial independence
-description: The judiciary is the branch of government responsible for interpreting the law, settling disputes, and ensuring that power is exercised legally.
+description: The judiciary is the branch of government that interprets the law, settles disputes and checks that power is used lawfully.
 ---
 
 ## Definition
 
-The judiciary is the system of courts and judges that interprets and applies the law in the name of the [state](../foundations/the-state). It resolves legal conflicts between private individuals, businesses, and government bodies, and determines guilt and penalties in criminal proceedings. Judicial independence is the foundational institutional principle that judges must decide cases impartially, guided strictly by the law and facts, free from external influence, political pressure, or intimidation from the executive, the legislature, or private parties.
+The judiciary is the system of courts and judges that applies and interprets the law in the name of the [state](../foundations/the-state). It settles disputes between people, companies and public bodies, and decides guilt and punishment in criminal cases. *Judicial independence* means that judges decide cases on the law and the facts, free from pressure, reward or threats from government, parliament, parties, money or anyone else.
 
 ## Why it matters
 
-Without an independent judiciary, the [rule of law](../rights/rights-and-rule-of-law) and constitutional [rights](../rights/rights-and-rule-of-law) are illusions. If the government can pressure courts, laws become instruments of arbitrary political power: dissidents are silenced without fair trials, property is seized unlawfully, and electoral malpractice goes unpunished. Independent courts ensure that every person — including presidents, prime ministers, and security officials — remains subordinate to the law.
+A right that no one can enforce is only a promise. If rulers can tell judges what to decide, law becomes a tool of power: critics are jailed without a [fair trial](../rights/fair-trial-and-due-process), property is taken unlawfully and officials escape responsibility. Independent courts make it possible for an ordinary person to win against the government. They also matter for daily life: contracts, family matters, workplace disputes and land all depend on courts that people can trust and can afford to use.
 
 ## How it works
 
-### Core functions of the judicial branch
+### What courts do
 
-The judiciary fulfills three essential constitutional roles (Guarnieri and Pederzoli, 2002; Shapiro, 1981):
+- **Settle disputes and try crimes** according to established law.
+- **Review government action**: was an official acting within the law?
+- **Review laws** (in many countries): does a law respect the [constitution](constitutions)? Some systems let ordinary courts decide this, as in the United States; others use a special constitutional court, as in Germany.
+- **Develop the law**: interpreting unclear texts inevitably shapes what they mean.
 
-- **Dispute adjudication**: impartially resolving civil controversies and determining criminal liability based on established statutory and common law.
-- **Constitutional and administrative review**: evaluating whether actions by the executive and laws passed by the legislature comply with the [constitution](constitutions).
-- **Protecting fundamental rights**: serving as an institutional shield guarding individual citizens against unconstitutional state overreach.
+In **common law** countries, such as England, India or the United States, earlier court decisions are a major source of law. In **civil law** countries, such as France, Germany or Iran, comprehensive written codes are the starting point, and precedent usually carries less formal weight.
 
-### Safeguards for judicial independence
+### Protecting independence
 
-International legal instruments, such as the UN Basic Principles on the Independence of the Judiciary (1985), set out safeguards to protect judges. Commonly cited ones include:
-- **Security of tenure**: judges cannot be dismissed or demoted arbitrarily by political leaders before retirement, except through rigorous disciplinary procedures for gross misconduct.
-- **Financial autonomy**: judges' pay and conditions of service secured by law, and adequate resources for the courts.
-- **Independent appointments**: selection on integrity and ability, with safeguards against appointments for improper motives (some countries use judicial councils or cross-party confirmation, which the UN Principles do not require).
-- **Immunity for official acts**: personal immunity from civil suits for money damages over acts or omissions in their judicial functions.
+The UN Basic Principles on the Independence of the Judiciary (1985) set out safeguards, including:
+
+- **Security of tenure**: judges are not removed or punished for unwelcome decisions; removal is only for incapacity or serious misconduct, through a fair procedure.
+- **Secure pay and resources**: salaries and conditions set by law, and courts funded well enough to work.
+- **Fair appointments**: selection on integrity and ability, with safeguards against appointments for improper motives. Countries use judicial councils, parliamentary votes, executive appointment or mixtures of these.
+- **Immunity for judicial acts**: judges should not face personal civil suits for damages over what they do as judges.
+
+Independence also needs open hearings, published reasons, appeals, and a legal profession that can defend clients without fear.
+
+### Who else makes justice work
+
+Judges are only one part of the system. Police investigate, prosecutors decide whom to charge, lawyers defend, and officials carry out judgments. A court cannot do much about a crime that is never investigated or a ruling that is never enforced. A prosecution service controlled for political ends can harm opponents and protect friends even where judges are honest.
+
+Access matters as much as independence. Fees, distance, long delays, unfamiliar language and unequal treatment of women or minorities can keep people out of court altogether. Legal aid, clear procedures and published decisions narrow that gap. Some countries also use juries or lay judges, bringing ordinary citizens into decisions, and many disputes are settled by mediation or arbitration outside court.
+
+Courts control neither money nor force. Their rulings work because other institutions, and the public, expect them to be obeyed.
 
 ## Contested points
 
-- **Judicial activism vs. Judicial restraint**: a major controversy surrounds how judges interpret legal texts. Proponents of judicial restraint argue unelected judges must strictly defer to the plain text and the will of elected legislatures. Advocates of judicial activism (or the "living constitution" approach) argue courts must adapt broad constitutional principles to modern realities, protecting vulnerable minorities against majoritarian indifference.
-- **Accountability vs. Independence**: while judges must be independent of politics, complete lack of accountability risks creating an insular, self-serving judicial elite. Designing mechanisms that discipline corrupt or incompetent judges without compromising their decision-making freedom is a persistent institutional challenge.
-- **Politicization of judicial appointments**: in many nations, the process of selecting supreme court judges has become an intense partisan battleground, leading critics to question whether high courts operate as neutral legal arbiters or unelected political actors.
+- **How far should judges go?** Those who favour *judicial restraint* say unelected judges should defer to legislatures unless a law clearly breaks the constitution. Others say courts must protect rights actively, especially for minorities who cannot win elections. A related but separate debate is about interpretation: should a text be read as it was understood when written, or in the light of changing conditions? "Activism" is often used simply to mean a ruling the speaker dislikes.
+- **Independence and accountability.** Judges who answer to no one may protect their own interests or misconduct; discipline run by politicians can be used to punish rulings. Judicial councils are one answer, and arguments continue over who should sit on them.
+- **How should judges be chosen?** Appointment by politicians is democratic but can be partisan; self-selection by judges can produce a closed caste; election gives voters a say but forces judges to campaign.
 
 ## Examples
 
-- **United States**: the federal judiciary possesses strong constitutional independence; judges are nominated by the president and confirmed by the Senate for lifetime tenure during "good Behaviour," establishing profound institutional autonomy (*Marbury v. Madison*, 1803).
-- **South Africa**: the Constitutional Court, created in 1994, has delivered landmark judgments affirming socioeconomic rights, holding executive presidents accountable, and striking down discriminatory legislation.
-- **Iran**: the judiciary (قوه قضائیه) is established as an independent branch under Article 156 of the Constitution. However, the Head of the Judiciary is appointed directly for five-year terms by the Supreme Leader, rather than through legislative or peer selection. Revolutionary Courts (دادگاه‌های انقلاب) operate alongside public courts, handling national security, political offenses, and economic crimes under specialized procedures that international legal bodies have repeatedly scrutinized regarding fair trial guarantees.
+- **United States**: federal judges are nominated by the president, confirmed by the Senate and serve "during good Behaviour", in effect for life. This protects them after appointment, while appointments themselves, especially to the Supreme Court, are fiercely partisan.
+- **Mexico, 2025**: after a constitutional reform, voters elected about 880 federal judges, including the whole Supreme Court, on 1 June 2025, with turnout of about 13%. The government said the vote would make justice more democratic and less corrupt. Critics warned it would weaken independence and open courts to party and criminal influence; candidates seen as close to the ruling party won all the Supreme Court seats.
+- **South Africa**: the Constitutional Court required the government to have a reasonable programme for people without housing (*Grootboom*, 2000) and to widen access to a drug preventing mother-to-child HIV transmission (*Treatment Action Campaign*, 2002). In 2016 it ruled that President Jacob Zuma had breached the constitution by ignoring the Public Protector's findings on public spending at his private home.
+- **Iran**: Article 156 declares the judiciary independent, and Article 165 provides for open trials with exceptions. The head of the judiciary is appointed by the Supreme Leader for five years (Article 157). Revolutionary Courts try national security, political and drug cases, among others. Human rights organisations report that their judges have very broad discretion and that their standards differ greatly from those of ordinary courts, raising serious fair trial concerns.
 
 ## Sources
 
 - United Nations. *Basic Principles on the Independence of the Judiciary*. 1985. https://www.ohchr.org/en/instruments-mechanisms/instruments/basic-principles-independence-judiciary. Accessed 24 November 2026.
+- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). Articles 156–174. https://www.constituteproject.org/constitution/Iran_1989. Accessed 19 December 2026.
+- Al Jazeera. "Turnout low as Mexico votes in controversial judicial election." 2 June 2025. https://www.aljazeera.com/news/2025/6/2/turnout-low-as-mexico-votes-in-controversial-judicial-election. Accessed 19 December 2026.
+- "Mexican Supreme Court remake: Ruling-party loyalists dominate the new bench." Yahoo News. https://www.yahoo.com/news/mexican-supreme-court-remake-ruling-213826277.html. Accessed 19 December 2026.
+- "Economic Freedom Fighters v Speaker of the National Assembly." Wikipedia. https://en.wikipedia.org/wiki/Economic_Freedom_Fighters_v_Speaker_of_the_National_Assembly. Accessed 19 December 2026.
+- "Islamic Revolutionary Court." Wikipedia. https://en.wikipedia.org/wiki/Islamic_Revolutionary_Court. Accessed 19 December 2026.
 - Shapiro, Martin. *Courts: A Comparative and Political Analysis*. Chicago: University of Chicago Press, 1981.
-- Guarnieri, Carlo, and Patrizia Pederzoli. *The Power of Judges: A Comparative Study of Courts and Democracy*. Oxford: Oxford University Press, 2002.
-- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). Articles 156–174. https://www.constituteproject.org/constitution/Iran_1989. Accessed 8 December 2026.
-- Tamanaha, Brian Z. *On the Rule of Law: History, Politics, Theory*. Cambridge: Cambridge University Press, 2004.
 
 ## Further reading
 
-- Guarnieri, Carlo, and Patrizia Pederzoli. *The Power of Judges*. Oxford University Press, 2002 — comparative analysis of courts across democratic regimes.
+- Guarnieri, Carlo, and Patrizia Pederzoli. *The Power of Judges: A Comparative Study of Courts and Democracy*. Oxford University Press, 2002.
 - Shetreet, Shimon, and Sophie Turenne. *Judges on Trial: The Independence and Accountability of the English Judiciary*. 2nd ed. Cambridge University Press, 2013.
 - Previous page: [Parliaments and legislatures](parliaments-and-legislatures).

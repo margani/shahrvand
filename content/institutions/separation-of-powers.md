@@ -1,65 +1,79 @@
 ---
 title: Separation of powers
-description: The separation of powers divides government into distinct branches — typically legislative, executive, and judicial — so that no single body holds unchecked authority.
+description: The separation of powers divides government into distinct branches, typically legislative, executive and judicial, so that no single body holds unchecked authority.
 ---
 
 ## Definition
 
-The separation of powers divides government functions among distinct branches — typically the legislature (which enacts laws), the executive (which enforces laws), and the judiciary (which interprets laws and resolves disputes). The purpose is to prevent any single authority from accumulating unchecked [power](../foundations/power-and-authority). It operates alongside checks and balances: mechanisms enabling each branch to constrain the others.
+The separation of powers divides the work of government among distinct institutions: typically a *legislature* that makes laws, an *executive* that carries them out and runs the government, and a *judiciary* that applies the law in disputes. The aim is that no one person or body holds all three. It goes with *checks and balances*: tools that let each branch limit the others.
 
 ## Why it matters
 
-Concentrated power poses risks of arbitrary rule, corruption, and abuse. The separation of powers provides a structural safeguard for individual [rights](../rights/rights-and-rule-of-law) and [the rule of law](../rights/rights-and-rule-of-law). Dividing governmental responsibilities fosters accountability by ensuring that independent branches can scrutinize and challenge one another's actions.
+Whoever can write a rule, enforce it and judge complaints about it faces no real obstacle to abusing it. Dividing these powers protects [rights](../rights/rights-and-rule-of-law) and the [rule of law](../rights/rights-and-rule-of-law): an official can be questioned by parliament, taken to court or blocked by a law. The French thinker Montesquieu argued in 1748 that there can be no liberty where legislative and executive power are united in the same hands. James Madison, defending the US Constitution in 1788, added that paper lines are not enough: "ambition must be made to counteract ambition", meaning each branch needs the means and the motive to resist the others.
 
 ## How it works
 
 ### The three branches
 
-| Branch | Primary function | Typical institution |
+| Branch | Main job | Typical institution |
 |---|---|---|
-| **Legislature** | Enacts and amends laws, approves public budgets | Parliament, congress, national assembly |
-| **Executive** | Implements laws, directs administration, conducts diplomacy | President, prime minister, cabinet |
-| **Judiciary** | Adjudicates disputes, assesses constitutionality of state actions | Supreme court, constitutional tribunal |
+| **Legislature** | Makes and changes laws, approves budgets | Parliament, congress, national assembly |
+| **Executive** | Carries out laws, runs the administration and foreign policy | President or prime minister and cabinet |
+| **Judiciary** | Decides disputes and criminal cases, may review laws | Courts, supreme or constitutional court |
 
-### Institutional models
+### Different arrangements
 
-States structure the separation of powers in varying ways:
+- **Presidential systems** (United States, Brazil): president and legislature are elected separately, and neither normally depends on the other to stay in office.
+- **Parliamentary systems** (United Kingdom, Germany, India): the government comes from and depends on parliament, so executive and legislature are closely linked. The judiciary remains separate.
+- **Semi-presidential systems** (France): an elected president shares power with a prime minister who answers to parliament.
 
-- **Presidential systems** (e.g., the United States, Brazil): the president is elected independently of the legislature as head of state and government. Executive and legislature possess separate mandates and cannot dissolve each other through ordinary votes.
-- **Parliamentary systems** (e.g., the United Kingdom, Germany, India): the prime minister is chosen from and accountable to the legislature, subject to votes of no confidence. Executive and legislative functions are interlinked, while judicial independence is maintained.
-- **Semi-presidential systems** (e.g., France): an elected president shares executive authority with a prime minister dependent on parliamentary support.
-- **Hybrid systems**: Iran's system features an elected president and parliament, but the Supreme Leader holds ultimate constitutional authority above all branches, alongside oversight bodies like the Guardian Council.
+See [Presidential and parliamentary systems](presidential-and-parliamentary-systems).
 
 ### Checks and balances
 
-Dividing functions is reinforced by reciprocal checks:
+- A president may **veto** a bill; a large legislative majority may override it.
+- Courts may strike down laws or government acts that breach the [constitution](constitutions) (**judicial review**).
+- Parliament questions ministers, holds inquiries, controls money and in some systems confirms appointments.
+- Legislatures may remove top officials through **impeachment** for serious misconduct.
 
-- **Executive veto**: the executive may reject legislative bills, subject to legislative override.
-- **Judicial review**: courts may invalidate legislative or executive acts that breach the [constitution](constitutions).
-- **Legislative oversight**: legislative committees investigate administrative agencies, confirm appointments, and allocate funding.
-- **Impeachment**: legislatures may remove executives or judges for severe misconduct.
+### Beyond three branches
+
+Many states also give some independence to electoral commissions, audit offices, central banks or human rights bodies, so that the government of the day cannot control elections, accounts or investigations. Power can also be divided between levels of government ([federalism](federalism-and-unitary-states)). A free press and an active [civil society](../foundations/civil-society) add outside checks.
+
+### Independence in practice
+
+A constitution can name three branches and still leave one dominant. Useful tests are concrete. Can a court rule against the government and expect to be obeyed? Can parliament reject a budget or a minister without its members being punished? Who appoints, pays and dismisses judges, auditors and election officials? Can emergency decrees be reviewed and ended by someone other than whoever issued them?
+
+Much also depends on habits that are not written down: accepting an adverse ruling, giving the opposition time and information, and not using every legal power to its limit. Where these habits weaken, the same text can produce very different government.
+
+### A common confusion
+
+Separation of powers does not mean that the branches never touch. Executives draft most bills in many countries, legislatures confirm judges in some, and courts review both. The idea is not isolation but that no one can act alone and unanswered on matters that affect people's liberty.
 
 ## Contested points
 
-- **Efficiency vs. safeguards**: separation can cause institutional gridlock when branches disagree. Proponents argue gridlock prevents hasty, abusive policymaking, while critics argue it hinders decisive responses to crises.
-- **Fusion vs. separation**: parliamentary systems intentionally fuse executive and legislative roles to avoid paralysis. Scholars debate whether this increases efficiency or weakens legislative oversight over cabinets.
-- **Informal erosion**: formal separation can be weakened by strict party discipline, emergency powers, and partisan influence over judicial appointments.
+- **Gridlock or safeguard?** When branches are held by rivals, laws and budgets can stall. Defenders say this forces compromise and stops hasty or abusive policy; critics say it prevents elected governments from acting and blurs who is responsible.
+- **Separation or fusion?** Parliamentary systems deliberately link government and parliament. Supporters say this gives clear responsibility and allows a failing government to be removed quickly; critics warn that a disciplined majority may stop scrutinising its own cabinet.
+- **Who checks the checkers?** Strong courts and independent agencies limit elected majorities but are not directly chosen by voters. How much power they should have is a live argument in many democracies.
+- **Informal erosion.** Separation can survive on paper while party loyalty, emergency powers or the packing of courts and agencies with loyalists empty it in practice.
 
 ## Examples
 
-- **United States, 1787**: the U.S. Constitution established three distinct federal branches, influenced by Montesquieu's argument in *The Spirit of the Laws* (1748) that liberty cannot exist where legislative and executive powers unite.
-- **Iran**: the constitution establishes legislative, executive, and judicial branches, but places the Supreme Leader above all three with overriding authority. The Guardian Council vets legislation, creating an institutional distribution distinct from classical tripartite models.
-- **United Kingdom**: historically fused judicial and legislative powers in the House of Lords until the Constitutional Reform Act 2005 created an independent Supreme Court, which opened in 2009.
+- **United States**: the 1787 Constitution created three federal branches. Divided government is common: after the November 2026 midterm elections, Democrats won both houses of Congress while a Republican, Donald Trump, holds the presidency.
+- **South Korea, 2024–2025**: President Yoon Suk Yeol declared martial law on 3 December 2024. Within hours, 190 members of the National Assembly voted unanimously to lift it. The Assembly impeached him, and the Constitutional Court removed him in April 2025.
+- **United Kingdom**: the highest court used to sit within the House of Lords. The Constitutional Reform Act 2005 created a separate Supreme Court, which opened in 2009.
+- **Iran**: Article 57 of the constitution names legislative, executive and judicial powers as independent of each other, but places all three under the supervision of the Supreme Leader, who appoints the head of the judiciary. The Guardian Council reviews all laws passed by parliament. This differs from models in which no office stands above the three branches.
 
 ## Sources
 
-- Montesquieu, Charles de Secondat. *The Spirit of the Laws*. 1748. Translated by Thomas Nugent. Excerpts from books 6 and 11 in *The Founders' Constitution*, University of Chicago Press, https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html. Accessed 8 December 2026.
-- United States Constitution. 1788. National Archives. https://www.archives.gov/founding-docs/constitution. Accessed 8 December 2026.
-- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989. Accessed 8 December 2026.
+- Montesquieu, Charles de Secondat. *The Spirit of the Laws*. 1748. Translated by Thomas Nugent. Excerpts from books 6 and 11 in *The Founders' Constitution*, University of Chicago Press. https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html. Accessed 19 December 2026.
+- Madison, James. *The Federalist*, No. 51. 1788.
+- Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989. Accessed 19 December 2026.
 - Constitutional Reform Act 2005 (United Kingdom). https://www.legislation.gov.uk/ukpga/2005/4/contents. Accessed 8 December 2026.
-- Vile, M. J. C. *Constitutionalism and the Separation of Powers*. 2nd ed. Indianapolis: Liberty Fund, 1998.
+- "2024 South Korean martial law crisis." Wikipedia. https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis. Accessed 19 December 2026.
+- "2026 United States elections." Wikipedia. https://en.wikipedia.org/wiki/2026_United_States_elections. Accessed 19 December 2026.
 
 ## Further reading
 
-- Vile, M. J. C. *Constitutionalism and the Separation of Powers*. 2nd ed. Liberty Fund, 1998 — comprehensive history and analysis.
+- Vile, M. J. C. *Constitutionalism and the Separation of Powers*. 2nd ed. Liberty Fund, 1998. The history of the idea.
 - Previous page: [Elections and voting systems](elections-and-voting-systems). Next in this path: [Rights and the rule of law](../rights/rights-and-rule-of-law).

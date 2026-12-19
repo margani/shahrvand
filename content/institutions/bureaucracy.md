@@ -28,17 +28,27 @@ Sociologist Max Weber formulated the canonical "ideal type" of rational-legal bu
 
 Historically, states transitioned from the "spoils system" (patronage, where winning political parties awarded government jobs to campaign loyalists regardless of competence) to professional merit-based civil services. In the United States, the assassination of President James A. Garfield by a disappointed office-seeker in 1881 spurred the Pendleton Civil Service Act (1883), establishing competitive merit exams and civil service protections.
 
+### The officials people actually meet
+
+Most people do not deal with ministers or senior officials but with teachers, nurses, police officers, caseworkers and clerks. Michael Lipsky called them "street-level bureaucrats": they work under heavy caseloads with limited resources and must use judgement about whom to help, how quickly and how strictly (Lipsky, 1980). In practice, their choices are part of what a policy is. See [how laws and policies are made](how-laws-and-policies-are-made).
+
+### Who controls the bureaucracy?
+
+Elected governments direct the administration through appointments to the top posts, budgets and instructions. Legislatures hold hearings and write the laws officials must follow; [courts](judiciary-and-courts) can cancel unlawful decisions; auditors, ombudsmen (officials who investigate complaints), freedom-of-information laws and the press expose failures. Countries also differ in how many senior posts change hands after an election.
+
 ## Contested points
 
-- **Technical efficiency vs. Bureaucratic pathology**: while Weber extolled administrative rationality, critics point to common bureaucratic pathologies: rigid inflexibility, obsessive procedural delays ("red tape"), risk aversion, and institutional self-preservation where agencies prioritize expanding their own budgets over public welfare (Niskanen, 1971).
-- **The "Deep State" and bureaucratic discretion**: political scientists debate whether unelected civil servants exercise excessive unaccountable political power. In modern complex societies, statutes passed by legislatures are necessarily broad, delegating vast rulemaking authority to regulatory agencies. Critics argue this creates an unaccountable "administrative state" (sometimes polemically labeled the "deep state"), while defenders argue that specialized technocratic expertise is essential to manage complex modern realities like financial regulation and environmental protection.
-- **New Public Management (NPM)**: in the late 20th century, reform movements introduced private-sector practices (performance targets, contracting out services, market competition) into public administration. Critics contend that NPM undermines public service ethos, erodes equity, and encourages short-term cost-cutting over public trust.
+- **Rules or flexibility?** Weber stressed the efficiency of predictable rules, but he also worried about its grip on modern life; his image of an "iron cage", from another work, is often applied to it. Common complaints are delay ("red tape"), caution and agencies looking after themselves. William Niskanen argued that officials tend to seek ever larger budgets for their bureaus (Niskanen, 1971); others reply that officials' motives are more varied than that model assumes.
+- **Neutral experts or a "deep state"?** Laws are often general, leaving agencies wide power to write detailed regulations. Critics argue that unelected officials can then make major choices or slow down an elected government's programme. Defenders answer that expertise and job protection are what stop the state from becoming the private tool of whoever won the last election. "Deep state" is usually a polemical label, and a claim made with it needs specific evidence.
+- **Responsiveness or protection?** The argument became concrete in the United States in 2026. A rule issued in February and an executive order in June moved about 8,000 federal positions, mostly senior ones, into a category called "Schedule Policy/Career", with weaker protection against removal. The administration says officials who shape policy must be accountable to the elected president and that loyalty tests are not allowed; unions and other opponents say it opens the way to political purges. Lawsuits were still under way as of December 2026.
+- **Run it like a business?** From the 1980s, "New Public Management" brought in performance targets, outsourcing and competition (Hood, 1991). Supporters credit it with better value and attention to users; critics say it weakens public-service values, fragments responsibility and encourages gaming the targets.
 
 ## Examples
 
-- **Imperial China (Keju examination system)**: for over a millennium (605–1905 CE), the Chinese imperial state recruited civil servants through grueling competitive examinations testing Confucian classics, building what is often described as the world's first merit-based bureaucracy.
-- **United Kingdom (Northcote-Trevelyan Reforms, 1854)**: the 1854 report recommended recruitment by competitive examination and promotion on merit; its proposals, adopted gradually, shaped a permanent, politically neutral British Civil Service serving successive Conservative and Labour governments with equal loyalty.
-- **Iran**: modern central administration was greatly expanded and consolidated in the 1920s and 1930s under Reza Shah, including ministries and a uniform state court system; some institutions are older, such as the civil registry (*Sabt-e Ahval*), whose department was created in Tehran in 1918. Following the 1979 Revolution, the civil service expanded dramatically, incorporating ideological vetting (*Gozinesh*) to evaluate political and religious loyalty alongside technical qualifications, while parallel revolutionary foundations (*bonyads*) took control of vast swaths of national assets alongside the formal state ministries.
+- **Imperial China (*keju* examinations)**: for about thirteen centuries (605 to 1905) competitive examinations, later centred on Confucian texts, selected many officials. It is often described as the world's first large merit-based bureaucracy, though wealthy families had far better chances of preparing sons for it, and women were excluded.
+- **United Kingdom**: the Northcote–Trevelyan report of 1854 recommended recruitment by competitive examination and promotion on merit. Its proposals, adopted gradually, shaped a permanent civil service expected to serve governments of different parties impartially.
+- **Singapore**: the public service is known for competitive recruitment and high pay for senior officials. Supporters see this as the basis of effective, clean government; critics note that one party has governed since 1959, which makes the line between state and party harder to draw.
+- **Iran**: central administration was greatly expanded in the 1920s and 1930s under Reza Shah, including new ministries and a uniform state court system. Some institutions are older, such as the civil registry (*Sabt-e Ahval*), whose department was created in Tehran in 1918. After the 1979 Revolution, ideological screening (*gozinesh*) became part of public employment, testing political and religious loyalty alongside qualifications, and revolutionary foundations (*bonyads*) came to hold large assets outside the ordinary ministries.
 
 ## Sources
 
@@ -48,6 +58,9 @@ Historically, states transitioned from the "spoils system" (patronage, where win
 - Hood, Christopher. "A Public Management for All Seasons?" *Public Administration* 69, no. 1 (1991): 3–19.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 - "Census i. In Iran." *Encyclopaedia Iranica*. https://www.iranicaonline.org/?p=7486. Accessed 8 December 2026.
+- Lipsky, Michael. *Street-Level Bureaucracy: Dilemmas of the Individual in Public Services*. New York: Russell Sage Foundation, 1980.
+- Congressional Research Service. "Schedule Policy/Career: 2026 Final Rule, Legal Challenges, and Issues for Lawmakers." LSB11412. https://www.congress.gov/crs-product/LSB11412. Accessed 19 December 2026.
+- "Schedule F appointment." *Wikipedia*. https://en.wikipedia.org/wiki/Schedule_F_appointment. Accessed 19 December 2026.
 
 ## Further reading
 

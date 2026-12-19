@@ -9,7 +9,7 @@ Climate politics is the struggle over what to do about climate change: how quick
 The physical science and the politics are different questions. The Intergovernmental Panel on Climate Change (IPCC), which assesses published research for governments, concluded in 2023 that human activities, mainly through greenhouse gas emissions, have unequivocally caused global warming. What to do about it is a political choice involving values and interests.
 
 ## Why it matters
-The World Meteorological Organization (WMO) found that 2025 was about 1.43 °C (±0.13 °C) warmer than the 1850–1900 average, and that the years 2015 to 2025 were the eleven warmest on record. Decisions about energy, transport, farming and land affect jobs, prices and public budgets now, and living conditions for people not yet born.
+The World Meteorological Organization (WMO) found that 2025 was about 1.44 °C (±0.13 °C) warmer than the 1850–1900 average, and that the years 2015 to 2025 were the eleven warmest on record. Decisions about energy, transport, farming and land affect jobs, prices and public budgets now, and living conditions for people not yet born.
 
 Climate change is also hard to govern. Emissions from any one country affect all others, the worst effects often fall on people who emitted little, and costs may come years before benefits. That makes it a test of whether states can cooperate without a world government. See [international relations](international-relations).
 
@@ -37,7 +37,7 @@ Each tool has winners and losers. Fuel taxes can weigh more heavily on poorer an
 - **How fast?** Those who favour rapid cuts argue that delay raises damage and future costs. Others argue that moving too fast raises energy prices, harms industry or keeps poor countries from developing, and that voters will reverse policies they find unfair.
 - **Which tools?** Market supporters prefer carbon prices; others favour state investment and industrial policy. Supporters of nuclear power and of carbon capture see them as necessary; critics say they are too expensive or too slow, or serve to prolong fossil fuel use.
 - **Growth.** Advocates of "green growth" expect economies to keep growing while emissions fall. Advocates of "degrowth" doubt this can happen fast enough in rich countries. See [political environmentalism](../foundations/environmentalism).
-- **Whether international agreements work.** Supporters note that renewables have expanded much faster than expected since Paris. Critics note that the pledges still fall well short of the agreed goals.
+- **Whether international agreements work.** Supporters note that the Paris system gets states to publish plans and revisit them in public. Critics note that the pledges still fall well short of the agreed goals.
 
 ## Examples
 **The gap.** The UN Environment Programme's *Emissions Gap Report 2026*, published on 21 October 2026, projected warming of up to 2.8 °C this century under current policies, 2.6 °C if all national pledges are met, and 2.1 °C if net-zero targets are also met. ("Net zero" means that remaining emissions are balanced by removals.) The report concluded that going above 1.5 °C can no longer be avoided, and that the best remaining path peaks at 1.7–1.8 °C before coming back down.
@@ -49,7 +49,7 @@ Each tool has winners and losers. Fuel taxes can weigh more heavily on poorer an
 **Iran** signed the Paris Agreement but, as of December 2026, has not ratified it; Libya and Yemen are also outside it.
 
 ## Sources
-- World Meteorological Organization. *State of the Global Climate 2025*. 2026. https://wmo.int/publication-series/state-of-global-climate/state-of-global-climate-2025 (Accessed 19 December 2026).
+- World Meteorological Organization. "WMO confirms 2025 was one of warmest years on record." 14 January 2026. https://wmo.int/news/media-centre/wmo-confirms-2025-was-one-of-warmest-years-record (Accessed 19 December 2026).
 - Wikipedia. "IPCC Sixth Assessment Report." https://en.wikipedia.org/wiki/IPCC_Sixth_Assessment_Report (Accessed 19 December 2026).
 - PBL Netherlands Environmental Assessment Agency. *UNEP Emissions Gap Report 2026*. https://www.pbl.nl/en/publications/unep-emissions-gap-report-2026 (Accessed 19 December 2026).
 - UN News. "COP31 ends without climate pact as UN chief warns there is 'no ambiguity in the science'." November 2026. https://news.un.org/en/story/2026/11/1168855 (Accessed 19 December 2026).

@@ -1,56 +1,72 @@
 ---
 title: Conservatism
-description: Conservatism is a political philosophy prioritizing social order, established institutions, tradition, and cautious, pragmatic reform.
+description: Conservatism is a political tradition that values inherited institutions, social order and gradual reform over sweeping redesign.
 ---
 
 ## Definition
 
-Conservatism is a political philosophy that emphasizes the preservation of established traditions, social order, and time-tested institutions such as the family, community associations, constitutional conventions, and property rights. Emerging in opposition to the radical upheavals of the French Revolution, conservatism views human society not as an abstract machine that can be engineered from scratch, but as an organic, fragile partnership between generations. Conservatives advocate prudent, incremental reform over revolutionary rupture.
+**Conservatism** is a political tradition that values inherited institutions, such as the family, religious and local communities, law and custom, and is wary of attempts to redesign society from first principles. It does not mean opposing all change. Conservatives usually prefer change that is gradual, tested and continuous with what people already know.
+
+What is being conserved differs by country, so conservatives in different places can want very different things.
 
 ## Why it matters
 
-Conservatism has been one of the primary governing philosophies across democratic nations, shaping market policies, legal doctrines, judicial restraint, and civic institutions. Understanding conservative thought is crucial for comprehending debates over constitutional stability, national defense, criminal justice, fiscal prudence, and cultural continuity.
+Conservative parties and ideas have governed in many countries, and conservative arguments appear well beyond those parties: in debates about constitutional change, family policy, national identity, religion in public life, crime, public debt and the pace of technological change. To understand these debates you need to see the reasons, not only the positions.
 
 ## How it works
 
-### Core conservative principles
+### Recurring ideas
 
-The conservative intellectual tradition is structured around several central themes (Burke, 1790; Oakeshott, 1962):
+- **Inherited wisdom**: long-standing practices may contain lessons that no single person or generation can fully explain (Burke, 1790).
+- **Limits of human reason and virtue**: people are imperfect and knowledge is partial, so grand plans can fail badly. Law, custom and moral communities help restrain harm.
+- **Society as a partnership across generations**: Edmund Burke described it as joining the living, the dead and those not yet born.
+- **Order and authority**: stable institutions are a condition for liberty, not only a limit on it.
+- **Practice over blueprint**: Michael Oakeshott argued that politics is a skill learned by doing, and criticised "rationalism" that treats it as engineering (Oakeshott, 1962).
 
-- **Tradition and accumulated wisdom**: respect for practices, laws, and customs that have evolved over centuries, reflecting the collective wisdom of past generations rather than the untested theories of intellectuals.
-- **Human imperfection**: the view that human nature is inherently flawed, driven by passion as well as reason. Consequently, external institutions (laws, religion, social morals) are necessary to restrain disorder and crime.
-- **Organic society**: society is seen not as a loose collection of atomized individuals bound merely by commercial contracts, but as a living organism with interdependent parts, duties, and reciprocal bonds.
-- **Hierarchy and authority**: acceptance that natural differences in talent and leadership produce social hierarchy, which functions constructively when accompanied by civic responsibility (*noblesse oblige*).
-- **Pragmatism over dogma**: suspicion of rigid ideological blueprints, preferring practical experience, precedent, and careful observation (Oakeshott, 1962).
+Burke wrote that "a state without the means of some change is without the means of its conservation."
 
-### Major streams of conservatism
+### Different strands
 
-- **Traditional (One Nation) conservatism**: associated with British statesman Edmund Burke and 19th-century Prime Minister Benjamin Disraeli. It stresses social cohesion, aristocratic responsibility toward the working poor, and state intervention to maintain national unity.
-- **Neoconservatism**: developed in the late 20th century, emphasizing an assertive foreign policy, democratic promotion abroad, and cultural traditionalism at home.
-- **Fiscal (libertarian) conservatism**: emphasizes free markets, deregulation, low public debt, and minimal government intervention in the economy, closely converging with classical liberalism.
+- **Traditional conservatism** stresses custom, religion, community and duty. In Britain, **One Nation** conservatism, linked to Benjamin Disraeli, added that the better-off have responsibilities to the poor and that reform can keep a nation together.
+- **Christian democracy**, strong in continental Europe and parts of Latin America, combines many conservative social ideas with a social market economy. It is often treated as a tradition of its own.
+- **Free-market conservatism** stresses low taxes, deregulation and individual enterprise, and borrows much from classical [liberalism](liberalism).
+- **Neoconservatism**, mainly American from the late twentieth century, combined cultural conservatism with an assertive foreign policy and, for some, promotion of democracy abroad.
+- **National conservatism** emphasises national sovereignty, borders and cultural identity and is more sceptical of global markets and international bodies. It overlaps in places with [populism](populism).
 
 ## Contested points
 
-- **Preservation vs. social justice**: critics argue that conservative defense of "tradition" often serves to justify inherited inequalities, institutional racism, and outdated social privileges. Conservatives reply that dismantling imperfect institutions without proven alternatives leads to chaos and tyranny, as demonstrated by radical revolutions.
-- **Resistance to change**: while critics characterize conservatism as mere reactionary nostalgia, defenders (such as Burke) emphasize that "a state without the means of some change is without the means of its conservation." The conservative goal is not immobility, but reform that preserves institutional stability.
-- **Individualism vs. social order**: a major internal fissure exists between free-market conservatives who champion deregulation and individual enterprise, and cultural traditionalists who worry that uninhibited consumer capitalism destroys local communities, families, and moral traditions.
+- **Which traditions?** Critics say appeals to tradition have been used to defend slavery, the exclusion of women, caste or privilege. Conservatives reply that reform can be drawn from within traditions, and that tearing down institutions without tested replacements risks chaos or tyranny.
+- **Markets against community**: free markets can disrupt the families, towns and customs that cultural conservatives want to protect. This tension runs through many conservative parties.
+- **Conservative or reactionary?** A **reactionary** wants to return to a lost order, sometimes by radical means. Conservatives in Burke's sense distinguish themselves from that, though the line is argued over.
+- **Is it a set of ideas at all?** Samuel Huntington argued that conservatism is mainly a "positional" response: the defence of existing institutions whenever they are under serious challenge, whatever they are (Huntington, 1957). Writers such as Russell Kirk and Roger Scruton insisted it has a lasting substance.
+- **Conservatism and democracy**: some conservatives were long suspicious of mass suffrage; many later became central parties of democratic government. Daniel Ziblatt argues that how organised conservative parties were mattered for whether democracy became stable in Europe (Ziblatt, 2017).
 
 ## Examples
 
-- **Edmund Burke's critique of the French Revolution (1790)**: Burke predicted that tearing down France's monarchy, church, and legal traditions based on abstract universal rights would culminate in terror and military dictatorship, establishing the foundational text of modern conservative theory.
-- **United States Constitution (1787)**: the institutional design of the U.S. Constitution — with its staggered Senate terms, presidential veto, and supermajority amendment hurdles — reflects conservative skepticism of direct popular passions, creating mechanisms for deliberation and gradual change.
-- **Iran**: conservative thought in modern Iran has historically manifested in the defense of Islamic jurisprudence (Sharia) and religious institutions against secular Westernization, from Sheikh Fazlollah Nouri's opposition to secular constitutionalists in 1907 to contemporary Principlist (*Osul-gara*) political factions advocating religious tradition, anti-imperialism, and clerical leadership.
+- **Burke and the French Revolution (1790)**: Burke warned that sweeping away inherited institutions in the name of abstract rights would lead to violence and rule by force. Critics such as Thomas Paine replied that each generation has the right to govern itself.
+- **Britain**: the Conservative Party has at different times accepted reforms it had earlier resisted, such as the National Health Service.
+- **Germany**: Christian Democrats under Konrad Adenauer and later chancellors combined market economics, social insurance and European integration.
+- **Japan**: the conservative Liberal Democratic Party, formed in 1955, has governed for most of the time since, combining business interests, rural support and cultural continuity.
+- **Iran**: religious conservatism has defended Islamic law and institutions against secular Westernisation. Sheikh Fazlollah Nouri opposed the secular direction of the Constitutional Revolution and argued for a constitution bound by sharia. Today's Principlist camp defends religious and revolutionary principles; since it upholds a post-revolutionary order, it is not conservative in exactly Burke's sense.
+
+### Reading the word in the news
+
+News reports use "conservative" for very different people: a defender of an old constitution, a supporter of low taxes, a religious traditionalist, or, in some countries, an official who resists any change to the ruling system. What they share may be only a wish to keep something. So the first question is: conserve what?
+
+The second is how change is being proposed. A conservative in Burke's sense can accept reform that is gradual, tested and continuous with existing institutions, while opposing a sudden break. A movement that wants to tear down courts or cancel inconvenient election results may call itself conservative, but readers can fairly ask what it is conserving. Also separate the tradition from any one party. A party with "Conservative" in its name may adopt radical economic plans, and a party without that word may govern very cautiously. Judge the proposals, and report the label as the group's own name or as someone's description.
 
 ## Sources
 
 - Burke, Edmund. *Reflections on the Revolution in France*. 1790. Edited by J. C. D. Clark. Stanford: Stanford University Press, 2001.
 - Oakeshott, Michael. *Rationalism in Politics and Other Essays*. London: Methuen, 1962.
+- Huntington, Samuel P. "Conservatism as an Ideology." *American Political Science Review* 51, no. 2 (1957): 454–473.
 - Scruton, Roger. *The Meaning of Conservatism*. 3rd ed. London: Palgrave Macmillan, 2001.
 - Kirk, Russell. *The Conservative Mind: From Burke to Santayana*. Chicago: Henry Regnery, 1953.
+- Ziblatt, Daniel. *Conservative Parties and the Birth of Democracy*. Cambridge: Cambridge University Press, 2017.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 
 ## Further reading
 
-- Scruton, Roger. *How to Be a Conservative*. Bloomsbury, 2014 — a modern, eloquent exposition of conservative philosophy.
-- Oakeshott, Michael. "On Being Conservative" in *Rationalism in Politics*. Methuen, 1962.
-- Related topics: [Liberalism](liberalism), [Political ideologies](political-ideologies).
+- Scruton, Roger. *How to Be a Conservative*. Bloomsbury, 2014: a modern case by a conservative philosopher.
+- Oakeshott, Michael. "On Being Conservative", in *Rationalism in Politics*. Methuen, 1962.
+- Related topics: [Liberalism](liberalism), [Left and right](left-and-right), [Religion and politics](religion-and-politics).

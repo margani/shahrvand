@@ -34,10 +34,10 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] foundations/left-and-right: Left and right / چپ و راست
 - [x] foundations/political-culture: Political culture / فرهنگ سیاسی
 - [x] foundations/political-theory-classics: Classic political thinkers / متفکران کلاسیک سیاست
-- [ ] foundations/freedom-and-liberty: Freedom and liberty / آزادی
-- [ ] foundations/justice-and-equality: Justice and equality / عدالت و برابری
-- [ ] foundations/sovereignty: Sovereignty / حاکمیت
-- [ ] foundations/political-participation: Political participation / مشارکت سیاسی
+- [x] foundations/freedom-and-liberty: Freedom and liberty / آزادی
+- [x] foundations/justice-and-equality: Justice and equality / عدالت و برابری
+- [x] foundations/sovereignty: Sovereignty / حاکمیت
+- [x] foundations/political-participation: Political participation / مشارکت سیاسی
 
 ## institutions
 
@@ -58,9 +58,9 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] institutions/referendums-and-direct-democracy: Referendums and direct democracy / همه‌پرسی و دموکراسی مستقیم
 - [x] institutions/public-budget-and-taxes: Public budgets and taxes / بودجهٔ عمومی و مالیات
 - [x] institutions/corruption-and-accountability: Corruption and accountability / فساد و پاسخ‌گویی
-- [ ] institutions/monarchies-and-republics: Monarchies and republics / پادشاهی و جمهوری
-- [ ] institutions/how-laws-and-policies-are-made: How laws and policies are made / قانون و سیاست عمومی چگونه ساخته می‌شوند
-- [ ] institutions/election-integrity: Election integrity / سلامت انتخابات
+- [x] institutions/monarchies-and-republics: Monarchies and republics / پادشاهی و جمهوری
+- [x] institutions/how-laws-and-policies-are-made: How laws and policies are made / قانون و سیاست عمومی چگونه ساخته می‌شوند
+- [x] institutions/election-integrity: Election integrity / سلامت انتخابات
 
 ## rights
 
@@ -74,10 +74,10 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] rights/privacy-and-surveillance: Privacy and surveillance / حریم خصوصی و نظارت
 - [x] rights/labour-rights-and-unions: Labour rights and trade unions / حقوق کار و اتحادیه‌های کارگری
 - [x] rights/asylum-migration-and-refugees: Migration, asylum and refugees / مهاجرت، پناهندگی و آوارگان
-- [ ] rights/freedom-of-religion-and-belief: Freedom of religion and belief / آزادی دین و عقیده
-- [ ] rights/fair-trial-and-due-process: Fair trial and due process / دادرسی عادلانه
-- [ ] rights/economic-and-social-rights: Economic and social rights / حقوق اقتصادی و اجتماعی
-- [ ] rights/transitional-justice: Transitional justice / عدالت انتقالی
+- [x] rights/freedom-of-religion-and-belief: Freedom of religion and belief / آزادی دین و عقیده
+- [x] rights/fair-trial-and-due-process: Fair trial and due process / دادرسی عادلانه
+- [x] rights/economic-and-social-rights: Economic and social rights / حقوق اقتصادی و اجتماعی
+- [x] rights/transitional-justice: Transitional justice / عدالت انتقالی
 
 ## media
 
@@ -92,9 +92,9 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] media/social-media-and-politics: Social media and politics / شبکه‌های اجتماعی و سیاست
 - [x] media/press-freedom: Press freedom and censorship / آزادی مطبوعات و سانسور
 - [x] media/reading-a-political-speech: Reading a political speech / خواندن یک سخنرانی سیاسی
-- [ ] media/how-we-judge-political-claims: How our minds judge political claims / ذهن ما ادعاهای سیاسی را چگونه می‌سنجد
-- [ ] media/conspiracy-theories: Conspiracy theories / نظریه‌های توطئه
-- [ ] media/ai-and-synthetic-media: AI and synthetic media / هوش مصنوعی و رسانهٔ ساختگی
+- [x] media/how-we-judge-political-claims: How our minds judge political claims / ذهن ما ادعاهای سیاسی را چگونه می‌سنجد
+- [x] media/conspiracy-theories: Conspiracy theories / نظریه‌های توطئه
+- [x] media/ai-and-synthetic-media: AI and synthetic media / هوش مصنوعی و رسانهٔ ساختگی
 
 ## economy
 
@@ -106,8 +106,8 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] economy/globalisation-and-trade: Globalisation and trade / جهانی‌شدن و تجارت
 - [x] economy/sanctions: Sanctions / تحریم‌ها
 - [x] economy/resource-curse-and-rentier-states: Resource curse and rentier states / نفرین منابع و دولت رانتیر
-- [ ] economy/money-and-central-banks: Money and central banks / پول و بانک مرکزی
-- [ ] economy/development-and-poverty: Development and poverty / توسعه و فقر
+- [x] economy/money-and-central-banks: Money and central banks / پول و بانک مرکزی
+- [x] economy/development-and-poverty: Development and poverty / توسعه و فقر
 
 ## world
 
@@ -119,10 +119,10 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] world/democratisation-and-revolution: Democratisation, revolution and regime change / دموکراتیزاسیون، انقلاب و تغییر رژیم
 - [x] world/colonialism-and-decolonisation: Colonialism and decolonisation / استعمار و استعمارزدایی
 - [x] world/international-law-and-courts: International law and courts / حقوق بین‌الملل و دادگاه‌های جهانی
-- [ ] world/climate-politics: Climate politics / سیاست اقلیم
-- [ ] world/genocide-and-atrocity-crimes: Genocide and atrocity crimes / نسل‌کشی و جنایت‌های فجیع
-- [ ] world/nuclear-weapons-and-arms-control: Nuclear weapons and arms control / سلاح هسته‌ای و کنترل تسلیحات
-- [ ] world/terrorism-and-political-violence: Terrorism and political violence / تروریسم و خشونت سیاسی
+- [x] world/climate-politics: Climate politics / سیاست اقلیم
+- [x] world/genocide-and-atrocity-crimes: Genocide and atrocity crimes / نسل‌کشی و جنایت‌های فجیع
+- [x] world/nuclear-weapons-and-arms-control: Nuclear weapons and arms control / سلاح هسته‌ای و کنترل تسلیحات
+- [x] world/terrorism-and-political-violence: Terrorism and political violence / تروریسم و خشونت سیاسی
 
 ## history
 
@@ -131,6 +131,6 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] history/twentieth-century-politics: Politics in the twentieth century / سیاست در قرن بیستم
 - [x] history/constitutional-movements-in-iran: Constitutional movements in Iran / جنبش‌های مشروطه‌خواهی در ایران
 - [x] history/modern-iran-political-system: Iran's political system today / نظام سیاسی ایران امروز
-- [ ] history/history-of-human-rights: The history of human rights / تاریخ حقوق بشر
-- [ ] history/womens-suffrage: The struggle for women's suffrage / مبارزه برای حق رأی زنان
-- [ ] history/cold-war: The Cold War / جنگ سرد
+- [x] history/history-of-human-rights: The history of human rights / تاریخ حقوق بشر
+- [x] history/womens-suffrage: The struggle for women's suffrage / مبارزه برای حق رأی زنان
+- [x] history/cold-war: The Cold War / جنگ سرد

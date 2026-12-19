@@ -5,6 +5,12 @@ description: The version of the documents you are reading and what changed in ea
 
 The box above shows which version of the documents this page was built from. Below, each change links to the pull request that made it.
 
+## 19 December 2026
+
+- 23 new topics with Persian twins, among them freedom, justice, sovereignty, election integrity, fair trial, freedom of religion, conspiracy theories, AI and synthetic media, money and central banks, climate politics, nuclear weapons and the Cold War.
+- The earlier topics were revised: claims checked and updated, more depth, and the English and Persian pages brought closer together.
+- Four new learning paths: rights and freedoms, how states are governed, money and power, and world politics, with new stations in the earlier paths.
+
 ## 13 December 2026
 
 - Two new learning paths: "Reading political news critically" (11 stations) and "Ideas and ideologies" (14 stations). The home page lists them under "More paths", and a topic shows its place in every path it belongs to. ([#33](https://github.com/margani/shahrvand/pull/33))

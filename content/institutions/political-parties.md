@@ -1,56 +1,70 @@
 ---
 title: Political parties
-description: Political parties are organised groups of citizens that seek to influence or control government policy by nominating candidates and winning public office.
+description: Political parties are organisations that seek to win or share public power by putting forward candidates and programmes.
 ---
 
 ## Definition
 
-A political party is an organised group of people who share broadly similar political principles, policy goals, or group interests, and who seek to gain or retain governmental power, primarily through [elections](elections-and-voting-systems). Unlike single-issue lobby groups or interest groups, parties seek formal public office and address a wide spectrum of public policy. They serve as the primary bridge linking individual citizens and civil society to state institutions.
+A political party is an organisation of people with broadly shared ideas or interests that seeks to win or share governmental power, above all through [elections](elections-and-voting-systems). This sets it apart from an [interest group](interest-groups-and-lobbying), which tries to influence those in office without normally seeking to govern itself. Where elections are not free, some parties exist mainly to run a state, and others operate banned or in exile.
 
 ## Why it matters
 
-Parties provide the structure through which modern representative government operates. They translate diverse public desires into coherent legislative agendas, present voters with clear policy alternatives, and groom future leaders. Where functioning parties are absent or suppressed, politics frequently becomes driven by opaque factions, personal patronage, or military force, making institutional accountability significantly harder for citizens to enforce.
+Parties turn millions of separate wishes into a few programmes that voters can compare. They recruit and test leaders, organise majorities in parliament and give the losers an organised way to oppose and return. Without them, politics often runs on personalities, patronage networks or force, and it is harder to know whom to hold responsible.
 
 ## How it works
 
-### Core functions of political parties
+### What parties do
 
-Political scientists identify several central functions performed by parties:
+- **Choose candidates and leaders.**
+- **Combine interests** of workers, business owners, farmers, regions or religious groups into one programme (political scientists call this *interest aggregation*).
+- **Mobilise voters** and give them shortcuts for understanding choices.
+- **Make policy** and write manifestos.
+- **Govern or oppose.** In a parliamentary system the winning party or coalition forms the government, while the others scrutinise it and offer an alternative.
 
-- **Candidate recruitment and leadership selection**: identifying, training, and running individuals for legislative and executive posts.
-- **Interest aggregation**: gathering varied demands from disparate groups — workers, business owners, farmers, regional communities — into coherent political platforms.
-- **Voter mobilization**: organizing campaigns, rallies, and civic education to encourage citizen turnout on election day.
-- **Formulating policy**: debating policy priorities, drafting legislative programs, and presenting governing manifestos.
-- **Organizing government and opposition**: in parliamentary systems, the majority party forms the government while minority parties form a loyal opposition that scrutinizes executive action (see [Separation of powers](separation-of-powers)).
+### Inside a party
 
-### Internal organization and finance
+Parties have members, local branches, leaders, rules and congresses. They differ in how much say members have. Some leaders are chosen by a small group, others by members; in the United States, voters pick most candidates in *primary elections*. A party that competes democratically may still be run from the top.
 
-Parties require formal structures to function: national committees, local branches, internal leadership elections, and conventions. Funding models vary substantially:
-- **Public financing**: states provide subsidies based on past electoral results to reduce corruption and dependence on wealthy donors (e.g., Germany, France).
-- **Private financing**: reliance on membership dues, private individual contributions, or corporate donations, which often raises questions about undue influence in politics.
+### Money
+
+Campaigns and organisations cost money. **Public funding**, often tied to votes received (as in Germany), can reduce dependence on donors, but may favour established parties. **Private funding** through fees and donations keeps parties close to supporters but can give wealthy donors unequal influence. Many countries combine both with limits and disclosure rules. See [Corruption and accountability](corruption-and-accountability).
+
+### Why people join, and how to judge a party
+
+People join parties for ideas, for loyalty to a community, to change a local issue, to build a career, or because family and friends did. In some places membership also brings jobs or favours, which is called *patronage* or *clientelism*: support is traded for personal benefits instead of public policy.
+
+To judge a party, look beyond its name. Words such as "democratic", "people's" or "liberal" say little. Useful questions are: What does it propose, and how would it pay for it? How are its leader and candidates chosen? Who funds it? Does it accept election defeat and reject violence? Does its record in office match its promises?
+
+### Parties and movements
+
+A social movement presses for a cause; a party puts up candidates and takes responsibility for governing. The line moves: labour, green and nationalist movements in various countries have founded parties, and some parties have grown out of armed groups after peace agreements.
 
 ## Contested points
 
-- **Do parties divide or unite society?** Early constitutional thinkers, such as George Washington in his 1796 Farewell Address, viewed parties (or "factions") as divisive mechanisms that sow discord and undermine national unity. In contrast, modern political theorists argue that partisan organization is inevitable in a free society, providing peaceful, institutional channels to negotiate conflict.
-- **The decline of party loyalty**: in many established democracies, party membership and voter identification with traditional parties have fallen over recent decades (Dalton and Wattenberg, 2000). Some see this as an erosion of democratic cohesion, while others view it as a sign of more independent, critical citizens.
-- **State regulation vs. freedom of association**: international law, including Article 22 of the International Covenant on Civil and Political Rights (ICCPR, 1966), protects the freedom of association. While states often regulate campaign spending or party registration, critics argue that excessive registration hurdles or party bans are frequently abused by incumbents to eliminate opposition.
+- **Do parties divide or unite?** George Washington warned in his 1796 Farewell Address against the "spirit of party". Many later thinkers answer that organised disagreement is natural in a free society and parties give it a peaceful channel.
+- **May a democracy ban a party?** Article 22 of the International Covenant on Civil and Political Rights protects freedom of association and allows only restrictions that are lawful and necessary. Supporters of "defensive democracy" say a party working to destroy democracy may be banned by a court. Opponents say bans deny voters a choice, can push supporters underground and are often misused by those in power. Germany's Constitutional Court refused to ban the small far-right NPD in 2017, finding it had anti-constitutional aims but no realistic chance of achieving them. On 18 December 2026 the Bundesrat, the chamber of the states, voted to set up a working group to examine whether to seek a ban of the much larger AfD. No case has been filed; the AfD calls the move an attack on democracy.
+- **Are parties declining?** In many long-standing democracies, membership and loyalty to traditional parties have fallen (Dalton and Wattenberg, 2000). Some see weakened democratic links, others more independent voters; new parties and movements have also taken their place.
 
 ## Examples
 
-- **United Kingdom**: the Conservative Party (origins in the 17th-century Tories) and the Labour Party (founded in 1900 by trade unions and socialists) represent the traditional evolution of parliamentary parties structuring executive governance.
-- **Iran, 1941–1953**: following the abdication of Reza Shah, Iran experienced an active period of competitive party politics, featuring parties such as the Tudeh Party (left-wing), the Iran Party, and the National Front coalition led by Mohammad Mossadegh, until the 1953 coup d'état curtailed open party activity.
-- **Iran, post-1979**: the Islamic Republic initially saw party competition (such as the Islamic Republican Party, 1979–1987), but subsequently shifted to informal, fluid political factions (Principlists and Reformists) rather than durable, institutionalized political parties.
+- **United Kingdom**: the Conservative Party, with roots in the 17th-century Tories, and the Labour Party, founded in 1900 by trade unions and socialist groups, show parties growing from parliamentary factions and from social movements.
+- **Thailand**: the reformist Move Forward Party won the most seats (151 of 500) in 2023 but could not form a government. In August 2024 the Constitutional Court dissolved it over its proposal to change the law against insulting the monarchy and banned its leaders from politics for ten years. Its successor, the People's Party, came second in the February 2026 election.
+- **Iran, 1941–1953**: after Reza Shah's abdication, parties such as the Tudeh (left), the Iran Party and the coalition called the National Front, led by Mohammad Mossadegh, competed openly until the 1953 coup curtailed this.
+- **Iran after 1979**: several parties competed at first; the dominant Islamic Republican Party was dissolved in 1987. Parties are registered today, but politics is often organised around looser camps, mainly "principlists" and reformists, within limits set by the system.
 
 ## Sources
 
-- Washington, George. *Farewell Address*. 1796. Available at the Avalon Project, Yale Law School, https://avalon.law.yale.edu/18th_century/washing.asp. Accessed 8 December 2026.
-- Dalton, Russell J., and Martin P. Wattenberg, eds. *Parties without Partisans: Political Change in Advanced Industrial Democracies*. Oxford: Oxford University Press, 2000.
+- Washington, George. *Farewell Address*. 1796. Avalon Project, Yale Law School. https://avalon.law.yale.edu/18th_century/washing.asp. Accessed 8 December 2026.
 - United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
-- Ware, Alan. *Political Parties and Party Systems*. Oxford: Oxford University Press, 1996.
-- Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
+- Euronews. "Protests across Germany call for constitutional review of AfD." 12 December 2026. https://www.euronews.com/2026/12/12/protests-across-germany-call-for-constitutional-review-of-afd. Accessed 19 December 2026.
+- "German states back legal review that could lead to AfD ban." Social News XYZ, 19 December 2026. https://www.socialnews.xyz/2026/12/19/german-states-back-legal-review-that-could-lead-to-afd-ban/. Accessed 19 December 2026.
+- "Move Forward Party." Wikipedia. https://en.wikipedia.org/wiki/Move_Forward_Party. Accessed 19 December 2026.
+- "2026 Thai general election." Wikipedia. https://en.wikipedia.org/wiki/2026_Thai_general_election. Accessed 19 December 2026.
+- Dalton, Russell J., and Martin P. Wattenberg, eds. *Parties without Partisans: Political Change in Advanced Industrial Democracies*. Oxford University Press, 2000.
+- Abrahamian, Ervand. *A History of Modern Iran*. Cambridge University Press, 2008.
 
 ## Further reading
 
-- Ware, Alan. *Political Parties and Party Systems*. Oxford University Press, 1996 — a clear, comprehensive introduction to party politics.
-- Katz, Richard S., and Peter Mair. *How Parties Organize: Change and Adaptation in Party Organizations in Western Democracies*. SAGE Publications, 1994.
+- Ware, Alan. *Political Parties and Party Systems*. Oxford University Press, 1996. A clear introduction.
+- Katz, Richard S., and Peter Mair, eds. *How Parties Organize: Change and Adaptation in Party Organizations in Western Democracies*. SAGE, 1994.
 - Next page: [Party systems and types of parties](party-systems).

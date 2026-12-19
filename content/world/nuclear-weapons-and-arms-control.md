@@ -58,5 +58,5 @@ In 1996 the International Court of Justice gave an advisory opinion. It said tha
 
 ## Further reading
 - Sagan, Scott D., and Kenneth N. Waltz. *The Spread of Nuclear Weapons: A Debate Renewed*. New York: W. W. Norton, 2002.
-- Tannenwald, Nina. *The Nuclear Taboo: The United States and the Non-Use of Nuclear Weapons since 1945*. Cambridge: Cambridge University Press, 2007.
+- Tannenwald, Nina. *The Nuclear Taboo: The United States and the Nonuse of Nuclear Weapons since 1945*. Cambridge: Cambridge University Press, 2007.
 - Related topics: [War, peace and security](war-peace-and-security), [International relations](international-relations), [The Cold War](../history/cold-war).

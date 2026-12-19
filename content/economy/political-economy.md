@@ -1,48 +1,55 @@
 ---
 title: Political economy
-description: How political institutions, power dynamics, and state policies intersect with economic systems, markets, and distribution.
+description: The study of how power and rules shape the economy, and how economic interests shape politics.
 ---
 
 ## Definition
-Political economy is the interdisciplinary study of how political institutions, power relationships, and the legal environment interact with economic systems, markets, and the distribution of wealth and resources. Originating in the moral philosophy of Adam Smith, David Ricardo, and Karl Marx, it examines how politics shapes economic outcomes and how economic interests influence political decisions.
+**Political economy** studies the two-way link between politics and the economy: how laws, governments and power relations shape who produces, owns and receives what, and how economic interests in turn shape laws and governments.
 
-Rather than treating the economy as a self-regulating, autonomous sphere governed purely by mathematical laws, political economy investigates how property rights, tax policies, labour laws, and trade regulations are created and contested by political actors possessing unequal leverage and resources.
+The term was in use by the early 17th century (the French writer Antoine de Montchrétien published a *Treatise on Political Economy* in 1615). Adam Smith, David Ricardo and Karl Marx all wrote within this tradition, in very different ways. Later, "economics" became a more specialised discipline, and "political economy" today usually means work that keeps politics in the picture. It is a set of questions more than one theory.
 
 ## Why it matters
-Every major political decision carries profound economic consequences, and every economic policy reflects underlying political choices. Decisions regarding tax rates, public infrastructure investment, environmental regulations, and central bank interest rates directly determine who prospers, who bears economic risk, and how wealth is distributed across society.
+Tax rates, labour law, trade rules, interest rates and public spending all create winners and losers. An economic argument presented as purely technical often contains choices about whose interests and which risks count. Political economy gives citizens a few plain questions to ask of any policy: Who gains? Who pays? Who had a say? What would happen under another rule?
 
-Understanding political economy allows citizens to demystify technical economic jargon and recognize that market structures are not inevitable natural phenomena, but political constructs. It illuminates how economic inequality can translate into political dominance, enabling wealthy elites to shape electoral rules and public policy in their own favour.
+This does not mean economics is only politics. Policies have real effects that good intentions cannot wish away, and evidence about those effects matters to every side.
 
 ## How it works
-Political economy analyzes society through several intersecting frameworks:
-
-1. **Institutions and Rules**: The legal rules that govern markets—including contract enforcement, bankruptcy laws, patent protections, and labour standards—are established and enforced by state power.
-2. **Distributional Conflict**: Every public policy creates winners and losers. Free trade agreements may lower consumer prices and benefit export corporations while harming domestic manufacturing workers. Political economy tracks how these competing groups mobilize to influence legislation.
-3. **The State and the Market**: Analyzing the degree of government intervention in the economy, ranging from laissez-faire capitalism to state-directed developmental models and planned economies.
-4. **Rent-Seeking and Public Choice**: Examining how special-interest groups and corporations use political influence, lobbying, and campaign donations to secure subsidies, regulatory exemptions, or monopolies (economic rents) at the expense of the public.
-5. **International Political Economy (IPE)**: Studying how global trade, international finance, multinational corporations, and institutions like the IMF and World Bank interact with state sovereignty and geopolitical power.
+1. **Institutions**: Property rights, contract law, bankruptcy rules, patents and labour standards are the rules of the market, and political authorities write and enforce them.
+2. **Interests and collective action**: Small groups with much at stake often organise more easily than large groups in which each person stands to gain little. Mancur Olson's work on **collective action** explains why, for example, a few protected producers may win against millions of consumers. See [interest groups and lobbying](../institutions/interest-groups-and-lobbying).
+3. **Rent-seeking**: A **rent** here means income gained through a privileged position, not through producing more. Effort spent winning licences, monopolies or subsidies is rent-seeking.
+4. **Public choice**: This school, associated with James Buchanan and Gordon Tullock, studies politicians and officials as people with interests of their own, so government can fail just as markets can.
+5. **Ideas**: What people believe works, such as Keynesian or free-market theories, shapes policy along with interests.
+6. **International political economy**: Trade, finance, multinational firms and bodies such as the International Monetary Fund limit and are shaped by the power of states. See [globalisation and trade](globalisation-and-trade).
 
 ## Contested points
-The relationship between state authority and market dynamics is the central ideological fault line in political economy.
+The central argument is about the proper relation between public authority and markets.
 
-Free-market liberals, inspired by thinkers like Friedrich Hayek and Milton Friedman, argue that decentralized market mechanisms maximize individual freedom, innovation, and productive efficiency. They assert that government intervention inevitably distorts price signals, introduces bureaucratic inefficiencies, and encourages corrupt rent-seeking.
+**Free-market liberals**, drawing on Friedrich Hayek and Milton Friedman, hold that dispersed market decisions use knowledge better than officials can and protect individual freedom, while wide state control invites waste, favouritism and coercion.
 
-In contrast, social democrats and Keynesians argue that unconstrained markets inherently generate severe market failures, including monopoly power, economic inequality, environmental degradation, and cyclical financial crises. They contend that robust state intervention—through public healthcare, progressive taxation, strong welfare nets, and strategic industrial policy—is necessary to stabilize markets and ensure human dignity.
+**Social democrats and Keynesians** argue that unregulated markets produce monopoly, pollution, insecurity and financial crises, and that public services, progressive taxes and regulation make market economies both fairer and more stable.
 
-From a Marxist and critical perspective, capitalist markets are rooted in class exploitation, where capital owners extract surplus value from wage labour. In this view, the state is not a neutral arbiter, but an instrument that enforces property rights and stabilizes the capitalist system.
+**Marxist and other critical approaches** see capitalism as built on an unequal relation between owners and workers, and the state as tending to protect that relation rather than standing neutrally above it. Feminist political economists add that markets depend on unpaid care work that standard accounts leave out.
+
+**Developmental and institutionalist** scholars argue that the choice is not simply "state or market": what matters is what kind of state and what kind of rules. Daron Acemoglu and James Robinson argue that "inclusive" institutions, open to broad participation, support long-run prosperity; critics question how much this explains cases such as China's growth under one-party rule.
+
+See also [capitalism and markets](capitalism-and-markets) and [left and right](../foundations/left-and-right).
 
 ## Examples
-The Great Depression of the 1930s sparked a profound transformation in political economy. The catastrophic collapse of lightly regulated financial markets led to the implementation of the New Deal in the United States and the widespread adoption of Keynesian economics across the West. Governments embraced deficit spending, established state-backed social security systems, and implemented stringent financial regulations (such as the Glass-Steagall Act of 1933) to stabilize capitalism through public management.
+**The Great Depression** of the 1930s shook confidence in lightly regulated finance. In the United States the New Deal brought public works, the Social Security Act (1935) and banking laws including the Glass–Steagall Act of 1933. John Maynard Keynes's *General Theory* (1936) gave a theoretical case for government action against slumps that became very influential after the Second World War.
 
-In East Asia, the "Developmental State" model in post-war Japan, South Korea, and Taiwan demonstrated how state bureaucracy could actively guide market capitalism. Through state-directed credit, selective tariffs, and targeted investments in export-oriented industrialisation, these governments orchestrated rapid economic transformations while maintaining private corporate ownership.
+**East Asia**: Chalmers Johnson used the term **developmental state** to describe how Japan's bureaucracy guided industry. South Korea and Taiwan also used directed credit, protection and export targets to build industries while most firms stayed private. Their success came with, at times, authoritarian rule and close ties between officials and business.
 
-In Iran, political economy is characterized by a "petro-rentier" state model combined with extensive clerical and military patronage. Following the 1979 Revolution, many major economic assets were placed under state-affiliated religious foundations (*bonyads*), and in later privatisations many state assets passed to firms linked to the Islamic Revolutionary Guard Corps (IRGC) and other public bodies, creating a "semi-governmental" (خصولتی) sector. Iran's economy relies heavily on hydrocarbon rents distributed through untargeted consumer subsidies and patronage networks, insulating state rulers from popular tax-based accountability.
+**Chile** after the 1973 military coup carried out sweeping market reforms under dictatorship, including a move to individual pension accounts. It is often cited in arguments about whether economic and political freedom go together. See [authoritarianism and totalitarianism](../foundations/authoritarianism-and-totalitarianism).
+
+**Iran**: oil income flows to the state, which distributes it through budgets, subsidies and favoured access. After the 1979 Revolution many large assets passed to the state and to foundations (*bonyads*), and later privatisations moved many state assets to public or semi-public bodies and firms linked to the Islamic Revolutionary Guard Corps, a sector often called *khosulati* ("semi-private"). Many analysts argue that oil revenue weakens accountability to taxpayers. Kevan Harris cautions that the state also built a broad welfare system that raised popular expectations and cannot be reduced to patronage. See [resource curse and rentier states](resource-curse-and-rentier-states).
 
 ## Sources
 - Smith, Adam. *The Wealth of Nations*. Edited by Edwin Cannan. New York: Modern Library, 1937 [1776].
 - Marx, Karl. *Capital: A Critique of Political Economy*. Vol. 1. Translated by Ben Fowkes. London: Penguin Classics, 1990 [1867].
 - Hayek, Friedrich A. *The Road to Serfdom*. Chicago: University of Chicago Press, 1944.
 - Keynes, John Maynard. *The General Theory of Employment, Interest and Money*. London: Macmillan, 1936.
+- Olson, Mancur. *The Logic of Collective Action: Public Goods and the Theory of Groups*. Cambridge: Harvard University Press, 1965.
+- Johnson, Chalmers. *MITI and the Japanese Miracle: The Growth of Industrial Policy, 1925–1975*. Stanford: Stanford University Press, 1982.
 - Amuzegar, Jahangir. *The Dynamics of the Iranian Revolution: The Pahlavis' Triumph and Tragedy*. Albany: SUNY Press, 1991.
 - Harris, Kevan. *A Social Revolution: Politics and the Welfare State in Iran*. Oakland: University of California Press, 2017. https://www.ucpress.edu/books/a-social-revolution/paper (Accessed 8 December 2026).
 

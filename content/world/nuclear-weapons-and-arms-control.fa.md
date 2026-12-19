@@ -58,5 +58,5 @@ description: چه کشورهایی سلاح هسته‌ای دارند، چه م
 
 ## مطالعه‌ی بیشتر
 - Sagan, Scott D., and Kenneth N. Waltz. *The Spread of Nuclear Weapons: A Debate Renewed*. New York: W. W. Norton, 2002.
-- Tannenwald, Nina. *The Nuclear Taboo: The United States and the Non-Use of Nuclear Weapons since 1945*. Cambridge: Cambridge University Press, 2007.
+- Tannenwald, Nina. *The Nuclear Taboo: The United States and the Nonuse of Nuclear Weapons since 1945*. Cambridge: Cambridge University Press, 2007.
 - موضوعات مرتبط: [جنگ، صلح و امنیت](war-peace-and-security)، [روابط بین‌الملل](international-relations)، [جنگ سرد](../history/cold-war).

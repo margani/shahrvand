@@ -1,44 +1,56 @@
 ---
 title: Secularism
-description: Secularism is the principle of separating state institutions and public law from religious doctrines and religious authorities.
+description: Secularism is the principle that state institutions and public law should not be controlled by religious authority, and that people of any faith or none are equal citizens.
 ---
 
 ## Definition
 
-Secularism is the political principle advocating the separation of religious institutions from the apparatus of the [state](the-state) and the independence of public law, education, and civil administration from religious authority. Coined in 1851 by George Jacob Holyoake, it describes a social order oriented toward human well-being in this life, without reference to theological doctrines. In modern constitutional democracies, secularism entails state neutrality toward diverse religions, equal treatment of believers and non-believers, and the protection of universal freedom of conscience.
+Secularism is the political principle that the institutions of the [state](the-state) should be separate from religious authority, so that laws, courts and public offices do not depend on any one faith, and people of every religion and of none are equal citizens. The English word was coined by George Jacob Holyoake around 1851 for an outlook concerned with human welfare in this life, without relying on theology.
+
+Keep three things apart. A **secular state** is an arrangement of institutions. **Secularisation** is a social change in which religion's influence declines. **Atheism** is the absence of belief in gods. A devout believer can support a secular state, and many have, often to protect their faith from government control.
 
 ## Why it matters
 
-Managing religious diversity peacefully is a central challenge of governance. Without secular principles, states frequently privilege a dominant faith, turning religious minorities into second-class citizens through legal discrimination, blasphemy laws, or sectarian exclusion. A secular constitutional framework provides the legal space within which individuals of all faiths — or none — can coexist under equal [rule of law](../rights/rights-and-rule-of-law).
+Most societies contain several religions, sects and non-believers. The question is whether the state belongs equally to all of them. Where one faith's doctrine is law, others may face barriers in marriage, inheritance, education, public office or speech. Supporters see secularism as the basis for equal [rule of law](../rights/rights-and-rule-of-law). Opponents argue that law cannot be neutral about values and that removing religion from public authority imposes a rival worldview.
 
 ## How it works
 
-### Core constitutional models
+### Three commitments
 
-Comparative constitutional scholars distinguish several models of secular statecraft (Bhargava, 1998):
+A secular democracy usually rests on:
 
-- **Strict separation (The American model)**: codified in the First Amendment to the U.S. Constitution (1791), which Thomas Jefferson in an 1802 letter described as building a "wall of separation" between church and state (Jefferson, 1802). The government cannot establish an official religion, but individuals enjoy broad freedom to express their faith publicly.
-- **Assertive secularism (*Laïcité* in France)**: emerging from the 1905 law on the Separation of Churches and the State. It seeks to keep state institutions free of religious influence and treats religion as a private matter; a 2004 law also bans pupils from wearing conspicuous religious symbols in public schools.
-- **Principled distance (The Indian model)**: the state does not enforce mutual exclusion but maintains "principled distance," intervening neutrally to reform oppressive practices (e.g., banning untouchability) while assisting religious communities equally (Bhargava, 1998).
+1. **Freedom of conscience**: to hold, change or abandon a belief without legal penalty (Article 18 of the International Covenant on Civil and Political Rights; see [Freedom of religion and belief](../rights/freedom-of-religion-and-belief)).
+2. **Equal citizenship**: rights and public office do not depend on faith.
+3. **Autonomy of law-making**: laws are made and interpreted by civil institutions, and can be changed by political means.
 
-### Institutional pillars
+### Different models
 
-A modern secular democracy generally rests on three commitments:
-1. **Freedom of conscience**: the right to hold, change, or abandon any religious belief without legal penalty (UDHR, Article 18).
-2. **Equality and non-discrimination**: civil rights, political office, and public employment are open to all citizens irrespective of faith.
-3. **Statutory independence**: laws are enacted through elected legislatures rather than clerical decrees, and courts interpret civil statutes rather than sacred doctrine.
+- **United States**: the First Amendment (1791) bars an establishment of religion and protects its free exercise. Thomas Jefferson wrote in 1802 of a "wall of separation between Church & State". Religious speech is nonetheless common in public life.
+- **France (*laïcité*)**: the 1905 law separating the Churches and the State ensures freedom of conscience and states that the Republic neither recognises, pays nor subsidises any religion. A 2004 law bans pupils in state schools from wearing conspicuous religious signs. Older arrangements still apply in Alsace-Moselle.
+- **India**: Rajeev Bhargava describes "principled distance": the state may support religious communities or intervene in religious practice when equality requires it. The constitution of 1950 abolished untouchability; the word "secular" was added to its preamble in 1976.
+- **Turkey**: secularism (*laiklik*) was written into the constitution in 1937. The state also runs religious affairs through a government directorate, which shows that secularism can mean state supervision of religion as much as distance from it.
+- **Senegal**: the constitution declares the republic secular in a country with a large Muslim majority, where Sufi orders are influential in public life.
+- **Indonesia**: the state philosophy, *Pancasila*, affirms belief in one God without making the country an Islamic state. It sits between the usual models.
+
+A state may also keep an established church and still be largely secular in practice, as Denmark and the United Kingdom are often described (see [Religion and politics](religion-and-politics)).
+
+### Why people support or oppose it
+
+Support does not come only from non-believers. Religious minorities may see a secular state as protection from the majority, and some believers argue that faith imposed by law is not sincere and that clergy who hold state power are drawn into its compromises. Opposition has several sources too: the belief that divine law should govern public life, the view that a shared religion holds a nation together, and memories of secular rule imposed by force. Debate is easier to follow when you ask which institutions, laws or practices are in dispute, not only whether someone is "for" or "against".
 
 ## Contested points
 
-- **Neutrality vs. Anti-religious bias**: critics argue that assertive secularism (such as French *laïcité*) ceases to be neutral, restricting religious freedoms by prohibiting religious attire in public institutions. Defenders counter that visible neutrality is essential to protect citizens from sectarian pressure.
-- **Is secularism culturally specific?** Post-colonial critics (Asad, 2003) argue that secularism reflects Western Christian history and should not be imposed universally. Defenders reply that the need to prevent state-sponsored religious oppression is universal.
-- **Religious speech in democratic debate**: political theorists debate whether religious arguments should be permitted in lawmaking. While secular theorists argue coercive laws must be defended using shared public reason (Rawls, 1993), religious advocates maintain that excluding faith-based reasoning unfairly silences religious citizens.
+- **Neutrality or hostility?** Critics of strict *laïcité* argue that bans on religious dress restrict believers, often Muslim women in particular, and are not neutral. Defenders argue that state schools must protect pupils from religious pressure and treat all alike.
+- **Is it a Western idea?** Talal Asad argued that the secular has a particular history shaped by Christian Europe and colonial power. Others reply that debates about limiting religious authority in government have roots in many societies, and that protection from religious coercion matters everywhere.
+- **Religious arguments in politics.** Separating institutions does not settle whether citizens or legislators may argue from faith. Rawls asked that basic laws be defensible by "public reason"; critics say this unfairly burdens believers.
+- **Personal law.** Some states let religious communities apply their own rules on marriage and inheritance, as India and Lebanon do in different ways. Supporters see protection for minorities; critics see unequal rights, especially for women (see [Gender equality and law](../rights/gender-equality-and-law)).
+- **Secular does not mean free.** Some officially secular or atheist states, such as the Soviet Union, have persecuted believers. Secularism protects liberty only when joined to other rights and limits on power.
 
 ## Examples
 
-- **France, 1905**: the law on the Separation of the Churches and the State ended official Catholic establishment, declaring that the republic neither recognizes nor subsidizes any religion.
-- **India, 1950**: the constitution crafted under B. R. Ambedkar guaranteed religious freedom in a multi-faith society while allowing state intervention against caste discrimination; the word "secular" itself was added to the preamble by the 42nd Amendment in 1976.
-- **Iran**: modern Iranian history reflects continuous contestation over secularism. Reza Shah enforced secular modernization (curbing clerical courts and banning the veil in 1936). The 1979 Revolution replaced this with a theocratic republic (*velayat-e faqih*) where Islamic jurisprudence governs statutory law, provoking ongoing domestic debates over religious governance versus secular democracy.
+- **France, 1905**: the law ended the system of state-recognised and state-paid religions set up under Napoleon, after long conflict between republicans and the Catholic Church.
+- **India, 1950**: the constitution drafted under B. R. Ambedkar's leadership guaranteed religious freedom in a multi-faith society while allowing reform of practices tied to caste.
+- **Iran**: secularism has been disputed since the Constitutional Revolution. Reza Shah curbed religious courts and in 1936 forced women to unveil, a coercive policy. After 1979 the Islamic Republic based law on Shia jurisprudence and made veiling compulsory. Iranians who favour secular government include both non-religious people and believers, including some religious thinkers; the government and its supporters reject separating religion from politics.
 
 ## Sources
 
@@ -47,7 +59,8 @@ A modern secular democracy generally rests on three commitments:
 - Jefferson, Thomas. Letter to the Danbury Baptist Association. 1 January 1802. https://www.loc.gov/loc/lcib/9806/danpre.html. Accessed 8 December 2026.
 - Bhargava, Rajeev, ed. *Secularism and Its Critics*. Oxford: Oxford University Press, 1998.
 - Asad, Talal. *Formations of the Secular: Christianity, Islam, Modernity*. Stanford: Stanford University Press, 2003.
-- United Nations. *International Covenant on Civil and Political Rights* (Article 18). 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
+- Rawls, John. *Political Liberalism*. New York: Columbia University Press, 1993.
+- United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 
 ## Further reading

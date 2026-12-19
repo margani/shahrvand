@@ -1,52 +1,67 @@
 ---
 title: The state
-description: The state is a political entity with a permanent population, defined territory, government, and the capacity to enter relations with other states.
+description: The state is the set of institutions that claims supreme authority over a territory and its people, and the right to use force there.
 ---
 
 ## Definition
 
-The state is a political entity that claims sovereign authority over a defined territory and its population. The most widely cited legal definition comes from the Montevideo Convention on the Rights and Duties of States (1933), which lists four criteria: a permanent population, a defined territory, a government, and the capacity to enter into relations with other states (Article 1). In everyday language, "state" and "country" are often used interchangeably, but in political science "the state" refers specifically to the institutions that exercise [authority](power-and-authority) — the government, courts, military, police, and bureaucracy — not to the people or the land alone.
+A state is a political organisation that claims supreme [authority](power-and-authority) over a defined territory and the people in it. The word also names the lasting institutions that exercise that authority: government, courts, army, police and civil service. Weber described the state as the human community that successfully claims a **monopoly of the legitimate use of physical force** within a given territory. Others may use force, but lawfully only as the state permits, for example in self-defence.
+
+In international law the usual starting point is the Montevideo Convention (1933), which lists four qualifications: a permanent population, a defined territory, a government and the capacity to enter into relations with other states (Article 1).
+
+In daily speech "state" and "country" are often interchangeable. In some federations, such as the United States or India, "state" also means a unit inside the larger state (see [Federalism](../institutions/federalism-and-unitary-states)).
 
 ## Why it matters
 
-The state is the main framework through which political power is organised today. Almost every person on Earth lives under the jurisdiction of one or more states. States make and enforce laws, collect taxes, provide public services, wage war, and represent their people internationally. Understanding what a state is and how it differs from a nation, a government, or a regime is essential for making sense of political news.
+The state is the main way political power is organised today. It registers births, issues passports, collects taxes, runs or regulates schools and hospitals, keeps order, goes to war and signs treaties. It can protect rights and it can violate them on a vast scale. A person whom no state recognises as a citizen, a **stateless** person, may struggle to work, travel or go to school (see [Citizenship](../rights/citizenship)).
 
-**Key distinctions:**
+Three distinctions make political news much clearer:
 
-- **State vs. government**: the state is the permanent institutional structure; the government is the group of people who run it at a given time. Governments change; the state endures.
-- **State vs. nation**: a nation is a group of people who share a common identity (language, culture, history). A nation-state is when the two roughly overlap (e.g. Japan), but many states contain multiple nations (e.g. India, Nigeria), and some nations lack a state (e.g. the Kurds).
+- **State and government**: the government is the people currently running the state. Governments come and go; the state's treaties and debts normally remain.
+- **State and regime**: the [regime](../institutions/political-regimes) is the set of rules by which power is won and used, democratic or not. A state can change regime without ceasing to exist.
+- **State and nation**: a [nation](nation-and-nationalism) is a people who see themselves as sharing an identity. Many states contain several nations or peoples (India, Nigeria, Iran), and some nations, such as the Kurds, live across several states without one of their own.
 
 ## How it works
 
 ### Sovereignty
 
-The defining feature of a state is sovereignty: supreme authority within its territory and independence from external control. Sovereignty has two faces:
+[Sovereignty](sovereignty) has two sides. **Internal sovereignty** is the final say within the territory. **External sovereignty** is independence from other states and the recognition of that independence. The UN Charter (Article 2) builds the organisation on the sovereign equality of its members.
 
-- **Internal sovereignty**: the state's authority over everyone within its borders. The sociologist Max Weber defined the state as the entity that "(successfully) claims the monopoly of the legitimate use of physical force within a given territory" (Weber, 1919).
-- **External sovereignty**: recognition by other states that this entity governs its territory independently. The United Nations system is built on this principle (UN Charter, Article 2).
+In practice sovereignty is never unlimited. States accept treaties, trade rules and court rulings, and powerful states constrain weaker ones.
+
+### Capacity
+
+States differ greatly in what they can actually do. Some collect taxes reliably, deliver services across the whole territory and have professional [officials](../institutions/bureaucracy). Others control little beyond the capital. Capacity is a separate question from how democratic a state is: an authoritarian state may be very capable, and a democratic one weak.
 
 ### How states form
 
-States have arisen through conquest, colonisation, revolution, negotiation, or the breakup of empires. There is no single path. Some recent examples: South Sudan became a state by referendum in 2011; the reunification of Germany in 1990 merged two states into one; the dissolution of the Soviet Union in 1991 produced fifteen successor states.
+States have arisen through conquest, unification, decolonisation, secession, revolution and the break-up of empires. The sociologist Charles Tilly argued that in early modern Europe war drove state building, as rulers who needed money and soldiers created tax systems and administrations: "war made the state, and the state made war". Historians debate how far this applies elsewhere.
+
+Recent cases include German unification in 1990, the dissolution of the Soviet Union into fifteen states in 1991, and South Sudan's independence in 2011 after a referendum.
 
 ## Contested points
 
-- **Is the state necessary?** Anarchists argue that the state is inherently coercive and should be replaced by voluntary association. Socialists in the Marxist tradition have viewed the state as a tool of class domination, though they disagree on whether it should be seized and transformed or abolished. Liberals and conservatives generally accept the state as necessary but differ on how large and active it should be.
-- **Failed states**: when a government loses effective control of its territory, the entity may be described as a "failed state." This label is contested: critics argue it reflects the perspective of powerful states and ignores why institutions collapsed, often due to colonialism or external intervention.
-- **Whose sovereignty?** The concept of state sovereignty can conflict with human rights. The doctrine of "Responsibility to Protect" (R2P), endorsed by the UN General Assembly in 2005, holds that sovereignty entails a responsibility to protect populations from genocide, war crimes, ethnic cleansing, and crimes against humanity — and that the international community may take collective action through the UN Security Council when a state manifestly fails to do so (UN General Assembly Resolution 60/1, 2005).
+- **What makes a state: facts or recognition?** On the *declaratory* view, an entity that meets the criteria is a state whether or not others recognise it; Article 3 of the Montevideo Convention says so. On the *constitutive* view, recognition is what makes it a state in practice. Recognition is also a political choice. Somaliland has governed itself since declaring independence from Somalia in 1991, yet had no recognition from any UN member until Israel recognised it in December 2025, a step Somalia condemned as an attack on its sovereignty. Palestine, by contrast, had been recognised by 157 of the 193 UN members as of September 2025 (Al Jazeera's count), while Israel, the United States and others had not recognised it.
+- **Do we need the state?** [Anarchists](anarchism) argue that it is coercive by nature and can be replaced by voluntary cooperation. Marxists have seen it as an instrument of class rule that would eventually wither away. [Liberals](liberalism) accept it but want it limited; [social democrats](socialism-and-social-democracy) want it active in providing welfare; [conservatives](conservatism) often stress its role in keeping order and continuity.
+- **"Failed states".** The label describes states that have lost effective control. Critics say it lumps very different cases together, judges them against a Western model and can be used to justify intervention, while neglecting colonial and foreign causes.
+- **Sovereignty against rights.** In 2005 UN members endorsed the "Responsibility to Protect": each state must protect its population from genocide, war crimes, ethnic cleansing and crimes against humanity, and if it manifestly fails, the international community may act collectively through the UN Security Council. Supporters see a limit on the licence to kill; critics point to selective use and the risk of pretext (see [Genocide and atrocity crimes](../world/genocide-and-atrocity-crimes)).
 
 ## Examples
 
-- **Westphalia, 1648**: the Peace of Westphalia, ending the Thirty Years' War in Europe, is widely cited as the origin of the modern state system based on territorial sovereignty, though historians debate how sharply it broke with earlier arrangements (Osiander, 2001).
-- **Iran**: Iran illustrates continuity and change. It has existed as a political entity for millennia. The modern Iranian state was reshaped by the Constitutional Revolution (1906), the Pahlavi centralisation (1920s–1970s), and the Islamic Revolution (1979), which created the current dual structure of elected institutions and clerical oversight.
-- **India, 1947**: the partition of British India created two new states, India and Pakistan, along broadly religious lines, demonstrating that state formation often involves conflict and displacement.
+- **Westphalia, 1648**: the treaties ending the Thirty Years' War are often called the birth of the sovereign state system. Many historians, such as Andreas Osiander, argue this is largely a later myth.
+- **Postcolonial borders**: many African states inherited borders drawn by European powers. In 1964 the Organisation of African Unity resolved to respect the borders existing at independence, partly to avoid endless wars over redrawing them.
+- **India and Pakistan, 1947**: the partition of British India created two states largely along religious lines, with mass violence and the displacement of millions.
+- **Iran**: a long history of rule on the Iranian plateau, with a modern centralised state built especially under the Pahlavi dynasty (1925–1979), and remade after 1979 as the Islamic Republic, with elected bodies alongside clerical oversight.
 
 ## Sources
 
 - Montevideo Convention on the Rights and Duties of States. 26 December 1933. https://www.jus.uio.no/english/services/library/treaties/01/1-02/rights-duties-states.html. Accessed 24 November 2026.
 - Weber, Max. "Politics as a Vocation." 1919. In *From Max Weber: Essays in Sociology*, edited by H. H. Gerth and C. Wright Mills. New York: Oxford University Press, 1946.
+- Tilly, Charles, ed. *The Formation of National States in Western Europe*. Princeton: Princeton University Press, 1975.
 - United Nations. *Charter of the United Nations*. 1945. https://www.un.org/en/about-us/un-charter. Accessed 24 November 2026.
-- UN General Assembly. *2005 World Summit Outcome*. Resolution 60/1. 2005. https://docs.un.org/en/A/RES/60/1. Accessed 8 December 2026.
+- UN General Assembly. *2005 World Summit Outcome*. Resolution 60/1, paragraphs 138–139. https://docs.un.org/en/A/RES/60/1. Accessed 8 December 2026.
+- Al Jazeera. "Israel becomes first country to recognise Somaliland." 26 December 2025. https://www.aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland (Accessed 19 December 2026).
+- Al Jazeera. "Which are the 150+ countries that have recognised Palestine as of 2025?" 23 September 2025. https://aljazeera.com/news/2025/9/23/which-are-the-150-countries-that-have-recognised-palestine-as-of-2025 (Accessed 19 December 2026).
 - Osiander, Andreas. "Sovereignty, International Relations, and the Westphalian Myth." *International Organization* 55, no. 2 (2001): 251–287.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 

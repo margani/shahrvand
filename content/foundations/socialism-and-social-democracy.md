@@ -1,56 +1,70 @@
 ---
 title: Socialism and social democracy
-description: Socialism is a political and economic tradition centered on social equality, collective welfare, and democratic control of the economy.
+description: Socialism is a family of ideas seeking greater equality and social control of the economy; social democracy pursues this within democracy and markets.
 ---
 
 ## Definition
 
-Socialism is a broad political and economic philosophy dedicated to overcoming the inequalities and exploitation associated with unregulated capitalism. Its central premise is that society's productive wealth should be managed for the common good rather than private profit, emphasizing human cooperation, social solidarity, and substantial material equality. While revolutionary socialists (Marxists) advocated overthrowing capitalism to establish common ownership, democratic socialists and social democrats argue for reforming capitalism through democratic institutions and the welfare state.
+**Socialism** is a family of political and economic ideas that criticises the inequality and insecurity of [capitalism](../economy/capitalism-and-markets) and argues that society should have much more control over how wealth is produced and shared. Socialists disagree about how: through state ownership, worker-run cooperatives, local communes, or regulation and redistribution.
+
+**Social democracy** grew out of this family. Today it usually means accepting a market economy and private ownership, while using elections, unions, taxes and public services to reduce inequality and protect people. **Democratic socialism** is often used for those who want to go further towards social ownership while keeping democratic rights. **Communism**, in twentieth-century usage, mostly refers to Marxist-Leninist parties and the one-party states they built.
 
 ## Why it matters
 
-Socialist ideas have shaped key institutions in modern societies: universal public healthcare, publicly funded education, trade union protections, public pensions, progressive taxation, and workplace safety regulations. Understanding socialism and its social democratic variants is essential for analyzing debates over the welfare state, income inequality, economic democracy, and the role of the [state](the-state) in market economies.
+Labour movements and socialist and social democratic parties helped shape the eight-hour day, union rights, social insurance, public housing and public health in many countries, often alongside liberals, Christian democrats and others. The same word has also been claimed by dictatorships. Knowing the differences helps you judge debates about taxes, the [welfare state](../economy/welfare-state), public ownership and [labour rights](../rights/labour-rights-and-unions).
 
 ## How it works
 
-### Core socialist values
+### Shared values
 
-Across its historical branches, socialist thought emphasizes several enduring commitments (Marx and Engels, 1848; Crosland, 1956):
+- **Community and cooperation**: people depend on one another, and much wealth is produced together.
+- **Equality**: equal rights on paper are not enough if money decides health, education and political influence.
+- **Need**: basics such as health care, housing and education should not depend only on ability to pay.
+- **Economic democracy**: people should have a say over work and investment, not only over government.
 
-- **Community and cooperation**: the view that human beings are fundamentally social beings whose identities and achievements are collective rather than isolated individual enterprises.
-- **Substantive equality**: moving beyond formal legal equality (equality before the law) to ensure material equality of outcome or genuine equality of life chances, reducing vast disparities in wealth.
-- **Meeting human need**: organizing production to satisfy universal human needs (health, shelter, education, nutrition) rather than maximizing capital accumulation.
-- **Economic democracy**: extending democratic decision-making from the ballot box into the workplace and economic planning.
+### The main paths
 
-### Revolutionary Socialism vs. Social Democracy
-
-Historically, the socialist movement experienced a profound split:
-
-- **Revolutionary socialism (Communism/Marxism-Leninism)**: rooted in Karl Marx's critique of capitalism, arguing that the bourgeois state cannot be reformed and that the working class must seize political power, abolish private ownership of the means of production, and establish central planning. In the 20th century, this model was implemented in the Soviet Union and China, often degenerating into single-party authoritarianism.
-- **Social democracy**: emerged in Western Europe (Eduard Bernstein, Anthony Crosland), rejecting revolution and state dictatorship. Social democrats accept a mixed economy with private enterprise, while using parliamentary democracy, collective bargaining, and strong progressive taxation to build comprehensive welfare states and eliminate extreme poverty.
+- **Before Marx**, thinkers such as Robert Owen and Charles Fourier proposed model communities.
+- **Marxism**: Karl Marx and Friedrich Engels argued that history is driven by class conflict, that owners profit from workers' labour, and that workers would take power and eventually create a classless society (Marx and Engels, 1848).
+- **The split**: around 1900 Eduard Bernstein argued that socialists should advance through gradual reform and democracy, not wait for capitalism to collapse (Bernstein, 1899). Revolutionaries such as Rosa Luxemburg rejected this revisionism, although Luxemburg also criticised the Bolsheviks for restricting freedom.
+- **Marxism-Leninism**: after 1917, Lenin's model of a vanguard party led to one-party rule and central planning in the Soviet Union, and later China and elsewhere. These states expanded literacy and industry, and were also responsible for mass repression and famines on a vast scale.
+- **Post-war social democracy**: Anthony Crosland argued that with a mixed economy, ownership mattered less than equality and public services (Crosland, 1956). Gøsta Esping-Andersen later described a distinct social democratic type of welfare state with broad, universal entitlements (Esping-Andersen, 1990).
 
 ## Contested points
 
-- **Incentives and economic efficiency**: free-market critics (Hayek, 1944) argue that eliminating profit incentives and replacing market price signals with state regulation leads to inefficiency, chronic shortages, and bureaucratic stagnation. Socialists counter that public investment and cooperative enterprise can be highly productive while avoiding the destructive boom-and-bust cycles and environmental degradation of unmanaged markets.
-- **State power and individual liberty**: critics argue that expansive state control over the economy inevitably concentrates power in government hands, threatening individual liberty. Democratic socialists reply that true personal freedom is impossible without economic security, and advocate decentralized democratic governance rather than bureaucratic centralism.
-- **Globalization and social democracy**: contemporary debate focuses on whether national welfare states can survive in an interconnected global economy where capital can easily relocate to low-tax, low-regulation jurisdictions.
+- **Efficiency and incentives**: Friedrich Hayek and others argued that central planners cannot gather the knowledge that market prices carry, leading to waste and shortages (Hayek, 1944 and 1945). Most social democrats accept much of this and keep markets. Market socialists and advocates of cooperatives argue that social ownership can work without central planning.
+- **Liberty**: critics say concentrating economic power in the state threatens freedom. Socialists reply that concentrated private wealth also dominates people, and that security is part of freedom. See [freedom and liberty](freedom-and-liberty).
+- **Were the Soviet-type states socialist?** Their rulers said yes; many socialists say that without democracy and workers' control they were not; critics say their repression shows where socialism leads. A fair discussion states which definition it is using.
+- **Globalisation**: it is debated how far national welfare states can tax and regulate capital that moves across borders. Some see a strong squeeze; others note that high-tax, open economies have remained competitive.
+- **The centre-left today**: in several democracies, social democratic parties have lost working-class votes, and scholars argue whether economic change, cultural disagreements or their own move towards the market matters most.
 
 ## Examples
 
-- **The Nordic Model (Sweden, Norway, Denmark)**: historical examples of social democratic governance combining open, competitive market economies with high unionization, universal healthcare, free higher education, and extensive social safety nets funded by progressive taxation.
-- **United Kingdom, 1945–1951**: the post-war Labour government under Clement Attlee established the National Health Service (NHS), comprehensive social insurance, and nationalized key industries (railways, coal, electricity).
-- **Iran, 1951–1953**: Prime Minister Mohammad Mossadegh's government nationalized the British-controlled oil industry, reflecting a blend of anti-colonial nationalism and social-democratic reform, aiming to redirect natural resource wealth into domestic development and public welfare.
+- **Sweden, Norway, Denmark**: the **Nordic model** combines open market economies, strong unions, broad public services and high taxes. It is also shaped by liberal and centre-right governments, and the countries differ.
+- **United Kingdom, 1945–1951**: Clement Attlee's Labour government created the National Health Service, expanded social insurance and nationalised coal, rail, electricity and other industries.
+- **Kerala, India**: elected left-led governments have alternated with others, alongside high literacy and life expectancy relative to Indian averages; historians also point to earlier social reform movements.
+- **Chile, 1970–1973**: Salvador Allende's elected government sought a democratic road to socialism, faced severe economic and political crisis, and was overthrown in a military coup.
+- **Iran**: the Tudeh Party was a major Marxist force in the 1940s. Mohammad Mossadegh's oil nationalisation (1951) is mainly described as nationalism, though it had supporters and reform aims on the left; Mossadegh was not a socialist in the party sense.
+
+### Reading the word in the news
+
+"Socialist" is used both as a self-description and as an insult. A speaker may call public health insurance or a higher minimum wage "socialism", while the person proposing it may describe it as ordinary social policy within a market economy. To sort this out, ask what would change. Who would own the firms? Would prices and investment still be set mainly through markets? Is the plan to tax private activity and redistribute, or to replace private ownership?
+
+A country's official name is not enough either. A state may call itself socialist while allowing large private businesses, or forbid independent trade unions while claiming to speak for workers. Social democrats would add a further test: can voters remove the government, and can workers organise freely? When comparing results, compare similar things, such as countries at similar income levels over the same years, and remember that war, natural resources and history affect outcomes along with the economic system.
 
 ## Sources
 
 - Marx, Karl, and Friedrich Engels. *The Communist Manifesto*. 1848. Edited by Gareth Stedman Jones. London: Penguin Books, 2002.
+- Bernstein, Eduard. *The Preconditions of Socialism*. 1899. Edited by Henry Tudor. Cambridge: Cambridge University Press, 1993.
 - Crosland, Anthony. *The Future of Socialism*. London: Jonathan Cape, 1956.
 - Hayek, Friedrich A. *The Road to Serfdom*. London: Routledge, 1944.
+- Hayek, Friedrich A. "The Use of Knowledge in Society." *American Economic Review* 35, no. 4 (1945): 519–530.
+- Esping-Andersen, Gøsta. *The Three Worlds of Welfare Capitalism*. Cambridge: Polity Press, 1990.
 - Berman, Sheri. *The Primacy of Politics: Social Democracy and the Making of Europe's Twentieth Century*. Cambridge: Cambridge University Press, 2006.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 
 ## Further reading
 
-- Berman, Sheri. *The Primacy of Politics*. Cambridge University Press, 2006 — historical analysis of social democracy's ideological triumph in Europe.
-- Wright, Erik Olin. *Envisioning Real Utopias*. Verso, 2010 — contemporary democratic socialist theory.
-- Related topics: [Liberalism](liberalism), [Conservatism](conservatism).
+- Berman, Sheri. *The Primacy of Politics*. Cambridge University Press, 2006: a history arguing for social democracy's central role in twentieth-century Europe.
+- Wright, Erik Olin. *Envisioning Real Utopias*. Verso, 2010: a contemporary socialist argument.
+- Related topics: [Left and right](left-and-right), [Liberalism](liberalism), [Inequality](../economy/inequality), [Economic and social rights](../rights/economic-and-social-rights).

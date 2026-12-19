@@ -63,6 +63,7 @@ Article 14 is not formally on the list of rights that can never be suspended. Ev
 - Council of Europe. "Salduz v. Turkey (2008)." https://www.coe.int/web/impact-convention-human-rights/-/no-lawyer-was-present-when-police-interrogated-17-year-old-yusuf-salduz-after-he-was-arrested-at-a-protest-yusuf-was-convicted-based-on-evidence-that-. Accessed 19 December 2026.
 - Human Rights Watch. "Iran: Detainees Denied Fair Legal Representation." 24 March 2016. https://www.hrw.org/news/2016/03/24/iran-detainees-denied-fair-legal-representation. Accessed 19 December 2026.
 - Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989 (Accessed 8 December 2026).
+- Wikipedia. "Gideon v. Wainwright." https://en.wikipedia.org/wiki/Gideon_v._Wainwright. Accessed 19 December 2026.
 
 ## Further reading
 

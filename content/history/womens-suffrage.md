@@ -23,6 +23,10 @@ Opponents argued that politics belonged to men, that husbands and fathers alread
 
 Movements used petitions, meetings, newspapers, lobbying, international congresses, marches and, in some places, civil disobedience and property damage. In Britain, "suffragists" kept to lawful campaigning, while the "suffragettes" of the Women's Social and Political Union used militant tactics; prisoners on hunger strike were force-fed.
 
+### Organising across borders
+
+Campaigners learned from one another through letters, lecture tours and international congresses. The International Woman Suffrage Alliance, founded in Berlin in 1904, linked national societies. Later, the right became part of international law: the 1979 Convention on the Elimination of All Forms of Discrimination against Women (CEDAW), in Article 7, requires states to ensure that women can vote, stand for election and hold public office on equal terms with men. A legal right still has to be usable in practice: registration rules, violence, family pressure or lack of identity documents can keep women from voting.
+
 ### Different paths
 
 The vote did not arrive in one wave, and often not all at once within one country:
@@ -61,6 +65,7 @@ War, revolution, national independence and party competition often opened the do
 - Wikipedia. "Women's suffrage." https://en.wikipedia.org/wiki/Women%27s_suffrage. Accessed 19 December 2026.
 - Wikipedia. "1963 Iranian referendum." https://en.wikipedia.org/wiki/1963_Iranian_referendum. Accessed 19 December 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
+- United Nations. *Convention on the Elimination of All Forms of Discrimination against Women*. 1979. https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-elimination-all-forms-discrimination-against-women. Accessed 24 November 2026.
 
 ## Further reading
 

@@ -35,9 +35,13 @@ On 10 December 1948 the General Assembly adopted the **Universal Declaration of 
 
 The Declaration was not a treaty. Binding treaties followed: the European Convention on Human Rights (1950), and in 1966 two covenants, one on [civil and political rights and one on economic and social rights](../rights/economic-and-social-rights), along with conventions on racial discrimination, discrimination against women, torture, children and others. Regional systems grew in the Americas and Africa. Today's machinery is described in [human rights law](../rights/human-rights-law).
 
+### After the Cold War
+
+In 1993 a world conference in Vienna declared that human rights are universal, indivisible and interdependent: no family of rights cancels another. Enforcement also took new forms. The UN set up tribunals for crimes in the former Yugoslavia and in Rwanda, and the Rome Statute of 1998 created a permanent International Criminal Court, which began work after the treaty entered into force in 2002. These courts try individuals for the gravest crimes, not states for every rights violation. See [international law and courts](../world/international-law-and-courts).
+
 ## Contested points
 
-- **When did it begin?** Lynn Hunt's work traces human rights to the 18th century. Samuel Moyn argues in *The Last Utopia* (2010) that human rights became a mass international movement only in the 1970s, after other hopes such as revolutionary socialism and anti-colonial nationalism had lost their pull. Others place the turning point in the 1940s.
+- **When did it begin?** Many accounts trace human rights to the revolutions of the 18th century. Samuel Moyn argues in *The Last Utopia* (2010) that human rights became a mass international movement only in the 1970s, after other hopes such as revolutionary socialism and anti-colonial nationalism had lost their pull. Others place the turning point in the 1940s.
 - **Western or universal?** Critics argue that the framework reflects Western individualism and colonial-era power. In 1947 some anthropologists warned against imposing one culture's values on all. Defenders point to the drafters from China, Lebanon, India and Latin America, and to the many non-Western movements that have used rights to resist their own rulers and foreign ones.
 - **Selective use.** Powerful states often condemn abuses by rivals while overlooking their own or their allies'. Some conclude that rights are a political weapon; others that the standard is sound and should be applied to everyone.
 - **Law and reality.** Ratifying a treaty does not guarantee compliance. Scholars disagree about how much treaties change government behaviour, and under what conditions.
@@ -58,6 +62,7 @@ The Declaration was not a treaty. Binding treaties followed: the European Conven
 - U.S. Department of State, Office of the Historian. "Helsinki Final Act, 1975." https://history.state.gov/milestones/1969-1976/helsinki. Accessed 19 December 2026.
 - United Nations Treaty Collection. Status of the International Covenant on Civil and Political Rights (chapter IV.4). https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-4&chapter=4&clang=_en. Accessed 8 December 2026.
 - Moyn, Samuel. *The Last Utopia: Human Rights in History*. Harvard University Press, 2010.
+- Wikipedia. "American Anthropological Association." https://en.wikipedia.org/wiki/American_Anthropological_Association. Accessed 19 December 2026.
 
 ## Further reading
 

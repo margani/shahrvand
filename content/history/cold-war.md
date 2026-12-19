@@ -35,6 +35,10 @@ Tension was high from the late 1940s to the early 1960s, including the Berlin bl
 
 Eastern European communist governments fell in 1989, and the Berlin Wall was opened that November. After a failed hard-line coup in August 1991, the leaders of Russia, Ukraine and Belarus formed a new commonwealth in December, and on 25 December 1991 Gorbachev resigned. The Soviet Union ceased to exist.
 
+### Life inside the blocs
+
+The rivalry also shaped politics at home. In the United States, the campaign associated with Senator Joseph McCarthy in the early 1950s accused many people of communist sympathies, often on thin evidence, and cost some their jobs. In the Soviet Union and its allies, censorship, secret police and labour camps were used against critics, and travel abroad was tightly restricted. Elsewhere, governments of both right and left justified repression by pointing to the enemy bloc.
+
 ## Contested points
 
 - **Who started it?** The "orthodox" account blames Soviet expansion. "Revisionist" historians give more weight to American economic and strategic ambitions. "Post-revisionists" stress mutual fear and misperception. Access to Soviet-era archives after 1991 reopened many questions.

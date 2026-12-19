@@ -23,6 +23,10 @@ description: زنان چگونه در زمان‌های گوناگون در جه
 
 جنبش‌ها از طومار، گردهمایی، روزنامه، رایزنی با قانون‌گذاران، کنگره‌های بین‌المللی، راهپیمایی و در جاهایی نافرمانی مدنی و آسیب به اموال بهره گرفتند. در بریتانیا «سافرجیست‌ها» به راه‌های قانونی پایبند ماندند و «سافرجت‌ها»ی «اتحادیهٔ اجتماعی و سیاسی زنان» روش‌های تند به کار بردند؛ زندانیانی را که اعتصاب غذا می‌کردند به‌زور غذا می‌دادند.
 
+### سازمان‌یابی فرامرزی
+
+فعالان از راه نامه، سفرهای سخنرانی و کنگره‌های بین‌المللی از یکدیگر می‌آموختند. «اتحاد بین‌المللی حق رأی زنان» که در ۱۹۰۴ در برلین بنیاد شد، انجمن‌های ملی را به هم پیوند داد. بعدها این حق وارد حقوق بین‌الملل شد: مادهٔ ۷ کنوانسیون رفع همهٔ اشکال تبعیض علیه زنان (۱۹۷۹) دولت‌ها را مکلف می‌کند امکان رأی دادن، نامزد شدن و تصدی مقام عمومی را برای زنان با شرایط برابر با مردان فراهم کنند. حق قانونی هنوز باید در عمل هم به کار آید: قواعد ثبت‌نام، خشونت، فشار خانواده یا نداشتن مدرک هویت می‌تواند زنان را از رأی دادن بازدارد.
+
 ### راه‌های گوناگون
 
 حق رأی در یک موج نیامد و اغلب در یک کشور هم یک‌باره به همه نرسید:
@@ -61,6 +65,7 @@ description: زنان چگونه در زمان‌های گوناگون در جه
 - Wikipedia. "Women's suffrage." https://en.wikipedia.org/wiki/Women%27s_suffrage. Accessed 19 December 2026.
 - Wikipedia. "1963 Iranian referendum." https://en.wikipedia.org/wiki/1963_Iranian_referendum. Accessed 19 December 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
+- United Nations. *Convention on the Elimination of All Forms of Discrimination against Women*. 1979. https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-elimination-all-forms-discrimination-against-women. Accessed 24 November 2026.
 
 ## مطالعه‌ی بیشتر
 
