@@ -1,40 +1,44 @@
 ---
 title: Politics in the twentieth century
-description: How world wars, totalitarian ideologies, decolonisation, and multilateral institutions reshaped political power between 1914 and 1991.
+description: How world wars, rival ideologies, decolonisation, and international institutions reshaped political power between 1914 and 1991.
 ---
 
 ## Definition
-Twentieth-century politics refers to the unprecedented era of mass mobilisation, ideological warfare, decolonisation, and institutional transformation stretching roughly from the outbreak of the First World War in 1914 to the dissolution of the Soviet Union in 1991—what historian Eric Hobsbawm termed the "short twentieth century."
+This page covers politics from the outbreak of the First World War in 1914 to the dissolution of the Soviet Union in 1991, the span the historian Eric Hobsbawm called the "short twentieth century". It was an age of mass politics (governments and movements mobilising millions of people), total war, rival ideologies and the end of most overseas empires.
 
-During this era, political authority shifted decisively from aristocratic monarchies and colonial empires to mass-based nation-states governed by competing modern regimes: liberal democracy, state communism, and fascism.
+Monarchies and empires gave way, unevenly, to nation-states. Three models fought for the future: liberal democracy, state communism and [fascism](../foundations/fascism). Many states fitted none of them neatly, including military regimes, one-party nationalist governments and, later, religious states.
 
 ## Why it matters
-Nearly every major institution governing political life today—the United Nations, universal suffrage, international human rights courts, nuclear deterrence, the modern welfare state, and post-colonial borders across Asia and Africa—was forged in the crises of the twentieth century.
+Much of the political world you live in was built then: the [United Nations](../world/united-nations), votes for women in most countries, international human rights treaties, nuclear weapons and deterrence, the [welfare state](../economy/welfare-state), and many borders in Europe, Asia, Africa and the Middle East.
 
-Studying this century demonstrates how modern industrial technology and mass media can expand human welfare and literacy while simultaneously enabling industrialised genocide, total war, and totalitarian surveillance on an unprecedented scale.
+The century also showed that the same technology and administration that extend health and schooling can serve genocide, total war and mass surveillance.
 
 ## How it works
-Twentieth-century political transformation unfolded through five interconnected historical dynamics:
+Five connected processes drove the change.
 
-1. **Mass Politics and Total War**: World War I (1914–1918) and World War II (1939–1945) mobilised entire civilian economies, accelerated women's entry into the industrial workforce and the expansion of universal suffrage, and collapsed the German, Austro-Hungarian, Russian, and Ottoman empires.
-2. **Ideological Clash**: Three rival visions of modernity fought for supremacy—liberal capitalism, Marxist-Leninist communism (initiated by the 1917 Russian Revolution), and ultranationalist fascism (emerging in Italy and Nazi Germany in the 1920s–1930s).
-3. **Post-1945 Multilateral Order and Human Rights**: After the Holocaust and Axis defeat, the Allied powers established the United Nations (1945) and prosecuted war crimes at the Nuremberg Trials (1945–1946); the UN General Assembly adopted the Universal Declaration of Human Rights (1948), and the US Marshall Plan (1948) helped rebuild Western Europe.
-4. **The Cold War (1947–1991)**: The bipolar nuclear standoff between the United States and the Soviet Union divided Europe and fuelled proxy wars across Korea, Vietnam, Afghanistan, Africa, and Latin America.
-5. **Decolonisation and the Non-Aligned Movement**: Dozens of nations across Asia and Africa gained independence between 1945 and 1975. The 1955 Bandung Conference of Asian and African states prepared the ground for the Non-Aligned Movement, whose first summit met in Belgrade in 1961 to assert autonomy outside Cold War blocs.
+1. **War and mass politics.** The world wars (1914–1918 and 1939–1945) put whole economies and societies to work for the state. The First ended the German, Austro-Hungarian, Russian and Ottoman empires. Both helped change who could vote and work, although the vote for women also came from long campaigns and arrived at very different times.
+2. **Crisis and ideology.** The Russian Revolution of 1917 created a communist state. Fascists took power in Italy in 1922. The Great Depression that began in 1929 brought mass unemployment and helped the Nazis to power in Germany in 1933. Elsewhere, as in the United States under the New Deal, it led to more state action within democracy.
+3. **A new international order after 1945.** After the Holocaust, Nazi Germany's murder of some six million Jews, along with the killing of Roma, disabled people and many others, the victors founded the United Nations. Leading Nazis were tried at Nuremberg, and Japanese leaders in Tokyo. The UN General Assembly adopted the Universal Declaration of Human Rights in 1948, a statement of principles later turned into binding treaties (see [human rights and international law](../rights/human-rights-law)). The US Marshall Plan helped rebuild Western Europe.
+4. **The Cold War (about 1947–1991).** The United States and the Soviet Union, each with allies and nuclear weapons, competed without fighting each other directly. Wars in Korea, Vietnam, Afghanistan, Angola and elsewhere drew them in, directly or through local allies, at enormous human cost.
+5. **[Decolonisation](../world/colonialism-and-decolonisation).** India and Pakistan became independent in 1947, amid a partition that killed and displaced huge numbers. Most of Asia and Africa gained independence between the 1940s and 1970s, sometimes by negotiation and sometimes by war, as in Algeria. The 1955 Bandung Conference prepared the ground for the Non-Aligned Movement, which held its first summit in Belgrade in 1961. UN membership grew from 51 states at its founding to more than 150 within four decades.
 
 ## Contested points
-Historians and political analysts remain divided over the primary drivers and ultimate lessons of the twentieth century.
+**Did liberal democracy "win"?** In his 1989 essay "The End of History?", expanded into a book in 1992, Francis Fukuyama argued that no rival idea could now match liberal democracy as the goal of political development. He did not claim that events would stop. Critics point to the rise of an economically powerful authoritarian China, religious and nationalist movements, the 2008 financial crisis, rising inequality in many countries and democratic backsliding. Supporters reply that no alternative has yet won comparably wide appeal. See [democratisation and revolution](../world/democratisation-and-revolution).
 
-Some liberal thinkers, most famously the political theorist Francis Fukuyama in his 1989 essay "The End of History?" (expanded into a book in 1992, after the Soviet collapse), argued that the defeat of fascism and the crisis and fall of Soviet communism showed liberal democracy and market capitalism to be the final, most viable form of human government. Critics—citing the 2008 financial crisis, rising inequality, China's authoritarian economic rise, and global democratic backsliding—argue that this triumphalism underestimated the structural fragility of liberal democracy and the appeal of authoritarian nationalism.
+**Can Nazism and Stalinism be compared?** Hannah Arendt analysed both as forms of [totalitarianism](../foundations/authoritarianism-and-totalitarianism): rule that uses terror and ideology to dominate every part of life. Others argue that the label hides differences in aims, social base and the nature of their crimes, above all the Nazi project of racial extermination. Some historians of the Soviet Union also argue that the model overstates central control and overlooks how society took part or adapted.
 
-Another debate addresses the nature of totalitarianism and Cold War interventionism. Scholars like Hannah Arendt grouped Stalinism and Nazism together as twin totalitarian systems that abolished private life through terror and ideology. Left-wing historians counter that equating anti-fascist Soviet industrialisation with Nazi racial extermination obscures historical differences, and argue that Western Cold War interventions—including covert coups in Iran (1953), Guatemala (1954), and Chile (1973)—undermined democracy in the Global South in the name of anti-communism.
+**Who spread and who crushed freedom in the Cold War?** Western governments presented it as a defence of liberty against Soviet expansion, and pointed to Soviet force in Hungary (1956) and Czechoslovakia (1968). Communist governments presented themselves as allies of anti-colonial and workers' struggles. Critics of the West cite its support for dictators and interventions such as the coups in Iran (1953) and Guatemala (1954), and covert action against Salvador Allende's elected government in Chile before the 1973 coup, where the extent of direct US involvement in the coup itself is debated.
 
 ## Examples
-The 1917 Bolshevik Revolution in Russia created the world's first Marxist-Leninist single-party state, transforming a predominantly agrarian empire into an industrial superpower while inflicting political terror, forced collectivisation, and millions of deaths under Joseph Stalin.
+**Soviet Union and China.** The Bolsheviks built a one-party state. Under Joseph Stalin, rapid industrialisation came with forced collectivisation of farms, famine, purges and labour camps in which millions died. In China, the famine that followed Mao Zedong's Great Leap Forward (1958–1962) killed tens of millions.
 
-In Western Europe and North America, the post-1945 "social democratic consensus" combined regulated capitalism with universal healthcare, trade union protections, and public education—demonstrated by Britain's creation of the National Health Service in 1948 and the US Civil Rights legislation of the 1960s.
+**Western Europe and North America.** After 1945 many states combined market economies with social insurance, public education and stronger trade unions. Britain opened its National Health Service in 1948. In the United States, the civil rights movement won laws against segregation and racial discrimination in voting in 1964 and 1965.
 
-In the Middle East, the twentieth century reshaped Iran through two watershed moments: the 1953 coup d'état backed by US and British intelligence that overthrew Prime Minister Mohammad Mossadegh and consolidated Pahlavi autocracy, and the 1979 Islamic Revolution, which toppled the monarchy and inaugurated a new political model—the *velayat-e faqih* (guardianship of the jurist)—that reshaped regional politics beyond the Cold War binary.
+**Africa.** Ghana's independence in 1957 inspired movements across the continent. In South Africa, resistance inside the country and pressure from abroad brought the dismantling of apartheid, the legal system of racial separation, between 1990 and 1994.
+
+**Iran.** The 1953 coup, backed by US and British intelligence, overthrew Prime Minister Mohammad Mossadegh and strengthened the shah's rule. The 1979 Revolution ended the monarchy and created an [Islamic Republic](modern-iran-political-system) that rejected alignment with either Cold War bloc. See also [constitutional movements in Iran](constitutional-movements-in-iran).
+
+**1989–1991.** Communist governments in Eastern Europe fell, mostly peacefully, though Romania's revolution was violent. China's government crushed the Tiananmen protests in June 1989. The Soviet Union dissolved in December 1991.
 
 ## Sources
 - Hobsbawm, Eric. *The Age of Extremes: The Short Twentieth Century, 1914–1991*. London: Michael Joseph, 1994.
@@ -45,6 +49,7 @@ In the Middle East, the twentieth century reshaped Iran through two watershed mo
 - Westad, Odd Arne. *The Cold War: A World History*. New York: Basic Books, 2017.
 - Fukuyama, Francis. "The End of History?" *The National Interest*, no. 16 (1989).
 - Ministry of Foreign Affairs of Serbia. *The Non-Aligned Movement*. https://mfa.gov.rs/en/foreign-policy/serbia-international-organizations/non-aligned-movement (Accessed 8 December 2026).
+- U.S. Senate Select Committee to Study Governmental Operations with Respect to Intelligence Activities (Church Committee). *Covert Action in Chile, 1963–1973*. Staff report, 1975.
 
 ## Further reading
 - Mazower, Mark. *Dark Continent: Europe's Twentieth Century*. New York: Alfred A. Knopf, 1999.
