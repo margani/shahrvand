@@ -68,4 +68,4 @@ description: رژیم‌های سیاسی در شیوه‌ی گزینش حاکم
 ## مطالعه‌ی بیشتر
 
 - Levitsky, Steven, and Daniel Ziblatt. *How Democracies Die*. Crown, 2018. درباره‌ی فرسایش تدریجی دموکراسی.
-- موضوعات مرتبط: [دموکراسی](../foundations/democracy)، [جامعهٔ مدنی و مشارکت عمومی](../foundations/civil-society)، [دموکراتیزاسیون، انقلاب و تغییر رژیم](../world/democratisation-and-revolution).
+- موضوعات مرتبط: [دموکراسی](../foundations/democracy)، [جامعه‌ی مدنی و مشارکت عمومی](../foundations/civil-society)، [دموکراتیزاسیون، انقلاب و تغییر رژیم](../world/democratisation-and-revolution).

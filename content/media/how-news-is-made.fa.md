@@ -67,4 +67,4 @@ description: رویدادها چگونه خبر می‌شوند، چه کسی ت
 
 - Kovach, Bill, and Tom Rosenstiel. *The Elements of Journalism*. 4th ed. Crown, 2021 — آنچه روزنامه‌نگاران می‌گویند به مردم بدهکارند.
 - Schudson, Michael. *Why Journalism Still Matters*. Polity Press, 2018.
-- موضوعات مرتبط: [واقعیت، نظر و تحلیل](fact-and-opinion)، [سوگیری و چارچوب‌بندی](bias-and-framing)، [هوش مصنوعی و رسانهٔ ساختگی](ai-and-synthetic-media)، [آزادی بیان](../rights/freedom-of-expression).
+- موضوعات مرتبط: [واقعیت، نظر و تحلیل](fact-and-opinion)، [سوگیری و چارچوب‌بندی](bias-and-framing)، [هوش مصنوعی و رسانه‌ی ساختگی](ai-and-synthetic-media)، [آزادی بیان](../rights/freedom-of-expression).

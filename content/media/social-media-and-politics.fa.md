@@ -56,4 +56,4 @@ description: خوراک‌ها، پلتفرم‌ها و شبکه‌های برخ
 
 - Tufekci, Zeynep. *Twitter and Tear Gas: The Power and Fragility of Networked Protest*. New Haven: Yale University Press, 2017.
 - Vaidhyanathan, Siva. *Antisocial Media: How Facebook Disconnects Us and Undermines Democracy*. Oxford: Oxford University Press, 2018.
-- موضوعات مرتبط: [راستی‌آزمایی ادعاها](verifying-claims)، [پروپاگاندا و اطلاعات نادرست](propaganda-and-disinformation)، [هوش مصنوعی و رسانهٔ ساختگی](ai-and-synthetic-media)، [نظریه‌های توطئه](conspiracy-theories).
+- موضوعات مرتبط: [راستی‌آزمایی ادعاها](verifying-claims)، [پروپاگاندا و اطلاعات نادرست](propaganda-and-disinformation)، [هوش مصنوعی و رسانه‌ی ساختگی](ai-and-synthetic-media)، [نظریه‌های توطئه](conspiracy-theories).

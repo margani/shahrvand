@@ -67,4 +67,4 @@ description: اقناع سازمان‌یافته و دروغ عمدی چگون�
 
 - Stanley, Jason. *How Propaganda Works*. Princeton: Princeton University Press, 2015.
 - Pomerantsev, Peter. *This Is Not Propaganda: Adventures in the War Against Reality*. New York: PublicAffairs, 2019.
-- موضوعات مرتبط: [راستی‌آزمایی ادعاها](verifying-claims)، [استدلال و مغالطه](arguments-and-fallacies)، [نظریه‌های توطئه](conspiracy-theories)، [هوش مصنوعی و رسانهٔ ساختگی](ai-and-synthetic-media).
+- موضوعات مرتبط: [راستی‌آزمایی ادعاها](verifying-claims)، [استدلال و مغالطه](arguments-and-fallacies)، [نظریه‌های توطئه](conspiracy-theories)، [هوش مصنوعی و رسانه‌ی ساختگی](ai-and-synthetic-media).

@@ -65,4 +65,4 @@ description: راهی عملی برای سنجیدن اینکه چه کسی چی
 
 - Wardle, Claire, and Hossein Derakhshan. *Information Disorder*. Council of Europe Report, 2017.
 - Kovach, Bill, and Tom Rosenstiel. *Blur: How to Know What's True in the Age of Information Overload*. New York: Bloomsbury, 2010.
-- موضوعات مرتبط: [راستی‌آزمایی ادعاها](verifying-claims)، [سوگیری و چارچوب‌بندی](bias-and-framing)، [هوش مصنوعی و رسانهٔ ساختگی](ai-and-synthetic-media)، [نظریه‌های توطئه](conspiracy-theories).
+- موضوعات مرتبط: [راستی‌آزمایی ادعاها](verifying-claims)، [سوگیری و چارچوب‌بندی](bias-and-framing)، [هوش مصنوعی و رسانه‌ی ساختگی](ai-and-synthetic-media)، [نظریه‌های توطئه](conspiracy-theories).
