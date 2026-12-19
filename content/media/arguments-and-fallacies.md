@@ -27,6 +27,19 @@ A useful first step is to restate an argument in its plainest form: what is the 
 9. **Post hoc**: assuming that because B followed A, A caused B, for example crediting or blaming a government for every change that happens while it is in office.
 10. **Loaded question**: a question that smuggles in an assumption ("why does the minister keep hiding the figures?").
 
+
+### A formal fallacy
+
+Some arguments fail because of their shape, whatever they are about. "If a government censors the press, there will be little bad news. There is little bad news. So the government censors the press." Both premises might be true and the conclusion still false: there may simply be little to report. This is called **affirming the consequent**.
+
+### A worked example
+
+Take this invented post: "The mayor wants bus lanes. She does not even own a car! Next she will ban cars altogether." The conclusion is that bus lanes are a bad idea. The first reason attacks the person. The second is a slippery slope with no evidence for the next step. Nothing has yet been said about what bus lanes would cost or whom they would help.
+
+### Argue with the strongest version
+
+Before criticising a view, state it so well that its holders would agree. This is sometimes called **steelmanning**, the opposite of a straw man. It also protects you: a weak version of an opponent's case is easy to defeat and teaches you nothing. Finding a fallacy does not show that the conclusion is false, only that this argument does not establish it.
+
 ## Contested points
 Scholars of argument warn against treating fallacy labels as a quick way to dismiss opponents. C. L. Hamblin's 1970 study *Fallacies* criticised the textbook lists as loose and inconsistent, and Douglas Walton has argued that many so-called fallacies are reasonable in some contexts and faulty in others. A slippery-slope argument is sound if each step really does make the next likely; appeal to expert authority is how most people reasonably decide about medicine or climate science; questioning a witness's honesty is relevant when their testimony is the evidence. The test is whether the move is relevant and supported in its context, not whether it resembles a name on a list.
 
@@ -46,4 +59,4 @@ A false dilemma is common in times of crisis, when governments and movements ali
 
 ## Further reading
 - Weston, Anthony. *A Rulebook for Arguments*. 5th ed. Indianapolis: Hackett, 2017.
-- Related topics: [Reading a political speech](reading-a-political-speech), [Bias and framing](bias-and-framing), [Propaganda and disinformation](propaganda-and-disinformation).
+- Related topics: [Reading a political speech](reading-a-political-speech), [Bias and framing](bias-and-framing), [Propaganda and disinformation](propaganda-and-disinformation), [How our minds judge political claims](how-we-judge-political-claims).

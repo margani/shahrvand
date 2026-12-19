@@ -1,57 +1,74 @@
 ---
 title: Power and authority
-description: Power is the ability to make others act, while authority is power that is accepted as rightful — a distinction central to understanding every political system.
+description: Power is the ability to get others to act as you want; authority is power that people accept as rightful.
 ---
 
 ## Definition
 
-Power is the ability to influence or control the behaviour of others, even against their will. Authority is power that people accept as legitimate — that is, they obey not just because they are forced but because they believe the person or institution has the right to command. The distinction matters because governments that rely on power alone (coercion) tend to be unstable, while those that also enjoy authority can govern with less force.
+**Power** is the ability to get others to act, or not to act, as you want, including when they would rather not. Max Weber defined it as the chance that one actor in a social relationship can carry out their own will despite resistance. **Authority** is power that people accept as rightful: they comply not only because they must, but because they think the person or office is entitled to decide.
+
+A robber with a gun has power over you. A judge who orders you to pay a debt also has power, but usually something more: a recognised right to give the order. That difference is authority.
 
 ## Why it matters
 
-Understanding who holds power — and whether that power is seen as legitimate — helps explain why some governments are obeyed voluntarily while others must rely on surveillance, censorship, or violence. It also explains why revolutions happen: when enough people stop recognising a ruler's authority, coercion alone may not be enough to maintain control. (See [Legitimacy](legitimacy).)
+Following politics means asking who actually has power, which is not always who holds the grandest title. A president may be constrained by parliament, courts, the army, lenders or a ruling party; an official with no public profile may control who gets contracts or permits.
+
+The distinction between power and authority also helps explain stability. A government that people regard as rightful can rely mostly on voluntary compliance. One that is obeyed only out of fear must spend heavily on surveillance, censorship and force, and may crumble quickly if police and soldiers stop obeying (see [Legitimacy](legitimacy)).
 
 ## How it works
 
-### Types of power
+### Forms of power
 
-Political scientists identify several forms of power:
+- **Coercion**: force or the threat of it, as when a government jails dissidents, but also when police lawfully arrest a suspect.
+- **Economic power**: control over money, jobs, land or supplies. Employers, creditors and states imposing [sanctions](../economy/sanctions) use it.
+- **Persuasion and "soft power"**: getting others to want what you want. The political scientist Joseph Nye introduced "soft power" in 1990 for a country's ability to attract others through its culture, political values and policies, not by force or payment.
+- **Structural power**: shaping the framework within which others choose. Susan Strange argued that control over security, production, finance and knowledge gives this kind of power in the world economy.
 
-- **Coercive power**: the threat or use of force. A government that arrests dissidents exercises coercive power.
-- **Economic power**: control over resources, jobs, or money. Sanctions between states are an exercise of economic power.
-- **Soft power**: influence through culture, values, or ideas rather than force. Joseph Nye coined this term in 1990 to describe how a country's culture and political ideals can attract others without coercion (Nye, 1990).
-- **Structural power**: the ability to shape the framework within which others operate, such as setting the rules of an international trade system.
+### Three faces of power
+
+Twentieth-century scholars argued about how to find power.
+
+1. **Winning decisions.** Robert Dahl (1957) described power as A getting B to do something B would not otherwise do. One can study who prevails in open disputes.
+2. **Setting the agenda.** Peter Bachrach and Morton Baratz (1962) replied that power also lies in keeping questions from being raised at all. A committee chair who never schedules a bill defeats it without a vote.
+3. **Shaping wants.** Steven Lukes (1974) added that power can shape what people believe is possible or desirable, so that they do not even complain about what harms them. This is the hardest to study, because someone must judge what people "really" want.
 
 ### Weber's three types of authority
 
-The sociologist Max Weber (1864–1920) proposed three ideal types of legitimate authority, still widely used in political science:
+Weber (1864–1920) described three "ideal types", simplified models, of why people accept rule:
 
-1. **Traditional authority**: resting on long-established customs and the belief that certain institutions have always had the right to rule, such as hereditary monarchies.
-2. **Charismatic authority**: resting on the personal qualities of a leader — their heroism, vision, or perceived sanctity. This type is inherently unstable because it depends on one individual.
-3. **Rational-legal authority**: resting on established laws and procedures. A president or prime minister has authority because they were selected through constitutional rules, not because of personal charisma or ancient custom. Most modern [states](the-state) claim this type.
+1. **Traditional authority** rests on long-established custom, as in many hereditary monarchies or village chieftaincies.
+2. **Charismatic authority** rests on followers' belief in a leader's exceptional qualities: heroism, vision or holiness. It is hard to pass on when the leader dies.
+3. **Legal-rational authority** rests on rules. A prime minister is obeyed because they got the office by the legal procedure and act within it, not because of who they are. Most modern [states](the-state) claim this type.
 
-Weber emphasised that these are ideal types; real governments usually combine elements of more than one (Weber, 1922).
+Real governments mix them. A constitutional monarchy combines custom with law; an elected leader may also be charismatic.
 
 ## Contested points
 
-- **Is all power ultimately coercion?** Some political realists argue that behind every law stands the threat of force. Others, such as Hannah Arendt, argued that power arises from collective agreement and is distinct from violence: "Power corresponds to the human ability not just to act but to act in concert" (Arendt, 1970).
-- **Can authority exist without democracy?** Defenders of authoritarian rule argue that stability, order, or religious mandate can confer legitimate authority even without elections. Democratic theorists counter that lasting legitimacy requires the consent of the governed. This site does not take a side but notes that international human-rights law, including the Universal Declaration of Human Rights (1948), Article 21, recognises the will of the people as the basis of governmental authority.
+- **Is all power coercion at bottom?** Some realists argue that behind every law stands the threat of force. Hannah Arendt argued the reverse: power arises when people act together, and violence appears where that power is failing. "Power corresponds to the human ability not just to act but to act in concert" (*On Violence*, 1970).
+- **Is power only domination?** Many writers distinguish **power over** others from **power to** achieve things, and **power with** others. A trade union gives workers power to bargain that none has alone.
+- **Can authority exist without democracy?** As a matter of description, yes: people have accepted kings, clerics and parties as rightful. Whether such rule is justified is a separate question. Defenders cite order, tradition, results or religious mandate; democrats answer that rulers need the consent of the ruled, which cannot be known without free choice. Article 21 of the Universal Declaration of Human Rights states that the will of the people shall be the basis of the authority of government.
 
 ## Examples
 
-- **France, 1789**: The French Revolution illustrates a collapse of traditional authority. Louis XVI's claim to rule by divine right lost its hold as economic crisis and new ideas about popular sovereignty spread.
-- **Iran, 1979**: The revolution replaced the Pahlavi monarchy (a mix of traditional and rational-legal authority) with the Islamic Republic, in which Ayatollah Khomeini exercised charismatic and religious authority. The post-revolutionary constitution created institutions of rational-legal authority (a president, a parliament) alongside the position of Supreme Leader (ولی فقیه), which draws on religious authority.
-- **South Africa, 1990–1994**: Nelson Mandela's moral authority, earned through decades of resistance and imprisonment, was widely credited with enabling the peaceful transition from apartheid to democracy.
+- **France, 1789**: fiscal crisis and new ideas of popular sovereignty undermined Louis XVI's claim to rule by divine right; power passed to bodies claiming to speak for the nation.
+- **India, 1930**: in the Salt March, Mahatma Gandhi led people in openly breaking the British salt law. It challenged colonial authority by showing that rule depends on ordinary people's cooperation.
+- **Iran, 1979**: the revolution replaced the Pahlavi monarchy with the Islamic Republic, in which Ayatollah Khomeini combined charismatic and religious authority. The new constitution created elected offices (president, parliament) alongside the Supreme Leader, whose office rests on the doctrine of *velayat-e faqih*, guardianship of the Islamic jurist (see [Iran's political system](../history/modern-iran-political-system)).
+- **Civil resistance**: Erica Chenoweth and Maria Stephan compared campaigns between 1900 and 2006 and found that nonviolent ones succeeded about twice as often as violent ones, largely because they drew more participants and encouraged defections. It is a pattern, not a guarantee.
 
 ## Sources
 
 - Weber, Max. *Economy and Society*. 1922. Edited by Guenther Roth and Claus Wittich. Berkeley: University of California Press, 1978.
-- Nye, Joseph S. "Soft Power." *Foreign Policy*, no. 80 (Autumn 1990): 153–171.
+- Dahl, Robert A. "The Concept of Power." *Behavioral Science* 2, no. 3 (1957): 201–215.
+- Bachrach, Peter, and Morton S. Baratz. "Two Faces of Power." *American Political Science Review* 56, no. 4 (1962): 947–952.
+- Lukes, Steven. *Power: A Radical View*. 2nd ed. Basingstoke: Palgrave Macmillan, 2005.
 - Arendt, Hannah. *On Violence*. New York: Harcourt, 1970.
+- Nye, Joseph S. "Soft Power." *Foreign Policy*, no. 80 (Autumn 1990): 153–171.
+- Strange, Susan. *States and Markets*. London: Pinter, 1988.
+- Chenoweth, Erica, and Maria J. Stephan. *Why Civil Resistance Works*. New York: Columbia University Press, 2011.
 - United Nations. *Universal Declaration of Human Rights*. 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights. Accessed 24 November 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 
 ## Further reading
 
-- Lukes, Steven. *Power: A Radical View*. 2nd ed. Palgrave Macmillan, 2005 — a classic analysis of how power operates, including hidden and structural dimensions.
+- Lukes, Steven. *Power: A Radical View*. 2nd ed. Palgrave Macmillan, 2005 — a short, influential analysis of the hidden sides of power.
 - Previous page: [What is politics?](what-is-politics). Next page: [The state](the-state).

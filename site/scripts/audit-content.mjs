@@ -5,6 +5,7 @@
 import { readFileSync, readdirSync, existsSync, statSync } from "node:fs"
 import { join, dirname, resolve, relative } from "node:path"
 import { fileURLToPath } from "node:url"
+import yaml from "js-yaml"
 
 const root = process.argv[2] ? resolve(process.argv[2]) : resolve(dirname(fileURLToPath(import.meta.url)), "../../content")
 const EN = ["Definition", "Why it matters", "How it works", "Contested points", "Examples", "Sources", "Further reading"]
@@ -46,6 +47,14 @@ function page(file) {
   const fm = /^---\n([\s\S]*?)\n---\n/.exec(text)
   check(!!fm, `${file}: no frontmatter`)
   const front = fm ? fm[1] : ""
+  // An unquoted ": " in a title or description passes the line checks below but stops the build.
+  let yamlError = ""
+  try {
+    yaml.load(front)
+  } catch (e) {
+    yamlError = e.reason
+  }
+  check(!yamlError, `${file}: invalid frontmatter: ${yamlError}`)
   const body = fm ? text.slice(fm[0].length) : text
   check(/^title: .+/m.test(front), `${file}: no title`)
   check(/^description: .{20,}/m.test(front), `${file}: description missing or too short`)

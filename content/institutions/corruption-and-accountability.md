@@ -31,17 +31,25 @@ These pillars operate through two axes:
 - **Vertical accountability**: citizens holding rulers accountable directly from below through free and fair [elections](elections-and-voting-systems), investigative journalism, civil society mobilization, and recall procedures.
 - **Horizontal accountability**: independent state oversight institutions checking power across branches from within: supreme audit courts, anti-corruption ombudsmen, ethics commissions, and independent [judiciaries](judiciary-and-courts).
 
+### Measuring something hidden
+
+Corruption is meant to be secret, so it is hard to count. Court cases show only what was detected and prosecuted: a rise can mean more corruption or better enforcement. The best-known comparison, Transparency International's Corruption Perceptions Index, scores countries from 0 (highly corrupt) to 100 (very clean) using experts' and business people's *perceptions* of public-sector corruption. In the 2025 index, published in February 2026, Denmark scored highest with 89, Singapore scored 84 and the global average was 42. The index does not measure everything, for example the role of financial centres in hiding money from other countries.
+
+Useful safeguards include open budgets and public contracting, asset declarations by officials, registers showing who really owns companies, protection for whistleblowers, independent auditors and courts, and free media. See [public budgets and taxes](public-budget-and-taxes) and [freedom of expression](../rights/freedom-of-expression).
+
 ## Contested points
 
-- **Cultural relativism vs. Universal standards**: some critics argue that what Western observers label "nepotism" or "corruption" in developing nations represents traditional cultural obligations to assist family and kinship networks. Against this, the United Nations Convention Against Corruption (UNCAC, adopted 2003) sets common standards, including on bribery and embezzlement, and had 193 parties as of 22 September 2026. It does not give a single general definition of corruption.
-- **Root cause: State regulation vs. Unregulated markets**: free-market economists argue that excessive state licensing, subsidies, and bureaucratic red tape create artificial monopolies that breed bribery (Robert Klitgaard's formula: *Corruption = Monopoly + Discretion - Accountability*). Conversely, critical political economists argue that unregulated privatization and political campaign spending enable corporate capture of public governance.
-- **Anti-corruption campaigns as political weapons**: in authoritarian and competitive authoritarian regimes, anti-corruption crackdowns are frequently weaponized by ruling elites to purge political rivals, silence dissidents, and consolidate personal power rather than establishing genuine rule of law.
+- **Culture or common standards?** Some argue that gifts or favouring relatives can reflect social obligations that outsiders misread. Others reply that the people who lose out, the applicant without connections or the patient who cannot pay, mind very much, and that such arguments can shield elites. The United Nations Convention against Corruption (UNCAC, adopted 2003) sets common standards, including on bribery and embezzlement, and had 193 parties as of 22 September 2026. It does not give a single general definition of corruption.
+- **Too much state, or too little control of money?** Robert Klitgaard summed up one risk factor as *corruption = monopoly + discretion − accountability* (Klitgaard, 1988). Market-oriented writers conclude that fewer licences and controls mean fewer chances for bribes. Others reply that rushed privatisation and weakly regulated political finance create their own routes to capture.
+- **Clean-up or political weapon?** Anti-corruption drives can be used to remove rivals while allies are spared. Signs to watch for are who is investigated, whether trials are fair and open, and whether rules change for everyone.
+- **Is legal influence corruption?** Lawful donations or lobbying may still give the wealthy outsized influence. Definitions built on law-breaking leave this out. See [interest groups and lobbying](interest-groups-and-lobbying).
 
 ## Examples
 
-- **Singapore**: transformed from a deeply corrupt colonial port in the 1950s into one of the world's least corrupt countries through the independent Corrupt Practices Investigation Bureau (CPIB), competitive market-level salaries for civil servants, and uncompromising enforcement across all political ranks.
-- **Brazil (*Operação Lava Jato* / Operation Car Wash, 2014)**: a massive judicial investigation uncovering billions of dollars in systemic kickbacks between state oil company Petrobras, major construction conglomerates, and top politicians, demonstrating both the power and political vulnerabilities of independent judicial crusades.
-- **Iran**: anti-corruption is a prominent official theme, yet institutional corruption remains widespread, driven by dual state structures, lack of media transparency, and opaque economic holdings controlled by foundations (*bonyads*) and military affiliates. High-profile cases do reach court: in the roughly $2.6 billion bank fraud uncovered in 2011, the main defendant was executed in 2014. Critics argue that without free press oversight and independent civil society, systemic corruption cannot be uprooted.
+- **Singapore**: the Corrupt Practices Investigation Bureau, founded in 1952 and reporting to the Prime Minister, together with a stronger anti-corruption law from 1960, high public salaries and firm enforcement, is widely credited with sharply reducing corruption.
+- **Brazil (Operation Car Wash, *Lava Jato*)**: from 2014, investigators uncovered large bribery schemes involving the state oil company Petrobras, construction firms and politicians. The operation later lost much of its standing: leaked messages raised questions about coordination between the judge, Sergio Moro, and prosecutors; in 2021 the Supreme Court found Moro biased in Lula da Silva's case and Lula's convictions fell; and in 2023 a justice voided evidence from a key Odebrecht agreement. People disagree over whether this mainly corrected judicial abuse or undid real accountability.
+- **South Africa**: a judicial commission chaired by Raymond Zondo, whose final report came in June 2022, documented "state capture" during Jacob Zuma's presidency, including the influence of the Gupta family over state bodies. Critics have since complained that prosecutions have been slow.
+- **Iran**: anti-corruption is a prominent official theme, yet corruption remains widespread; observers point to overlapping centres of power, weak media freedom and opaque economic holdings of foundations (*bonyads*) and military-linked bodies. Large cases do reach court: in a bank fraud of about $2.6 billion uncovered in 2011, the main defendant was executed in 2014. Critics argue that without a free press and independent courts, individual trials cannot remove systemic causes.
 
 ## Sources
 
@@ -51,6 +59,10 @@ These pillars operate through two axes:
 - Johnston, Michael. *Syndromes of Corruption: Wealth, Power, and Democracy*. Cambridge: Cambridge University Press, 2005.
 - United Nations Office on Drugs and Crime. *UNCAC: Signature and ratification status*. https://www.unodc.org/unodc/en/corruption/ratification-status.html (Accessed 8 December 2026).
 - United Nations. *Convention Against Corruption* (UNCAC). 2003. https://www.unodc.org/unodc/en/corruption/uncac.html. Accessed 8 December 2026.
+- Transparency International. "Corruption Perceptions Index 2025: decline in leadership undermining global fight." 10 February 2026. https://www.transparency.org/en/press/corruption-perceptions-index-2025-decline-leadership-undermining-global-fight. Accessed 19 December 2026.
+- "Zondo Commission." *Wikipedia*. https://en.wikipedia.org/wiki/Zondo_Commission. Accessed 19 December 2026.
+- "Operation Car Wash." *Wikipedia*. https://en.wikipedia.org/wiki/Operation_Car_Wash. Accessed 19 December 2026.
+- "Sergio Moro." *Wikipedia*. https://en.wikipedia.org/wiki/Sergio_Moro. Accessed 19 December 2026.
 - Transparency International. "What is corruption?" https://www.transparency.org/en/what-is-corruption. Accessed 8 December 2026.
 - "Iran hangs man convicted of $2.6bn bank scam." *Dawn* (AFP), 2014. https://www.dawn.com/news/1108402. Accessed 8 December 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.

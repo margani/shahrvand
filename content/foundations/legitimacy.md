@@ -1,61 +1,72 @@
 ---
 title: Legitimacy
-description: Legitimacy is the belief that a political authority has the right to govern — the quality that turns raw power into accepted rule.
+description: Legitimacy is the rightfulness of political power, both as people perceive it and as it can be judged against standards.
 ---
 
 ## Definition
 
-Legitimacy is the widespread belief that a political authority — a government, a law, an institution — has the right to govern and that its decisions ought to be obeyed. It is the quality that turns raw [power](power-and-authority) into accepted rule. A government that has legitimacy can govern largely through consent rather than coercion; one that lacks it must rely increasingly on force.
+Legitimacy is the quality of having the **right to rule**. A government, law or institution is legitimate when people accept that it is entitled to make decisions and that those decisions should normally be followed, even by people who dislike them.
+
+The word is used in two ways, and mixing them up causes much confusion:
+
+- **Descriptive** (or sociological): do people actually regard this authority as rightful? This can be studied through surveys, behaviour and interviews.
+- **Normative**: *should* they? Does it meet standards such as consent, fairness and respect for rights?
+
+A government may be widely accepted and still violate basic rights; another may meet every formal standard and be deeply distrusted.
 
 ## Why it matters
 
-Legitimacy determines whether people cooperate with or resist the authorities they live under. High legitimacy lowers the cost of governing: citizens pay taxes, follow laws, and serve in the military without constant compulsion. When legitimacy erodes, the cost of maintaining order rises — through surveillance, censorship, corruption, or violence — and the risk of protest, revolution, or state collapse grows. Understanding legitimacy is therefore essential to understanding political stability and change.
+No government can watch everyone all the time. Where people see authority as rightful, most pay taxes, obey laws and accept election results without being forced. Where they do not, rulers must rely more on surveillance, censorship, payments to supporters and violence. Legitimacy therefore helps explain why some governments survive severe crises and others fall suddenly, though organised force can keep a widely rejected government in place for a long time.
+
+It also shapes everyday cooperation. The psychologist Tom Tyler found, in research on policing and courts in the United States, that people comply with law more when they believe they were treated through fair procedures, not only when they fear punishment.
 
 ## How it works
 
-### Sources of legitimacy
+### Where legitimacy comes from
 
-Legitimacy can rest on different foundations. Building on Max Weber's typology (see [Power and authority](power-and-authority)), political scientists identify several common sources:
+[Weber's three types of authority](power-and-authority), tradition, charisma and legal rules, are three sources. Writers today often add others:
 
-- **Performance legitimacy**: the government delivers economic growth, security, or public services. Some scholars argue that the Chinese Communist Party's post-1978 governance relies heavily on performance legitimacy (Zhao, 2009).
-- **Democratic legitimacy**: the government is chosen by the people through free and fair [elections](../institutions/elections-and-voting-systems) and respects the [rule of law](../rights/rights-and-rule-of-law). Article 21 of the Universal Declaration of Human Rights (1948) states: "The will of the people shall be the basis of the authority of government."
-- **Religious or ideological legitimacy**: the government derives authority from a religious mandate or an ideological vision. The concept of *velayat-e faqih* (ولایت فقیه, guardianship of the jurist) in Iran's 1979 constitution grounds the Supreme Leader's authority in Shia Islamic jurisprudence.
-- **Traditional legitimacy**: the government rests on long-standing custom, as in hereditary monarchies (see Weber's typology in [Power and authority](power-and-authority)).
-- **Legal legitimacy**: authority derives from following established constitutional and legal procedures — a [constitution](../institutions/constitutions) that defines how power is acquired and exercised.
+- **Democratic**: rulers are chosen in free and fair [elections](../institutions/elections-and-voting-systems), can be removed, and respect the [rule of law](../rights/rights-and-rule-of-law).
+- **Performance**: the government delivers growth, order or services. Dingxin Zhao argues that this has mattered greatly in China, from the old idea of the "Mandate of Heaven" to the Communist Party's rule after 1978, and that it is fragile because it depends on continued results.
+- **Religious or ideological**: rule is justified by divine law or a historic mission, as in Iran's doctrine of *velayat-e faqih* (guardianship of the Islamic jurist) or in communist parties' claim to lead the working class.
+- **National**: rulers present themselves as defenders of the [nation](nation-and-nationalism) against outside threats.
 
-In practice, most governments draw on more than one source at once.
+Most governments draw on several at once.
 
-### How legitimacy is lost
+The political scientist David Beetham proposed three tests for legitimate power: it is gained and used according to established **rules**; those rules can be **justified** by beliefs that rulers and ruled share; and there is evidence of **consent** through actions such as voting or swearing allegiance.
 
-Legitimacy is not permanent. Common paths to losing it include:
+David Easton added a useful distinction between **specific support** (satisfaction with what the government is doing now) and **diffuse support** (deeper attachment to the system). A voter may loathe the current government and still defend the constitution.
 
-- **Corruption and self-dealing** that undermine the government's claim to serve the public.
-- **Repression** that is widely seen as disproportionate or unjust.
-- **Economic failure** that destroys performance legitimacy.
-- **Electoral fraud** that discredits democratic legitimacy.
-- **A gap between stated principles and practice** — for example, a government that claims democratic legitimacy but suppresses opposition.
+### How it is lost
+
+Common routes are corruption, electoral fraud, repression seen as unjust, economic or military failure, and a visible gap between proclaimed principles and practice. Loss is often gradual and hidden, because people who fear punishment may keep up appearances. Protest, emigration, very low turnout or defections among officials and security forces can be warning signs, though none proves it alone.
 
 ## Contested points
 
-- **Can authoritarian regimes be legitimate?** This is one of the most debated questions in political science. Some scholars argue that legitimacy requires democratic consent; others contend that regimes may earn genuine popular acceptance through performance, ideology, or tradition, even without competitive elections. The key factual point: the UDHR and the International Covenant on Civil and Political Rights (ICCPR, 1966, Article 25) establish a legal norm that the basis of government authority is the will of the people expressed through periodic and genuine elections. Whether this norm is universally accepted as a moral principle remains debated.
-- **Who decides legitimacy — the people or external observers?** Some theorists define legitimacy descriptively (the population believes the government is rightful) while others define it normatively (the government meets certain ethical standards whether or not people believe it does). Both usages appear in political writing, and confusing them is a common source of misunderstanding.
+- **Can an authoritarian government be legitimate?** Descriptively, some clearly have enjoyed real support through performance, ideology or tradition. But surveys and votes in closed societies are hard to trust, since people may not answer freely. Normatively, many democratic theorists hold that acceptance produced without free information and free choice does not confer a right to rule; defenders of other systems answer that good government, religious truth or order can.
+- **What does international human rights law say?** Article 21 of the Universal Declaration of Human Rights (1948) says the will of the people shall be the basis of government authority, expressed in periodic and genuine elections. The Declaration is not itself a treaty; Article 25 of the International Covenant on Civil and Political Rights (1966) makes a right to vote in genuine periodic elections binding on the states that have joined it. Governments still dispute what "genuine" requires.
+- **Is legality enough?** A government can come to power lawfully and then act in ways many consider illegitimate; a movement can break the law and be widely seen as rightful (see [Protest and civil disobedience](../rights/protest-and-civil-disobedience)).
 
 ## Examples
 
-- **United Kingdom**: the monarchy's legitimacy has evolved from divine right (medieval period) to constitutional and ceremonial tradition (after the Glorious Revolution of 1688), resting today on custom, legal authority, and popular acceptance rather than active political power.
-- **Iran**: the Islamic Republic's legitimacy claims combine religious authority (the doctrine of *velayat-e faqih*), revolutionary charisma, and republican institutions (elections for president and parliament). Critics within and outside Iran dispute whether the system's restrictions on candidates and civil liberties undermine its democratic legitimacy.
-- **European Union**: the EU faces an ongoing "democratic deficit" debate. Critics argue its institutions, especially the European Commission, lack direct democratic legitimacy because commissioners are appointed rather than elected. Defenders point to the directly elected European Parliament and the democratic mandate of member-state governments that sit in the Council.
+- **United Kingdom**: the monarchy once claimed broad rights to govern, with the Stuart kings defending a "divine right". After the revolution of 1688 parliament's supremacy grew, and today the monarch's role rests on law, custom and public acceptance, with little real power.
+- **European Union**: a long debate concerns its "democratic deficit". Critics say citizens cannot easily remove those who make EU policy. Defenders point to the directly elected European Parliament, which must approve the Commission, and to national governments in the Council.
+- **Iran**: the Islamic Republic claims religious, revolutionary and electoral legitimacy. Critics argue that vetting by the Guardian Council empties elections of real choice. Official turnout in the March 2024 parliamentary election was about 41%, then the lowest for such a vote since 1979, after many reformists and moderates were barred; the government presented the vote as a success, while critics read the low turnout as a rejection.
+- **South Africa**: the apartheid government acted through laws, but excluded the majority from making them. The 1994 election gave the state a new basis of consent.
 
 ## Sources
 
 - Weber, Max. *Economy and Society*. 1922. Edited by Guenther Roth and Claus Wittich. Berkeley: University of California Press, 1978.
+- Beetham, David. *The Legitimation of Power*. 2nd ed. London: Palgrave Macmillan, 2013.
+- Easton, David. *A Systems Analysis of Political Life*. New York: Wiley, 1965.
+- Tyler, Tom R. *Why People Obey the Law*. New Haven: Yale University Press, 1990.
+- Zhao, Dingxin. "The Mandate of Heaven and Performance Legitimation in Historical and Contemporary China." *American Behavioral Scientist* 53, no. 3 (2009): 416–433.
 - United Nations. *Universal Declaration of Human Rights*. 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights. Accessed 24 November 2026.
 - United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
-- Zhao, Dingxin. "The Mandate of Heaven and Performance Legitimation in Historical and Contemporary China." *American Behavioral Scientist* 53, no. 3 (2009): 416–433.
-- Beetham, David. *The Legitimation of Power*. 2nd ed. London: Palgrave Macmillan, 2013.
+- Al Jazeera. "Voter turnout hits new low as conservatives dominate Iran's parliament." 4 March 2024. https://www.aljazeera.com/news/2024/3/4/voter-turnout-hits-new-low-as-conservatives-dominate-irans-parliament (Accessed 19 December 2026).
 
 ## Further reading
 
-- Beetham, David. *The Legitimation of Power*. 2nd ed. Palgrave Macmillan, 2013 — a systematic framework for analysing legitimacy across different political systems.
+- Beetham, David. *The Legitimation of Power*. 2nd ed. Palgrave Macmillan, 2013 — a systematic framework for comparing political systems.
 - Weatherford, M. Stephen. "Measuring Political Legitimacy." *American Political Science Review* 86, no. 1 (1992): 149–166.
 - Previous page: [The state](the-state). Next in this path: [Constitutions](../institutions/constitutions).

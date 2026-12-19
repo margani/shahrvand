@@ -1,57 +1,71 @@
 ---
 title: Liberalism
-description: Liberalism is a political tradition centered on individual liberty, the consent of the governed, private property, and equality before the law.
+description: Liberalism is a political tradition centred on individual liberty, limits on power, consent of the governed and equality before the law.
 ---
 
 ## Definition
 
-Liberalism is a foundational political tradition that places the individual and individual liberty at the core of political life. Emerging in Europe during the Enlightenment, liberalism argues that human beings are endowed with fundamental rights that predate governments, and that political [authority](power-and-authority) is legitimate only when based on the consent of the governed. While liberals agree on core values such as constitutional limits on power, tolerance, and the [rule of law](../rights/rights-and-rule-of-law), they diverge significantly regarding the appropriate economic role of the [state](the-state).
+**Liberalism** is a family of political ideas that puts the individual and individual liberty near the centre. Liberals hold that people have equal moral worth, that they should be free to decide how to live as long as they do not harm others, and that political [authority](power-and-authority) must be limited and answerable to those it governs.
+
+The word means different things in different places. In the United States "liberal" often means centre-left. In much of Europe it often suggests support for free markets and civil liberties. In Iran and several other countries it has also been used as a political accusation. In this page it means the whole tradition.
 
 ## Why it matters
 
-Liberal ideas underpin modern constitutional democracy, international human rights law (such as the Universal Declaration of Human Rights, 1948), and global market economies. Principles commonly taken for granted in contemporary democracies — freedom of speech, freedom of religion, representative government, and property rights — owe much to the liberal philosophical tradition.
+Much of the vocabulary of modern constitutional politics comes from liberal thought: rights, consent, constitutions, free speech, religious liberty, an independent judiciary and private property. These ideas are also used and reshaped by people who do not call themselves liberals. Arguments about privacy, censorship, taxes or emergency powers are often arguments about where liberal limits should lie.
 
 ## How it works
 
-### Core philosophical principles
+### Recurring principles
 
-Despite internal variations, liberal thought is organized around several recurring pillars (Locke, 1689; Mill, 1859; Rawls, 1971):
+- **Individualism**: each person counts, and the claims of groups or states do not automatically override theirs.
+- **Liberty**: John Stuart Mill's **harm principle** says that power may rightfully be used against someone's will only to prevent harm to others (Mill, 1859). See [freedom and liberty](freedom-and-liberty).
+- **Consent and limited government**: rulers hold power on trust. A [constitution](../institutions/constitutions), [separation of powers](../institutions/separation-of-powers) and the [rule of law](../rights/rights-and-rule-of-law) restrain them.
+- **Toleration**: a free society will contain different religions and ways of life, and the state should not force one on everyone.
+- **Reason and reform**: problems can be discussed openly and institutions improved.
 
-- **Individualism**: the conviction that the individual human being has primary moral significance, superior to the claims of social collectives, tribes, or states.
-- **Freedom and autonomy**: liberty to act, speak, believe, and worship without arbitrary interference, famously articulated in J.S. Mill's "harm principle" — that power can only be rightfully exercised over any individual against their will to prevent harm to others (Mill, 1859).
-- **Reason and progress**: faith in human rational capability to solve social problems through debate, inquiry, and scientific discovery rather than blind adherence to dogma or custom.
-- **Constitutionalism and consent**: power must be constrained through [constitutions](../institutions/constitutions) and institutional [checks and balances](../institutions/separation-of-powers).
-- **Toleration**: accepting moral, religious, and political pluralism as normal and beneficial in a free society.
+### Classical and social liberalism
 
-### Classical vs. Modern (Social) Liberalism
+- **Classical liberalism**, associated with John Locke (late seventeenth century) and Adam Smith (eighteenth century), stresses a limited state, secure property, free exchange and freedom from interference. Friedrich Hayek and Robert Nozick are later voices close to this strand. Smith also supported some public works and schooling, so "no government" would be a caricature.
+- **Social liberalism** (late nineteenth and twentieth centuries) argues that poverty, ignorance and monopoly can leave people formally free but unable to use their freedom. It supports public education, health and social insurance within a market economy. T. H. Green, L. T. Hobhouse, J. M. Keynes and John Rawls are often placed here, and Mill is seen as a bridge.
 
-Historically, liberalism bifurcated into two major streams regarding economic justice and state power:
+Isaiah Berlin's distinction is often used here: **negative liberty** is freedom from interference; **positive liberty** is being able to direct one's own life. Berlin warned that positive liberty can be abused by rulers who claim to know people's "true" wishes (Berlin, 1958).
 
-- **Classical liberalism**: developed in the 18th and 19th centuries (John Locke, Adam Smith). It favors a "night-watchman state" (strictly limited government confined to defense, police, and contracts), free markets, low taxation, and negative liberty (freedom from state interference).
-- **Modern (social) liberalism**: developed in the late 19th and 20th centuries (John Stuart Mill, John Maynard Keynes, John Rawls). It argues that unrestricted markets can produce extreme poverty, monopolies, and social exclusion, denying disadvantaged citizens the genuine ability to exercise their freedom. Social liberals advocate positive liberty — empowering citizens through state-funded public education, healthcare, and social safety nets.
+Rawls proposed a thought experiment: choose principles for society from behind a "veil of ignorance", not knowing whether you will be rich or poor. He argued that people would choose equal basic liberties first, and allow economic inequalities only if they benefit the worst off (Rawls, 1971). Nozick replied that redistributing justly acquired property violates rights (Nozick, 1974).
 
 ## Contested points
 
-- **Atomism vs. community**: critics from conservative, communitarian, and socialist perspectives argue that liberalism's intense focus on individual autonomy fosters a self-centered society that dissolves family ties, cultural solidarity, and shared civic duties (Sandel, 1982). Liberals reply that individual freedom enables citizens to choose voluntary communities freely without coercion.
-- **Property rights vs. social equality**: classical liberals view private property as an essential barrier protecting individuals from state tyranny. Egalitarians and socialists counter that unfettered private ownership allows wealth concentration that undermines political democracy.
-- **Universalism vs. cultural imperialism**: post-colonial and non-Western critics argue that liberal individualist values reflect specific Western historical experiences and should not be imposed universally. Liberal philosophers counter that the desire for basic bodily autonomy, freedom from torture, and protection against state violence is universal.
+- **The individual and community**: communitarian critics argue that liberalism treats people as if they chose their identities from nowhere and neglects shared duties (Sandel, 1982). Liberals answer that liberty lets people form communities, and leave ones that harm them.
+- **Property and equality**: socialists argue that large differences in wealth become differences in political power. Classical liberals answer that secure property protects independence from the state.
+- **History and exclusion**: many early liberals accepted the exclusion of women, the poor or enslaved people, or defended colonial rule. Critics see this as built into the tradition; defenders argue that excluded groups used liberal principles to claim inclusion.
+- **Universal or Western?** Some argue that liberal individualism reflects a particular European history and should not be imposed. Others reply that wishing not to be tortured, silenced or jailed without cause is not specific to one culture.
+- **Liberalism and democracy** are not identical. Liberalism limits what power may do; democracy concerns who holds it. They can pull apart, as when majorities vote to restrict minority rights. See [democracy](democracy).
 
 ## Examples
 
-- **England, 1689**: the Glorious Revolution and the enactment of the English Bill of Rights established parliamentary supremacy and constitutional constraints on monarchy. John Locke's *Two Treatises of Government*, largely drafted around 1680 during the Exclusion Crisis, was published in 1689 and presented in its preface as a justification of the new king's title.
-- **United States, 1776**: the Declaration of Independence incorporated Lockean liberal principles, asserting that all individuals possess inalienable rights to "life, liberty and the pursuit of happiness," and that governments derive their just powers from the consent of the governed.
-- **Iran, 1906**: the intellectuals and merchants of the Iranian Constitutional Revolution drew heavily on liberal constitutional concepts to establish the Majles and draft the first Fundamental Law, curbing absolute royal despotism (*estebdad*).
+- **England, 1689**: after the Glorious Revolution the Bill of Rights limited royal power and strengthened Parliament. Locke's *Two Treatises of Government*, largely drafted around 1680, was published that year and presented in its preface as supporting the new king's title.
+- **United States, 1776**: the Declaration of Independence spoke of rights to "life, liberty and the pursuit of happiness" and government by consent, while slavery continued.
+- **Latin America, nineteenth century**: liberal parties in Mexico, Colombia and elsewhere fought conservatives over church property, federalism and civil law.
+- **India**: the 1950 constitution combines liberal fundamental rights with social goals and special measures for disadvantaged groups.
+- **Iran, 1906**: the Constitutional Revolution drew on liberal and other ideas, together with religious and merchant grievances, to create an elected parliament (the Majles) and limit royal despotism.
+
+### Reading the word in the news
+
+The word "liberal" changes meaning with place and speaker. In everyday United States politics it usually points to the centre-left. In parts of Europe and Australia it may suggest support for free markets and a smaller state. Some critics use "liberal" for any defender of individual rights, and others for global free-trade economics. When you meet it, check which of these is meant.
+
+It also helps to separate three things that news stories often blend: liberal institutions (independent courts, a free press, limits on power), liberal economic policy (open markets, private property) and socially liberal positions (for example on personal lifestyle choices). A person can support one and doubt another. A government may open its markets while jailing journalists, and a party that wants high taxes may strongly defend free speech. So a claim that "liberalism has failed" needs a follow-up question: which part, judged against what goal, and in what period?
 
 ## Sources
 
 - Locke, John. *Two Treatises of Government*. 1689. Edited by Peter Laslett. Cambridge: Cambridge University Press, 1988.
 - Mill, John Stuart. *On Liberty*. 1859. Edited by Stefan Collini. Cambridge: Cambridge University Press, 1989.
+- Berlin, Isaiah. *Two Concepts of Liberty*. Oxford: Clarendon Press, 1958.
 - Rawls, John. *A Theory of Justice*. Cambridge, MA: Harvard University Press, 1971.
+- Nozick, Robert. *Anarchy, State, and Utopia*. New York: Basic Books, 1974.
 - Sandel, Michael J. *Liberalism and the Limits of Justice*. Cambridge: Cambridge University Press, 1982.
 - Abrahamian, Ervand. *Iran Between Two Revolutions*. Princeton: Princeton University Press, 1982.
 
 ## Further reading
 
-- Gray, John. *Liberalism*. 2nd ed. University of Minnesota Press, 1995 — a concise historical overview of liberal philosophy.
+- Gray, John. *Liberalism*. 2nd ed. University of Minnesota Press, 1995: a concise overview.
 - Rawls, John. *Political Liberalism*. Columbia University Press, 1993.
-- Related topics: [Socialism and social democracy](socialism-and-social-democracy), [Conservatism](conservatism).
+- Related topics: [Socialism and social democracy](socialism-and-social-democracy), [Conservatism](conservatism), [Secularism](secularism), [Freedom of expression](../rights/freedom-of-expression).

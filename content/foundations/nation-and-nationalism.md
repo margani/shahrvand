@@ -1,47 +1,65 @@
 ---
 title: Nation and nationalism
-description: A nation is a collective community sharing identity and political aspirations, while nationalism is the principle that the nation should govern its own state.
+description: A nation is a community that sees itself as a people with political claims; nationalism holds that nations should govern themselves.
 ---
 
 ## Definition
 
-A nation is a group of people who share a common identity, culture, historical memory, and often language, coupled with a shared aspiration for political self-determination. Nationalism is the political ideology and principle asserting that the nation should be the fundamental unit of human social life and that the political and national unit should be congruent — meaning each nation has the rightful claim to its own sovereign [state](the-state). Unlike ethnic identity, which is primarily cultural, national identity is inherently political, seeking institutional self-rule.
+A **nation** is a large group of people who see themselves as belonging together, through some mix of history, language, culture, religion, territory or citizenship, and who claim a right to shape their political future. No single ingredient is necessary: Switzerland has several national languages, and many states share a language without being one nation. In 1882 Ernest Renan argued that a nation rests on shared memories and a present wish to live together (Renan, 1882).
+
+**Nationalism** is the idea that the nation is a central object of loyalty and should govern itself. Ernest Gellner defined it as the principle that the political and the national unit should be congruent (Gellner, 1983).
+
+Keep three words apart. A **[state](the-state)** is a set of institutions that rules a territory. A nation is a people. An **ethnic group** shares a sense of common descent or culture and may or may not claim self-rule. Many states contain several nations, and some nations are spread across several states.
 
 ## Why it matters
 
-Nationalism has been the most powerful political force reshaping the global map over the past three centuries. It dismantled dynastic empires (such as the Austro-Hungarian, Ottoman, and Russian empires), drove 20th-century anti-colonial liberation movements across Asia and Africa, and underpins the modern international system based on the sovereign nation-state. Understanding nationalism is essential for analyzing interstate conflicts, minority secessionist movements, border disputes, immigration debates, and citizenship laws.
+Nationalism helped break up dynastic empires, drove many independence movements and underlies the idea that today's world is made of nation-states. It can build solidarity among strangers who pay taxes for each other, and it can turn neighbours into "outsiders". Debates about borders, secession, migration, language rights and [citizenship](../rights/citizenship) usually involve claims about who the nation is.
 
 ## How it works
 
-### Theories of the nation
+### When did nations appear?
 
-Scholars dispute how and when nations emerged, dividing broadly into three schools of thought (Anderson, 1983; Gellner, 1983; Smith, 1986):
+- **Primordialism** treats nations, or the ties behind them, as very old and deeply felt. Few scholars accept that they are fixed by biology, though such language is common in politics.
+- **Modernism** holds that nations are largely modern. Gellner linked them to industrial society and mass schooling. Benedict Anderson called the nation an "imagined community": members never meet most of one another, yet picture themselves together, helped by print and newspapers (Anderson, 1983). "Imagined" does not mean fake.
+- **Ethno-symbolism**: Anthony D. Smith agreed that modern nations are new in form but argued they build on older myths, memories and symbols (Smith, 1986).
 
-- **Modernism**: views nations as relatively recent constructs of modernity, industrialization, and mass education. Ernest Gellner argued that modern industrial economies required culturally homogeneous populations, compelling states to construct unified national identities (Gellner, 1983). Benedict Anderson famously defined the nation as an "imagined community" — imagined because members will never know most of their fellows, yet maintain a profound mental image of communion made possible by print-capitalism (Anderson, 1983).
-- **Ethno-symbolism**: Anthony D. Smith argued that modern nations are built upon preexisting ethnic cores (*ethnies*) possessing shared myths of descent, historical memories, symbols, and values, rather than being invented out of thin air (Smith, 1986).
-- **Primordialism**: an older view holding that nations are ancient, natural divisions of humanity rooted in biology, language, or ancestral soil. While largely discarded by contemporary social scientists, primordial thinking remains widespread in popular nationalist rhetoric.
+### Civic and ethnic ideas of membership
 
-### Civic vs. Ethnic nationalism
+- **Civic** nationalism ties membership to citizenship and shared institutions.
+- **Ethnic** nationalism ties it to descent, language or inherited culture.
 
-Political scientists commonly distinguish between two contrasting models of nationalism:
+This contrast is often drawn from Hans Kohn's work (Kohn, 1944). It is useful but too neat: most nationalisms mix the two, and civic states can exclude too, while cultural movements can be peaceful and protective.
 
-- **Civic (territorial) nationalism**: defines national membership by shared political values, citizenship, and allegiance to common constitutional principles, regardless of ancestry, ethnicity, or race (e.g., post-revolutionary France, the United States).
-- **Ethnic (cultural) nationalism**: defines national membership by shared ancestry, native language, cultural inheritance, or bloodline, viewing citizenship as an inherited birthright rather than a political choice (e.g., 19th-century German Romantic nationalism).
+### Self-determination
+
+The UN Charter refers to the self-determination of peoples (Article 1), and both human rights covenants of 1966 open with that right. International law also protects the territorial integrity of states (Charter, Article 2). The law does not give every group that calls itself a nation a right to leave a state; outside colonial and some extreme cases, secession is strongly disputed. Autonomy, [federalism](../institutions/federalism-and-unitary-states) and [minority rights](../rights/minority-rights) are ways of meeting claims short of independence. See [sovereignty](sovereignty).
 
 ## Contested points
 
-- **Emancipatory vs. Exclusive**: defenders celebrate nationalism as an engine of democracy and collective self-determination, giving citizens a shared home and solidarity necessary for [welfare state](socialism-and-social-democracy) redistributive policies. Critics counter that nationalism is inherently exclusionary, prone to chauvinism, xenophobia, militarism, and the violent oppression of internal minorities.
-- **National self-determination vs. Territorial integrity**: international law affirms both the right of peoples to self-determination (UN Charter, Article 1; ICCPR, Article 1) and the inviolability of state borders. This creates persistent legal and geopolitical conflicts when sub-state minorities (e.g., Kurds, Catalans, Scots) seek independent statehood against sovereign central governments.
-- **Can nationalism survive globalization?** Globalists predicted that transnational economic integration, digital communication, and international governance (e.g., the European Union) would erode national attachments. Instead, recent decades have witnessed a sharp resurgence of nationalist movements reasserting sovereignty and border control.
+- **Liberating or excluding?** Supporters point to resistance to empire and to the solidarity that democracy needs. Critics point to chauvinism, war, ethnic cleansing and pressure on minorities. Both have historical cases; what matters is who counts as a member and how others are treated.
+- **Patriotism and nationalism**: some use "patriotism" for love of one's country without hostility to others, and "nationalism" for the hostile kind. Scholars of nationalism do not all accept the split, since it can become "ours is patriotism, theirs is nationalism".
+- **Who decides?** A referendum on independence raises the question of who may vote, what majority is needed, and what happens to minorities within the new state.
+- **Globalisation**: trade, migration and international bodies were expected by some to weaken national loyalty. National politics remains strong, and scholars disagree whether recent movements are a reaction or a continuity.
 
 ## Examples
 
-- **Anti-colonial revolutions, mid-20th century**: movements across India, Algeria, and Southeast Asia mobilized nationalist anti-imperialist solidarity to overthrow European colonial dominance and establish independent states.
-- **Breakup of Yugoslavia, 1990s**: the collapse of federal communist rule unleashed aggressive ethnic nationalism among Serbs, Croats, and Bosniaks, resulting in devastating wars, ethnic cleansing, and state fragmentation.
-- **Iran**: Iranian national identity represents a complex synthesis of pre-Islamic heritage, Persian linguistic and literary traditions, Shia religious culture, and anti-colonial sovereignty. Modern Iranian nationalism was articulated during the 1906 Constitutional Revolution and reached peak popular mobilization under Mohammad Mossadegh during the 1951–1953 nationalization of oil, defending sovereign rights against foreign concessionary dominance.
+- **Anti-colonial movements**: in India, Algeria, Vietnam and much of Africa, national claims were used against European rule. Many new states then had to build a shared identity within borders drawn by colonisers. See [colonialism and decolonisation](../world/colonialism-and-decolonisation).
+- **Scotland**: in a 2014 referendum agreed with the UK government, voters chose to stay in the United Kingdom.
+- **Catalonia**: a 2017 independence referendum was held despite a ruling by Spain's Constitutional Court; the dispute led to prosecutions and political crisis.
+- **Yugoslavia, 1990s**: the break-up brought wars and ethnic cleansing, with crimes committed by more than one side and on very different scales. International courts found that genocide was committed at Srebrenica in 1995.
+- **Kurds**: a large people living mainly across Turkey, Iraq, Iran and Syria, with movements seeking goals from language rights and autonomy to independence.
+- **Iran**: national identity draws on pre-Islamic history, Persian language and literature, Shia Islam and resistance to foreign domination, in a country with many languages and ethnic communities, including Azerbaijanis, Kurds, Lurs, Arabs and Baluch. The weight given to each element is politically disputed. Mossadegh's oil nationalisation in 1951 is a key moment of modern Iranian nationalism.
+
+### Reading the word in the news
+
+Words such as "the nation", "the people" and "the national interest" often sound as if their meaning were obvious. Ask who is included. Does the speaker mean all citizens, or only those who share a language, religion or ancestry? Are minorities and naturalised citizens described as full members or as guests?
+
+Then separate three things: love of one's country, a demand for self-government, and a claim that one group ranks above others. A football crowd waving flags, a movement asking for a referendum and a campaign to strip a minority of citizenship may all be called "nationalist", but they differ greatly in what they ask and whom they harm. In territorial disputes, watch the vocabulary too. The choice between two names for one place, or between "separatists" and "independence movement", can already take a side. A careful report says which side uses which term, and states what international bodies or courts have decided, if anything.
 
 ## Sources
 
+- Renan, Ernest. "What Is a Nation?" Lecture at the Sorbonne, 1882.
+- Kohn, Hans. *The Idea of Nationalism*. New York: Macmillan, 1944.
 - Anderson, Benedict. *Imagined Communities: Reflections on the Origin and Spread of Nationalism*. London: Verso, 1983.
 - Gellner, Ernest. *Nations and Nationalism*. Oxford: Blackwell, 1983.
 - Smith, Anthony D. *The Ethnic Origins of Nations*. Oxford: Blackwell, 1986.
@@ -52,4 +70,4 @@ Political scientists commonly distinguish between two contrasting models of nati
 
 - Hobsbawm, Eric. *Nations and Nationalism since 1780: Programme, Myth, Reality*. Cambridge University Press, 1990.
 - Smith, Anthony D. *Nationalism: Theory, Ideology, History*. 2nd ed. Polity Press, 2010.
-- Related topic: [The state](the-state).
+- Related topics: [The state](the-state), [Sovereignty](sovereignty), [Genocide and atrocity crimes](../world/genocide-and-atrocity-crimes).

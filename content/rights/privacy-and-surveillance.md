@@ -24,20 +24,25 @@ Privacy is often discussed under four overlapping headings:
 
 ### Targeted vs. Mass surveillance
 
-- **Targeted surveillance**: lawful monitoring directed at a specific named individual suspected of a serious crime or espionage, authorized by an independent judge via a specific, time-limited judicial warrant based on probable cause.
-- **Mass surveillance (Bulk interception)**: indiscriminate, dragnet collection and algorithmic analysis of the electronic communications and metadata of millions of innocent citizens without individual suspicion or judicial warrants (uncovered globally by whistleblower Edward Snowden in 2013).
+- **Targeted surveillance**: monitoring directed at particular people or devices because of a specific suspicion. In a rights-respecting system it needs a clear law, a defined and serious purpose, a time limit and authorisation or review by an independent body, ideally a judge.
+- **Mass surveillance (bulk interception)**: collecting communications or metadata (who contacted whom, when and from where) on a large scale without suspecting each person, then searching them. Some states authorise it by law for foreign intelligence; critics say it treats everyone as a suspect. Edward Snowden's disclosures in 2013 revealed the scale of such programmes run by the US and its partners. In *Big Brother Watch and Others v. the United Kingdom* (2021), the European Court of Human Rights held that bulk interception is not forbidden as such, but needs safeguards from start to finish, including independent authorisation and later review; it found the UK regime then in force violated the right to privacy.
+
+### Tests for lawful interference
+Human rights bodies ask whether an intrusion has a clear legal basis, serves a legitimate aim, is necessary and proportionate, and can be challenged by the person affected.
 
 ## Contested points
 
-- **Security vs. Liberty**: the primary justification offered by intelligence and police agencies for expansive surveillance powers is preventing terrorism, child exploitation, and cyber warfare. Civil liberties advocates counter that indiscriminate mass surveillance fails to stop attacks while systematically dismantling the constitutional presumption of innocence.
-- **End-to-End Encryption**: governments frequently demand legal backdoors or client-side scanning to intercept encrypted messaging (e.g., Signal, WhatsApp) for national security investigations. Cryptographers and human rights defenders reply that backdoors mathematically undermine cybersecurity for all users, leaving activists, journalists, and banks vulnerable to hostile state hackers.
+- **Security vs. Liberty**: the primary justification offered by intelligence and police agencies for expansive surveillance powers is preventing terrorism, child exploitation and cyber attacks, and they argue that some threats cannot be found without access to data. Civil liberties advocates question how much mass collection actually adds and warn that powers built for emergencies tend to be used against journalists, opponents and minorities.
+- **End-to-End Encryption**: governments frequently demand legal backdoors or client-side scanning to intercept encrypted messaging (e.g., Signal, WhatsApp) for national security investigations. Cryptographers and human rights defenders reply that backdoors mathematically undermine cybersecurity for all users, leaving activists, journalists, and banks vulnerable to hostile state hackers. In the European Union, a proposed law on detecting child sexual abuse material (dubbed "chat control" by critics), first put forward in 2022, was still under negotiation as of December 2026, with detection duties the main sticking point.
+- **Spyware and face recognition**: tools such as Pegasus, which can take over a phone, and cameras that identify faces in a crowd raise the question of whether some technologies can be regulated or should be banned. Supporters cite serious crime; opponents point to documented targeting of journalists and activists.
 - **Surveillance Capitalism**: social theorist Shoshana Zuboff (2019) argues that digital tech monopolies have built a new economic order based on extracting behavioral data from private online lives, using algorithmic prediction models to shape consumer and voter behavior without democratic oversight.
 
 ## Examples
 
 - **Stasi in East Germany (1950–1989)**: the Ministry for State Security built one of the most pervasive domestic surveillance apparatuses on record: by 1989 it had about 91,000 full-time staff and about 189,000 unofficial collaborators (*Inoffizielle Mitarbeiter*).
-- **European Union (GDPR, 2018)**: the General Data Protection Regulation established the world's most rigorous legal framework for informational privacy, giving citizens rights to access, correct, and delete personal data ("right to be forgotten") backed by massive regulatory fines.
-- **Iran**: digital surveillance and communication interception are institutionalized across state telecommunications. The government has developed a "National Information Network" (*Shabakeh-ye Melli-ye Ettela'at*), allowing central authorities to throttle or disconnect international internet access during protests, track citizen traffic on state-approved domestic messaging platforms, and monitor mobile geolocation through state telecom providers.
+- **European Union (GDPR)**: the General Data Protection Regulation, adopted in 2016 and applied since May 2018, is widely regarded as one of the strongest data protection laws. It gives people rights to see, correct and, in certain cases, erase their personal data, with large fines for breaches. Erasure is not absolute: it is weighed against freedom of expression and other interests.
+- **China (Xinjiang)**: a 2022 assessment by the UN human rights office described sweeping surveillance of Uyghurs and other predominantly Muslim groups in Xinjiang as part of a pattern of serious violations. China rejected the assessment.
+- **Iran**: digital surveillance and communication interception are institutionalized across state telecommunications. The government has developed a "National Information Network" (*Shabakeh-ye Melli-ye Ettela'at*), allowing central authorities to throttle or disconnect international internet access during protests, track citizen traffic on state-approved domestic messaging platforms, and monitor mobile geolocation through state telecom providers. During the January 2026 protests the authorities imposed a nationwide communications shutdown; Freedom House scored Iran's internet freedom 9 out of 100 in 2026.
 
 ## Sources
 
@@ -47,12 +52,17 @@ Privacy is often discussed under four overlapping headings:
 - United Nations. *International Covenant on Civil and Political Rights* (Article 17). 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - UN General Assembly. Resolution 68/167: *The right to privacy in the digital age*. 2013. https://undocs.org/A/RES/68/167. Accessed 24 November 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
-- Bundesarchiv. *Hauptamtlicher Mitarbeiter* (MfS-Lexikon). https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/hauptamtlicher-mitarbeiter/ (Accessed 8 December 2026).
-- Bundesarchiv, Stasi Records Archive. *The Unofficial Collaborators of the MfS*. https://www.bundesarchiv.de/en/stasi-records-archive/education/what-was-the-state-security/the-unofficial-collaborators-of-the-mfs/ (Accessed 8 December 2026).
+- Bundesarchiv. *Hauptamtlicher Mitarbeiter* (MfS-Lexikon). https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/hauptamtlicher-mitarbeiter/ (Accessed 19 December 2026).
+- Bundesarchiv, Stasi Records Archive. *The Unofficial Collaborators of the MfS*. https://www.bundesarchiv.de/en/stasi-records-archive/education/what-was-the-state-security/the-unofficial-collaborators-of-the-mfs/ (Accessed 19 December 2026).
 - Freedom House. *Freedom on the Net 2025: Iran*. 2025. https://freedomhouse.org/country/iran/freedom-net/2025 (Accessed 8 December 2026).
+- European Court of Human Rights (Grand Chamber). *Big Brother Watch and Others v. the United Kingdom*, nos. 58170/13, 62322/14 and 24960/15, judgment of 25 May 2021.
+- European Union. *Regulation (EU) 2016/679 (General Data Protection Regulation)*. 2016.
+- Office of the UN High Commissioner for Human Rights. *OHCHR Assessment of Human Rights Concerns in the Xinjiang Uyghur Autonomous Region, People's Republic of China*. 31 August 2022.
+- "Chat Control." *Wikipedia*. https://en.wikipedia.org/wiki/Chat_Control. Accessed 19 December 2026.
+- Freedom House. *Freedom on the Net 2026: Iran*. 2026. https://freedomhouse.org/country/iran/freedom-net/2026. Accessed 19 December 2026.
 
 ## Further reading
 
 - Zuboff, Shoshana. *The Age of Surveillance Capitalism*. PublicAffairs, 2019 — definitive analysis of commercial digital tracking.
 - Greenwald, Glenn. *No Place to Hide: Edward Snowden, the NSA, and the U.S. Surveillance State*. Metropolitan Books, 2014.
-- Related topics: [Human rights law](human-rights-law), [Freedom of expression](freedom-of-expression).
+- Related topics: [Human rights law](human-rights-law), [Freedom of expression](freedom-of-expression), [Fair trial and due process](fair-trial-and-due-process).
