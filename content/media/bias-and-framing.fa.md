@@ -60,7 +60,7 @@ description: گزینش، واژه و تصویر چگونه معنای یک خب
 - Graetz, Michael J., and Ian Shapiro. *Death by a Thousand Cuts: The Fight over Taxing Inherited Wealth*. Princeton: Princeton University Press, 2005. https://press.princeton.edu/books/hardcover/9780691121932/death-by-a-thousand-cuts (Accessed 24 November 2026).
 - Human Rights Watch. *A Threshold Crossed: Israeli Authorities and the Crimes of Apartheid and Persecution*. April 2021.
 - Amnesty International. "Israel's apartheid against Palestinians." February 2022. https://www.amnesty.org/en/latest/news/2022/02/israels-apartheid-against-palestinians/ (Accessed 19 December 2026).
-- NPR. Report on Israel's rejection of Amnesty's apartheid finding. 1 February 2022. https://www.npr.org/2022/02/01/1077291879/israel-apartheid-state-amnesty-international%20 (Accessed 19 December 2026).
+- NPR. Report on Israel's rejection of Amnesty's apartheid finding. 1 February 2022. https://www.npr.org/2022/02/01/1077291879/israel-apartheid-state-amnesty-international (Accessed 19 December 2026).
 - Al Jazeera. "Iran's Khamenei blames Israel, US in first comments on protests." 3 October 2022. https://www.aljazeera.com/news/2022/10/3/irans-khamenei-blames-israel-us-in-first-comments-on-protests (Accessed 8 December 2026).
 - Human Rights Watch. "Iran: Security Forces Fire On, Kill Protesters." 5 October 2022. https://www.hrw.org/news/2022/10/05/iran-security-forces-fire-kill-protesters (Accessed 8 December 2026).
 

@@ -40,17 +40,18 @@ description: تورم و بیکاری چه چیزی را می‌سنجند، ا�
 
 **۲۰۲۴**: پس از موج گرانی ۲۰۲۱ تا ۲۰۲۳، احزاب حاکم در چند انتخابات، از جمله در آمریکا و بریتانیا، جایگاه از دست دادند، هرچند علت‌ها یکسان نبود و برخی دولت‌های مستقر، مانند مکزیک، آشکارا پیروز شدند.
 
-**ایران** در بخش بزرگی از پنج دهه‌ی گذشته تورم بالا داشته است؛ کسری بودجه، مشکلات بانکی، رشد نقدینگی، سقوط ارزش پول و [تحریم‌ها](sanctions) از عوامل آن‌اند و بر سر وزن هر یک بحث هست. در آبان ۱۳۹۸ افزایش ناگهانی قیمت سوخت اعتراضاتی سراسری برانگیخت که به‌خشونت سرکوب شد. در ۷ دی ۱۴۰۴ (۲۸ دسامبر ۲۰۲۵) سقوط ارزش پول موج تازه‌ای از اعتراض را آغاز کرد؛ شورای عالی امنیت ملی شمار کشته‌شدگان سرکوب را ۳۱۱۷ نفر اعلام کرد، در حالی که گزارشگر ویژه‌ی سازمان ملل گفت دست‌کم ۵۰۰۰ نفر کشته شده‌اند. مرکز آمار ایران گزارش داد که در ماه آبان ۱۴۰۵ (۲۳ اکتبر تا ۲۱ نوامبر ۲۰۲۶) قیمت‌های مصرف‌کننده ۹۱ درصد و قیمت خوراکی‌ها، آشامیدنی‌ها و دخانیات ۱۱۴ درصد بالاتر از یک سال پیش بود.
+**ایران** در بخش بزرگی از پنج دهه‌ی گذشته تورم بالا داشته است؛ کسری بودجه، مشکلات بانکی، رشد نقدینگی، سقوط ارزش پول و [تحریم‌ها](sanctions) از عوامل آن‌اند و بر سر وزن هر یک بحث هست. در آبان ۱۳۹۸ افزایش ناگهانی قیمت سوخت اعتراضاتی سراسری برانگیخت که به‌خشونت سرکوب شد. در ۷ دی ۱۴۰۴ (۲۸ دسامبر ۲۰۲۵) سقوط ارزش پول موج تازه‌ای از اعتراض را آغاز کرد؛ شورای عالی امنیت ملی در ۱ بهمن ۱۴۰۴ (۲۱ ژانویه‌ی ۲۰۲۶) شمار کشته‌شدگان سرکوب را ۳۱۱۷ نفر اعلام کرد، در حالی که مای ساتو، گزارشگر ویژه‌ی سازمان ملل درباره‌ی ایران، پیش‌تر در ۲۶ دی (۱۶ ژانویه) گفته بود دست‌کم ۵۰۰۰ نفر کشته شده‌اند؛ عفو بین‌الملل می‌گوید شمار واقعی احتمالاً بیشتر است. مرکز آمار ایران گزارش داد که در ماه آبان ۱۴۰۵ (۲۳ اکتبر تا ۲۱ نوامبر ۲۰۲۶) قیمت‌های مصرف‌کننده نسبت به همین ماه در سال قبل (تورم «نقطه‌به‌نقطه») ۹۱ درصد و قیمت خوراکی‌ها، آشامیدنی‌ها و دخانیات ۱۱۴ درصد بالاتر بود.
 
 ## منابع
 - Friedman, Milton. *The Counter-Revolution in Monetary Theory*. London: Institute of Economic Affairs, 1970.
 - Blinder, Alan S. *Central Banking in Theory and Practice*. Cambridge: MIT Press, 1998.
 - Weber, Isabella M., and Evan Wasner. "Sellers' Inflation, Profits and Conflict: Why Can Large Firms Hike Prices in an Emergency?" *Review of Keynesian Economics*, Vol. 11, No. 2, 2023, pp. 183–213.
+- Wikipedia. "Hyperinflation in the Weimar Republic." https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic (Accessed 19 December 2026).
 - Federal Reserve History. "Recession of 1981–82." https://www.federalreservehistory.org/essays/recession-of-1981-82 (Accessed 19 December 2026).
 - Al Jazeera. "One killed as protests erupt after Iran hikes petrol prices." 16 November 2019. https://www.aljazeera.com/news/2019/11/protests-erupt-iran-hikes-petrol-prices-191116092855017.html (Accessed 8 December 2026).
 - Amnesty International. *Iran: Details of 321 deaths in crackdown on November 2019 protests*. 2020. https://www.amnesty.org/en/documents/mde13/2308/2020/en/ (Accessed 8 December 2026).
 - Amnesty International. "What happened at the protests in Iran?" 26 January 2026, updated 27 February 2026. https://www.amnesty.org/en/latest/news/2026/01/what-happened-at-the-protests-in-iran/ (Accessed 19 December 2026).
-- ShabtabNews. "Iran's Inflation Reaches 91% as Food Prices More Than Double." 3 December 2026. https://english.shabtabnews.com/2026/12/03/irans-inflation-reaches-91-as-food-prices-more-than-double/ (Accessed 19 December 2026).
+- ShabtabNews (republishing IranWire). "Iran's Inflation Reaches 91% as Food Prices More Than Double." 3 December 2026. https://english.shabtabnews.com/2026/12/03/irans-inflation-reaches-91-as-food-prices-more-than-double/ (Accessed 19 December 2026).
 
 ## مطالعه‌ی بیشتر
 - Ferguson, Niall. *The Cash Nexus: Money and Power in the Modern World, 1700–2000*. New York: Basic Books, 2001.

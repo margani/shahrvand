@@ -51,7 +51,7 @@ description: بودجه‌ی عمومی و مالیات پایه‌های مال
 ## نمونه‌ها
 
 - **انگلستان**: تلاش‌های چارلز اول برای گرفتن پول بدون رضایت پارلمان از علت‌های جنگ داخلی بود؛ «منشور حقوق» ۱۶۸۹ اعلام کرد که گرفتن پول برای تاج‌وتخت به ادعای امتیاز شاهی و بدون تصویب پارلمان غیرقانونی است.
-- **دانمارک و سوئد**: مالیات‌های بالا هزینه‌ی خدمات عمومی و بیمه‌های اجتماعی گسترده را می‌دهد. بنا بر سازمان همکاری و توسعه‌ی اقتصادی (OECD)، درآمد مالیاتی دانمارک در ۲۰۲۵ معادل ۴۳٫۷ درصد تولید ناخالص داخلی و سوئد در ۲۰۲۴ حدود ۴۱ درصد (رقم اولیه) بود، در برابر میانگین ۳۴٫۲ درصدی کشورهای عضو در ۲۰۲۵.
+- **دانمارک و سوئد**: مالیات‌های بالا هزینه‌ی خدمات عمومی و بیمه‌های اجتماعی گسترده را می‌دهد. بنا بر سازمان همکاری و توسعه‌ی اقتصادی (OECD)، درآمد مالیاتی در ۲۰۲۵ در دانمارک ۴۳٫۷ درصد و در سوئد ۴۰٫۶ درصد تولید ناخالص داخلی بود، در برابر میانگین ۳۴٫۲ درصدی کشورهای عضو (ارقام اولیه).
 - **ایالات متحده**: اگر کنگره قانون‌های هزینه یا تمدید موقت را به‌موقع تصویب نکند، بخش‌هایی از دولت تعطیل می‌شود. تعطیلی ۱ اکتبر تا ۱۲ نوامبر ۲۰۲۵ چهل‌وسه روز طول کشید و در آن زمان طولانی‌ترین تعطیلی کامل تاریخ کشور بود.
 - **پورتو آلگره، برزیل**: «بودجه‌ریزی مشارکتی»، آغازشده در ۱۹۸۹، به ساکنان امکان داد در تعیین اولویت‌های سرمایه‌گذاری سهیم شوند. ببینید: [حکومت محلی](local-government).
 - **ایران**: درآمد نفت و گاز سال‌ها هزینه‌ی یارانه‌ها، اشتغال دولتی و مخارج امنیتی را تأمین کرده است. نوسان قیمت نفت و تحریم‌های بین‌المللی به کسری پایدار، تأمین مالی از راه خلق پول و تورم بالا دامن زده و اصلاح یارانه‌ها پیوسته مایه‌ی کشمکش سیاسی است.
@@ -63,7 +63,7 @@ description: بودجه‌ی عمومی و مالیات پایه‌های مال
 - Ross, Michael L. "Does Oil Hinder Democracy?" *World Politics* 53, no. 3 (2001): 325–361.
 - Haber, Stephen, and Victor Menaldo. "Do Natural Resources Fuel Authoritarianism? A Reappraisal of the Resource Curse." *American Political Science Review* 105, no. 1 (2011): 1–26.
 - OECD. *Revenue Statistics 2026: Denmark*. https://www.oecd.org/en/publications/revenue-statistics-2026_fa604a27-en/denmark_402b9695-en.html. Accessed 19 December 2026.
-- OECD. *Revenue Statistics 2025* (brochure, Sweden figure for 2024). https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-tax-revenues/revenue-statistics-highlights-brochure.pdf. Accessed 19 December 2026.
+- OECD. *Revenue Statistics 2026: Convergence of Tax Revenues* (highlights brochure). https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-tax-revenues/revenue-statistics-highlights-brochure.pdf. Accessed 19 December 2026.
 - International Budget Partnership. "Open Budget Survey." https://internationalbudget.org/open-budget-survey. Accessed 19 December 2026.
 - "2025 United States federal government shutdown." *Wikipedia*. https://en.wikipedia.org/wiki/2025_United_States_federal_government_shutdown. Accessed 19 December 2026.
 - World Resources Institute. "Porto Alegre: Participatory Budgeting and the Challenge of Sustaining Transformative Change." 2018. https://www.wri.org/research/porto-alegre-participatory-budgeting-and-challenge-sustaining-transformative-change. Accessed 19 December 2026.

@@ -51,7 +51,7 @@ Openness matters too. The International Budget Partnership's Open Budget Survey 
 ## Examples
 
 - **England**: Charles I's attempts to levy money without parliament's consent were among the causes of the Civil War; the Bill of Rights of 1689 declared that levying money for the Crown by pretence of prerogative, without grant of Parliament, is illegal.
-- **Denmark and Sweden**: high taxes pay for extensive public services and social insurance. According to the OECD, Denmark's tax revenue was 43.7% of GDP in 2025 and Sweden's about 41% in 2024 (a provisional figure), compared with an OECD average of 34.2% in 2025.
+- **Denmark and Sweden**: high taxes pay for extensive public services and social insurance. According to the OECD, tax revenue in 2025 was 43.7% of GDP in Denmark and 40.6% in Sweden, compared with an OECD average of 34.2% (provisional figures).
 - **United States**: if Congress does not pass the spending laws or a temporary extension in time, parts of the government close. A shutdown from 1 October to 12 November 2025 lasted 43 days, then the longest full shutdown in the country's history.
 - **Porto Alegre, Brazil**: "participatory budgeting", begun in 1989, let residents help set investment priorities. See [local government](local-government).
 - **Iran**: oil and gas revenue has long financed subsidies, public employment and security spending. Swings in oil prices and international sanctions have contributed to persistent deficits, monetary financing and high inflation, and subsidy reform is a recurring source of political conflict.
@@ -63,7 +63,7 @@ Openness matters too. The International Budget Partnership's Open Budget Survey 
 - Ross, Michael L. "Does Oil Hinder Democracy?" *World Politics* 53, no. 3 (2001): 325–361.
 - Haber, Stephen, and Victor Menaldo. "Do Natural Resources Fuel Authoritarianism? A Reappraisal of the Resource Curse." *American Political Science Review* 105, no. 1 (2011): 1–26.
 - OECD. *Revenue Statistics 2026: Denmark*. https://www.oecd.org/en/publications/revenue-statistics-2026_fa604a27-en/denmark_402b9695-en.html. Accessed 19 December 2026.
-- OECD. *Revenue Statistics 2025* (brochure, Sweden figure for 2024). https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-tax-revenues/revenue-statistics-highlights-brochure.pdf. Accessed 19 December 2026.
+- OECD. *Revenue Statistics 2026: Convergence of Tax Revenues* (highlights brochure). https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-tax-revenues/revenue-statistics-highlights-brochure.pdf. Accessed 19 December 2026.
 - International Budget Partnership. "Open Budget Survey." https://internationalbudget.org/open-budget-survey. Accessed 19 December 2026.
 - "2025 United States federal government shutdown." *Wikipedia*. https://en.wikipedia.org/wiki/2025_United_States_federal_government_shutdown. Accessed 19 December 2026.
 - World Resources Institute. "Porto Alegre: Participatory Budgeting and the Challenge of Sustaining Transformative Change." 2018. https://www.wri.org/research/porto-alegre-participatory-budgeting-and-challenge-sustaining-transformative-change. Accessed 19 December 2026.

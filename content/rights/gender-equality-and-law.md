@@ -45,7 +45,7 @@ Violence shows both progress and reversal. The Council of Europe's Istanbul Conv
 - *Frontiero v. Richardson*, 411 U.S. 677 (1973). https://supreme.justia.com/cases/federal/us/411/677/ (Accessed 24 November 2026).
 - World Bank. "Women's Economic-Opportunity Laws Only Half-Enforced Globally." Press release, 24 February 2026. https://www.worldbank.org/en/news/press-release/2026/02/24/women-s-economic-opportunity-laws-only-half-enforced-globally. Accessed 19 December 2026.
 - *Craig v. Boren*, 429 U.S. 190 (1976). https://www.law.cornell.edu/supremecourt/text/429/190 (Accessed 8 December 2026).
-- Parliament of Rwanda. "63.75% of Rwanda's Parliament is women." https://www.parliament.gov.rw/parliement-card-details/6375-of-rwandas-parliament-is-women (Accessed 8 December 2026).
+- Parliament of Rwanda. "63.75% of Rwanda's Parliament is women." https://www.parliament.gov.rw/parliement-card-details/6375-of-rwandas-parliament-is-women (Accessed 19 December 2026).
 - Republic of Rwanda. *Law No. 59/2008 on Prevention and Punishment of Gender-Based Violence*. 2008. https://www.refworld.org/node/67903 (Accessed 8 December 2026).
 - Islamic Republic of Iran. *Civil Code*, Articles 907 (inheritance), 1043 (father's permission for marriage) and 1133 (divorce).
 - Human Rights Watch. *"It's a Men's Club": Discrimination Against Women in Iran's Job Market*. New York: Human Rights Watch, 2017. https://www.hrw.org/report/2017/05/25/its-mens-club/discrimination-against-women-irans-job-market (Accessed 8 December 2026).

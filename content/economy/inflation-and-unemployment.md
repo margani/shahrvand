@@ -40,17 +40,18 @@ There is also a moral argument: how much unemployment is an acceptable price for
 
 **2024**: after the 2021–23 price surge, governing parties lost ground in several elections, including in the United States and Britain, although causes differed and some incumbents, as in Mexico, won clearly.
 
-**Iran** has had high inflation for much of the past five decades, driven by budget deficits, banking problems, money growth, currency depreciation and [sanctions](sanctions), with debate over their relative weight. In November 2019 a sudden fuel price rise set off nationwide protests that were violently suppressed. On 28 December 2025 a currency collapse sparked a new wave of protests; the Supreme National Security Council put the death toll of the crackdown at 3,117, while a UN special rapporteur said at least 5,000 had been killed. The Statistical Centre of Iran reported that for the month from 23 October to 21 November 2026 consumer prices were 91% higher than a year earlier, and food, drink and tobacco prices 114% higher.
+**Iran** has had high inflation for much of the past five decades, driven by budget deficits, banking problems, money growth, currency depreciation and [sanctions](sanctions), with debate over their relative weight. In November 2019 a sudden fuel price rise set off nationwide protests that were violently suppressed. On 28 December 2025 a currency collapse sparked a new wave of protests; on 21 January 2026 the Supreme National Security Council put the death toll of the crackdown at 3,117, while the UN special rapporteur on Iran, Mai Sato, had said on 16 January that at least 5,000 had been killed; Amnesty International says the true number is likely higher. The Statistical Centre of Iran reported that for the month from 23 October to 21 November 2026 consumer prices were 91% higher than in the same month a year earlier ("point-to-point" inflation), and food, drink and tobacco prices 114% higher.
 
 ## Sources
 - Friedman, Milton. *The Counter-Revolution in Monetary Theory*. London: Institute of Economic Affairs, 1970.
 - Blinder, Alan S. *Central Banking in Theory and Practice*. Cambridge: MIT Press, 1998.
 - Weber, Isabella M., and Evan Wasner. "Sellers' Inflation, Profits and Conflict: Why Can Large Firms Hike Prices in an Emergency?" *Review of Keynesian Economics*, Vol. 11, No. 2, 2023, pp. 183–213.
+- Wikipedia. "Hyperinflation in the Weimar Republic." https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic (Accessed 19 December 2026).
 - Federal Reserve History. "Recession of 1981–82." https://www.federalreservehistory.org/essays/recession-of-1981-82 (Accessed 19 December 2026).
 - Al Jazeera. "One killed as protests erupt after Iran hikes petrol prices." 16 November 2019. https://www.aljazeera.com/news/2019/11/protests-erupt-iran-hikes-petrol-prices-191116092855017.html (Accessed 8 December 2026).
 - Amnesty International. *Iran: Details of 321 deaths in crackdown on November 2019 protests*. 2020. https://www.amnesty.org/en/documents/mde13/2308/2020/en/ (Accessed 8 December 2026).
 - Amnesty International. "What happened at the protests in Iran?" 26 January 2026, updated 27 February 2026. https://www.amnesty.org/en/latest/news/2026/01/what-happened-at-the-protests-in-iran/ (Accessed 19 December 2026).
-- ShabtabNews. "Iran's Inflation Reaches 91% as Food Prices More Than Double." 3 December 2026. https://english.shabtabnews.com/2026/12/03/irans-inflation-reaches-91-as-food-prices-more-than-double/ (Accessed 19 December 2026).
+- ShabtabNews (republishing IranWire). "Iran's Inflation Reaches 91% as Food Prices More Than Double." 3 December 2026. https://english.shabtabnews.com/2026/12/03/irans-inflation-reaches-91-as-food-prices-more-than-double/ (Accessed 19 December 2026).
 
 ## Further reading
 - Ferguson, Niall. *The Cash Nexus: Money and Power in the Modern World, 1700–2000*. New York: Basic Books, 2001.

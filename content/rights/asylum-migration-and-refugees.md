@@ -11,7 +11,7 @@ Under the 1951 Refugee Convention and its 1967 Protocol, a refugee is legally di
 A few related terms are often confused. An **asylum seeker** has asked for protection and is waiting for a decision. An **internally displaced person** has fled but remains inside their own country. A person is a refugee because of their circumstances, not because an official has said so: recognition confirms the status rather than creating it, so an asylum seeker may already be a refugee.
 
 ## Why it matters
-According to UNHCR, about 118 million people worldwide were forcibly displaced by persecution, conflict, violence, and human rights violations at the end of 2025—slightly fewer than the 123 million a year earlier, the first fall in about a decade—and most of them were displaced inside their own countries. Migration and asylum are central issues in domestic and international politics. Border regimes determine who gains legal protection, labour rights, and pathways to [citizenship](citizenship), and who faces detention, statelessness, or perilous smuggling routes.
+According to UNHCR, about 117.3 million people worldwide were forcibly displaced by persecution, conflict, violence, and human rights violations at the end of June 2025—5.9 million fewer than at the end of 2024, the first fall in a decade—and most of them were displaced inside their own countries. Migration and asylum are central issues in domestic and international politics. Border regimes determine who gains legal protection, labour rights, and pathways to [citizenship](citizenship), and who faces detention, statelessness, or perilous smuggling routes.
 
 In host democracies, immigration policy shapes labour markets, welfare budgets, cultural debates, and electoral politics—frequently becoming the defining issue for nationalist and populist parties.
 
@@ -44,9 +44,8 @@ Iran is both a major refugee-hosting country and a country of emigration. For ov
 - United Nations Treaty Collection. *Protocol relating to the Status of Refugees* (New York, 31 January 1967), status of ratification. https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-5&chapter=5&Temp=mtdsg2&clang=_en (Accessed 8 December 2026).
 - United Nations. *Universal Declaration of Human Rights* (Article 14). 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights (Accessed 8 December 2026).
 - UNHCR. *Over one million sea arrivals reach Europe in 2015*. 30 December 2015.
-- UNHCR. *Global Trends 2025*. UNHCR, June 2026.
-- UNHCR. *Mid-Year Trends 2025*. UNHCR, November 2025. https://www.uno-fluechtlingshilfe.de/fileadmin/user_upload/mid-year-trends-report-2025.pdf (copy hosted by UNO-Fluechtlingshilfe; Accessed 8 December 2026).
-- UNHCR. *Iran–Afghanistan Returns Emergency Response*, update no. 33, as of 12 September 2026. https://www.ecoi.net/en/file/local/2145851/Iran-Afghanistan%20Returns%20Emergency%20Response%2033%20-%2012%20September%202026.pdf (Accessed 8 December 2026).
+- UNHCR. *Mid-Year Trends 2025*. UNHCR, November 2025. https://www.uno-fluechtlingshilfe.de/fileadmin/user_upload/mid-year-trends-report-2025.pdf (copy hosted by UNO-Fluechtlingshilfe; Accessed 19 December 2026).
+- UNHCR. *Iran–Afghanistan Returns Emergency Response*, update no. 33, as of 12 September 2026. https://www.ecoi.net/en/file/local/2145851/Iran-Afghanistan%20Returns%20Emergency%20Response%2033%20-%2012%20September%202026.pdf (Accessed 19 December 2026).
 - European Council. *EU-Turkey statement, 18 March 2016*. Press release 144/16 (copy hosted by Statewatch). https://www.statewatch.org/news/2016/march/eu-turkey-statement-18-3-16.pdf (Accessed 8 December 2026).
 - European Commission. *The European Union and Tunisia: political agreement on a comprehensive partnership package*. 16 July 2023. https://enlargement.ec.europa.eu/news/european-union-and-tunisia-political-agreement-comprehensive-partnership-package-2023-07-16_en (Accessed 8 December 2026).
 - Betts, Alexander, and Paul Collier. *Refuge: Rethinking Refugee Policy in a Changing World*. Oxford: Oxford University Press, 2017.

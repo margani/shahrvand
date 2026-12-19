@@ -59,7 +59,7 @@ Separation of powers does not mean that the branches never touch. Executives dra
 
 ## Examples
 
-- **United States**: the 1787 Constitution created three federal branches. Divided government is common: after the November 2026 midterm elections, Democrats won both houses of Congress while a Republican, Donald Trump, holds the presidency.
+- **United States**: the 1787 Constitution created three federal branches. Divided government is common: after the November 2026 midterm elections, Democrats won both houses of Congress, which they take over in January 2027, while a Republican, Donald Trump, holds the presidency.
 - **South Korea, 2024–2025**: President Yoon Suk Yeol declared martial law on 3 December 2024. Within hours, 190 members of the National Assembly voted unanimously to lift it. The Assembly impeached him, and the Constitutional Court removed him in April 2025.
 - **United Kingdom**: the highest court used to sit within the House of Lords. The Constitutional Reform Act 2005 created a separate Supreme Court, which opened in 2009.
 - **Iran**: Article 57 of the constitution names legislative, executive and judicial powers as independent of each other, but places all three under the supervision of the Supreme Leader, who appoints the head of the judiciary. The Guardian Council reviews all laws passed by parliament. This differs from models in which no office stands above the three branches.

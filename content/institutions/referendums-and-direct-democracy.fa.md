@@ -49,7 +49,7 @@ description: همه‌پرسی و دموکراسی مستقیم سازوکاره
 - **کلمبیا (۲۰۱۶)**: رأی‌دهندگان توافق صلح با چریک‌های فارک را با ۵۰٫۲۲ درصد در برابر ۴۹٫۷۸ درصد و مشارکتی نزدیک به ۳۷ درصد رد کردند. توافق بازنگری‌شده سپس به تصویب کنگره رسید، نه رأی دوباره‌ی مردم.
 - **شیلی (۲۰۲۲ و ۲۰۲۳)**: رأی‌دهندگان دو پیش‌نویس متفاوت قانون اساسی تازه را رد کردند، نخستین را با ۶۱٫۸۷ درصد.
 - **مجارستان (۲۰۱۶)**: بیش از ۹۸ درصد آرای معتبر با سهمیه‌های پناهجویان اتحادیه‌ی اروپا مخالف بود، اما همه‌پرسی باطل شد چون آرای معتبر به حد نصاب ۵۰ درصد نرسید.
-- **ایتالیا (۲۰۲۶)**: در ماه مارس ۵۳٫۷۵ درصد به اصلاح قانون اساسی دولت درباره‌ی قوه‌ی قضائیه رأی منفی دادند.
+- **ایتالیا (۲۰۲۶)**: در ۲۲ و ۲۳ مارس، ۵۳٫۲ درصد به اصلاح قانون اساسی دولت درباره‌ی قوه‌ی قضائیه رأی منفی دادند.
 - **ایران**: در فروردین ۱۳۵۸ همه‌پرسی، با ۹۸٫۲ درصد رأی موافق بنا بر اعلام رسمی، جمهوری اسلامی را برقرار کرد و در آذر همان سال همه‌پرسی دیگری قانون اساسی تازه را تأیید کرد. اصل ۵۹ قانون اساسی اجازه می‌دهد در مسائل بسیار مهم، اگر دوسوم مجموع نمایندگان مجلس درخواست را تصویب کنند، قوه‌ی مقننه از راه رأی مستقیم مردم اعمال شود و اصل ۱۱۰ فرمان همه‌پرسی را در اختیار رهبر می‌گذارد. بر پایه‌ی اصل ۵۹ هیچ همه‌پرسی‌ای برگزار نشده است؛ رأی‌گیری ۱۳۶۸ درباره‌ی بازنگری قانون اساسی از رویه‌ی جداگانه‌ی بازنگری پیروی کرد.
 
 ## منابع
@@ -66,10 +66,10 @@ description: همه‌پرسی و دموکراسی مستقیم سازوکاره
 - Lupia, Arthur, and Mathew D. McCubbins. *The Democratic Dilemma: Can Citizens Learn What They Need to Know?* Cambridge University Press, 1998.
 - "Thirty-sixth Amendment of the Constitution of Ireland." *Wikipedia*. https://en.wikipedia.org/wiki/Thirty-sixth_Amendment_of_the_Constitution_of_Ireland. Accessed 19 December 2026.
 - "2016 Colombian peace agreement referendum." *Wikipedia*. https://en.wikipedia.org/wiki/2016_Colombian_peace_agreement_referendum. Accessed 19 December 2026.
-- "2022 Chilean national plebiscite." *Wikipedia*. https://en.wikipedia.org/wiki/2022_Chilean_national_plebiscite. Accessed 19 December 2026.
+- "2022 Chilean constitutional referendum." *Wikipedia*. https://en.wikipedia.org/wiki/2022_Chilean_constitutional_referendum. Accessed 19 December 2026.
 - "2016 Hungarian migrant quota referendum." *Wikipedia*. https://en.wikipedia.org/wiki/2016_Hungarian_migrant_quota_referendum. Accessed 19 December 2026.
 - "Meloni admits defeat as Italians reject judicial reform in major referendum." *Euronews*, 23 March 2026. https://www.euronews.com/my-europe/2026/03/23/meloni-admits-defeat-as-italians-reject-judicial-reform-in-major-referendum. Accessed 19 December 2026.
-- "Italy dispatch: voters reject judicial reform." *JURIST*, March 2026. https://www.jurist.org/news/2026/03/italy-dispatch-upcoming-vote-on-judicial-reform-to-test-separation-of-powers-and-independence. Accessed 19 December 2026.
+- "2026 Italian constitutional referendum." Wikipedia. https://en.wikipedia.org/wiki/2026_Italian_constitutional_referendum. Accessed 19 December 2026.
 
 ## مطالعه‌ی بیشتر
 

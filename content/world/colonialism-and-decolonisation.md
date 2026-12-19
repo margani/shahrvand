@@ -32,9 +32,9 @@ Dependency and postcolonial theorists—drawing on thinkers such as Frantz Fanon
 Conversely, conservative and some liberal historians argue that attributing all post-colonial governance failures—such as corruption, authoritarianism, or economic stagnation—to colonial rule absolves post-independence domestic elites of moral and political agency. Some defenders of imperial history argue that certain colonial administrations built railways, unified legal codes, and civil services that laid groundwork for modern states, though critics respond that infrastructure was engineered strictly for resource extraction rather than public welfare.
 
 ## Examples
-The decolonisation of British India in 1947 illustrates both mass nonviolent resistance and the tragic consequences of imperial partition. Led by the Indian National Congress and Mohandas Gandhi, the independence movement eroded British legitimacy through decades of non-cooperation. Yet rapid British withdrawal amid communal tensions produced the 1947 Partition of India and Pakistan, displacing roughly 15 million people; estimates of the dead range from several hundred thousand to a million or more. Historians disagree on how much blame falls on British haste, on earlier colonial classification by religion, and on Indian political leaders.
+The decolonisation of British India in 1947 illustrates both mass nonviolent resistance and the tragic consequences of imperial partition. Led by the Indian National Congress and Mohandas Gandhi, the independence movement eroded British legitimacy through decades of non-cooperation. Yet rapid British withdrawal amid communal tensions produced the 1947 Partition of India and Pakistan, displacing between 12 and 20 million people; estimates of the dead range from about 200,000 to 2 million. Historians disagree on how much blame falls on British haste, on earlier colonial classification by religion, and on Indian political leaders.
 
-In Africa, Algeria's War of Independence (1954–1962) against France showed the violence of settler decolonisation, ending with the 1962 Évian Accords after hundreds of thousands of deaths. Meanwhile, Ghana under Kwame Nkrumah became the first sub-Saharan African colony to win independence in 1957 through constitutional mobilisation.
+In Africa, Algeria's War of Independence (1954–1962) against France showed the violence of settler decolonisation, ending with the 1962 Évian Accords after hundreds of thousands of deaths. Meanwhile, Ghana under Kwame Nkrumah, often described as the first sub-Saharan African colony to win independence, did so in 1957 through constitutional mobilisation.
 
 Iran was never formally colonised, yet experienced intense "semi-colonial" imperial rivalry between Britain and Russia in the 19th and early 20th centuries. The 1907 Anglo-Russian Convention divided Iran into spheres of influence without Iranian consent, while the British-controlled Anglo-Persian Oil Company dominated Iran's oil wealth until Prime Minister Mohammad Mossadegh nationalised the oil industry in 1951—leading to a US- and UK-backed coup d'état in 1953 that restored royal autocracy and shaped Iranian anti-imperial politics for decades.
 
@@ -46,6 +46,7 @@ Decolonisation is not only history. In 2019 the International Court of Justice a
 - Nkrumah, Kwame. *Neo-Colonialism: The Last Stage of Imperialism*. London: Thomas Nelson & Sons, 1965.
 - Cooper, Frederick. *Africa Since 1940: The Past of the Present*. 2nd ed. Cambridge: Cambridge University Press, 2019.
 - Abrahamian, Ervand. *The Coup: 1953, the CIA, and the Roots of Modern U.S.-Iranian Relations*. New York: The New Press, 2013.
+- Wikipedia. "Partition of India." https://en.wikipedia.org/wiki/Partition_of_India (Accessed 19 December 2026).
 - Wikipedia. "Chagos Archipelago sovereignty dispute." https://en.wikipedia.org/wiki/Chagos_Archipelago_sovereignty_dispute (Accessed 19 December 2026).
 
 ## Further reading

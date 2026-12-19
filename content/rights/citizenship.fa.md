@@ -40,7 +40,7 @@ description: شهروندی جایگاه حقوقی و سیاسی عضویت ک�
 ## نمونه‌ها
 
 - **آتن باستان در برابر روم**: آتن شهروندی را امتیازی انحصاری برای مردان آزاد بومی می‌دانست؛ اما امپراتوری روم شهروندی (*Civitas*) را به عنوان جایگاهی حقوقی به اقوام فتح‌شده اعطا کرد تا امنیت آنان در سراسر قلمرو تضمین شود.
-- **روهینگیا در میانمار**: با لغو تابعیت مسلمانان روهینگیا طبق قانون شهروندی ۱۹۸۲ میانمار، بیش از یک میلیون انسان بی‌تابعیت شدند و از حقوق اولیه‌ی آموزش و درمان محروم ماندند که زمینه‌ساز پاک‌سازی قومی شد. مسئله گسترده‌تر است: کمیساریای عالی پناهندگان در پایان ۲۰۲۵ حدود ۴٫۵ میلیون بی‌تابعیت ثبت کرده و می‌گوید رقم واقعی احتمالاً بیشتر است.
+- **روهینگیا در میانمار**: با لغو تابعیت مسلمانان روهینگیا طبق قانون شهروندی ۱۹۸۲ میانمار، بیش از یک میلیون انسان بی‌تابعیت شدند و از حقوق اولیه‌ی آموزش و درمان محروم ماندند که زمینه‌ساز پاک‌سازی قومی شد. مسئله گسترده‌تر است: کمیساریای عالی پناهندگان در میانهٔ ۲۰۲۵ حدود ۴٫۴ میلیون بی‌تابعیت شمرده که روهینگیاها بزرگ‌ترین گروه آن‌اند، و می‌گوید بسیاری از کشورها فقط آمار ناقص می‌دهند، پس رقم واقعی احتمالاً بیشتر است.
 - **ایران**: تابعیت در قانون مدنی ایران (ماده ۹۷۶) عمدتاً بر پایه‌ی اصل خون از طریق پدر استوار است. پیش از اصلاحیهٔ ۱۳۹۸، فرزندان متولد ایران از مادر ایرانی و پدر خارجی (بسیاری از آنان افغانستانی) تا بزرگسالی نمی‌توانستند درخواست تابعیت دهند و بسیاری بی‌مدرک می‌ماندند. این اصلاحیه به مادران امکان می‌دهد برای فرزندانشان درخواست دهند، اما برخلاف انتقال از راه پدر هنوز خودبه‌خود نیست و به تأیید امنیتی وزارت اطلاعات و سازمان اطلاعات سپاه پاسداران نیاز دارد.
 
 ## منابع
@@ -50,11 +50,12 @@ description: شهروندی جایگاه حقوقی و سیاسی عضویت ک�
 - Shachar, Ayelet. *The Birthright Lottery: Citizenship and Global Inequality*. Harvard University Press, 2009.
 - Pocock, J. G. A. "The Ideal of Citizenship since Classical Times." In *The Citizenship Debates*. University of Minnesota Press, 1998.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge University Press, 2008.
-- Human Rights Watch. *Reforms Will Grant Nationality to Children of Iranian Women*. 3 October 2019. https://www.hrw.org/news/2019/10/03/reforms-will-grant-nationality-children-iranian-women (Accessed 8 December 2026).
+- Human Rights Watch. *Reforms Will Grant Nationality to Children of Iranian Women*. 3 October 2019. https://www.hrw.org/news/2019/10/03/reforms-will-grant-nationality-children-iranian-women (Accessed 19 December 2026).
 - Human Rights Watch. *“An Open Prison without End”: Myanmar’s Mass Detention of Rohingya in Rakhine State*. 8 October 2020. https://www.hrw.org/report/2020/10/08/open-prison-without-end/myanmars-mass-detention-rohingya-rakhine-state (Accessed 8 December 2026).
 - *Trump v. Barbara*, No. 25-365 (US Supreme Court, 30 June 2026). https://www.scotusblog.com/case-files/cases/trump-v-barbara/. Accessed 19 December 2026.
 - Court of Justice of the European Union. *Commission v Malta*, C-181/23, judgment of 29 April 2025. https://eur-lex.europa.eu/eli/C/2025/3238/oj/eng. Accessed 19 December 2026.
 - UNHCR. *Stateless People*. https://www.unhcr.org/about-unhcr/who-we-protect/stateless-people. Accessed 19 December 2026.
+- UNHCR. *Mid-Year Trends 2025*. UNHCR, November 2025. https://www.uno-fluechtlingshilfe.de/fileadmin/user_upload/mid-year-trends-report-2025.pdf (copy hosted by UNO-Fluechtlingshilfe; Accessed 19 December 2026).
 
 ## مطالعه‌ی بیشتر
 

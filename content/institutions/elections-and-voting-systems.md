@@ -69,7 +69,7 @@ Voters respond to the rules too. Under first-past-the-post some support a second
 - United Nations. *Universal Declaration of Human Rights*. 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights. Accessed 8 December 2026.
 - United Nations. *International Covenant on Civil and Political Rights*. 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - Full Fact. "The 2024 general election – in numbers." https://fullfact.org/election-2024/general-election-result-numbers/. Accessed 19 December 2026.
-- United States Institute of Peace, The Iran Primer. "Candidates: Iran's 2024 Presidential Election." https://iranprimer.usip.org/blog/2024/jun/12/candidates-irans-2024-presidential-election. Accessed 19 December 2026.
+- "2024 Iranian presidential election." Wikipedia. https://en.wikipedia.org/wiki/2024_Iranian_presidential_election. Accessed 19 December 2026.
 - Levitsky, Steven, and Lucan A. Way. *Competitive Authoritarianism: Hybrid Regimes After the Cold War*. Cambridge University Press, 2010.
 - International IDEA. *Electoral System Design: The New International IDEA Handbook*. Stockholm: International IDEA, 2005. https://www.idea.int/publications/catalogue/electoral-system-design-new-international-idea-handbook. Accessed 8 December 2026.
 

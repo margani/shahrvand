@@ -40,7 +40,7 @@ Non-citizens can also acquire citizenship through **naturalization**, a legal pr
 ## Examples
 
 - **Ancient Athens vs. Rome**: Athens practiced an exclusionary, highly participatory direct citizenship restricted to free native males; the Roman Republic and Empire transformed citizenship into a legal status (*civitas*) that could be extended to conquered peoples, providing legal protection across imperial territories.
-- **Statelessness and the Rohingya**: stripped of Myanmar citizenship under the 1982 Citizenship Law, over one million Rohingya people were rendered stateless, denying them travel documents, higher education, and legal protection, culminating in mass displacement in 2017. The problem is wider: UNHCR recorded about 4.5 million stateless people at the end of 2025 and notes that the true figure is likely higher.
+- **Statelessness and the Rohingya**: stripped of Myanmar citizenship under the 1982 Citizenship Law, over one million Rohingya people were rendered stateless, denying them travel documents, higher education, and legal protection, culminating in mass displacement in 2017. The problem is wider: UNHCR counted about 4.4 million stateless people at mid-2025, with the Rohingya the largest group, and notes that many countries report only partial data, so the true figure is likely higher.
 - **Iran**: citizenship is governed under the Civil Code primarily by *jus sanguinis* (Article 976), granting Iranian nationality automatically to children of Iranian fathers. Before a 2019 reform, children born in Iran to Iranian mothers and foreign fathers (many of them Afghan) could not apply for nationality until adulthood, leaving many without documents. The reform lets mothers apply for their children, but it is still not automatic as it is through the father, and it requires clearance from the Intelligence Ministry and the intelligence organisation of the Revolutionary Guards.
 
 ## Sources
@@ -50,11 +50,12 @@ Non-citizens can also acquire citizenship through **naturalization**, a legal pr
 - Shachar, Ayelet. *The Birthright Lottery: Citizenship and Global Inequality*. Cambridge, MA: Harvard University Press, 2009.
 - Pocock, J. G. A. "The Ideal of Citizenship since Classical Times." In *The Citizenship Debates*, edited by Gershon Shafir. Minneapolis: University of Minnesota Press, 1998.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
-- Human Rights Watch. *Reforms Will Grant Nationality to Children of Iranian Women*. 3 October 2019. https://www.hrw.org/news/2019/10/03/reforms-will-grant-nationality-children-iranian-women (Accessed 8 December 2026).
+- Human Rights Watch. *Reforms Will Grant Nationality to Children of Iranian Women*. 3 October 2019. https://www.hrw.org/news/2019/10/03/reforms-will-grant-nationality-children-iranian-women (Accessed 19 December 2026).
 - Human Rights Watch. *“An Open Prison without End”: Myanmar’s Mass Detention of Rohingya in Rakhine State*. 8 October 2020. https://www.hrw.org/report/2020/10/08/open-prison-without-end/myanmars-mass-detention-rohingya-rakhine-state (Accessed 8 December 2026).
 - *Trump v. Barbara*, No. 25-365 (US Supreme Court, 30 June 2026). https://www.scotusblog.com/case-files/cases/trump-v-barbara/. Accessed 19 December 2026.
 - Court of Justice of the European Union. *Commission v Malta*, C-181/23, judgment of 29 April 2025. https://eur-lex.europa.eu/eli/C/2025/3238/oj/eng. Accessed 19 December 2026.
 - UNHCR. *Stateless People*. https://www.unhcr.org/about-unhcr/who-we-protect/stateless-people. Accessed 19 December 2026.
+- UNHCR. *Mid-Year Trends 2025*. UNHCR, November 2025. https://www.uno-fluechtlingshilfe.de/fileadmin/user_upload/mid-year-trends-report-2025.pdf (copy hosted by UNO-Fluechtlingshilfe; Accessed 19 December 2026).
 
 ## Further reading
 

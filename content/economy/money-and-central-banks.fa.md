@@ -45,7 +45,7 @@ description: پول چیست، بانک‌ها چگونه آن را خلق می�
 ## نمونه‌ها
 
 ### فشار بر فدرال رزرو آمریکا
-در سال ۲۰۲۵ دونالد ترامپ، رئیس‌جمهور آمریکا، کوشید لیزا کوک، عضو هیئت‌مدیرهٔ فدرال رزرو، را برکنار کند. در ژوئن ۲۰۲۶ دیوان عالی با پنج رأی در برابر چهار حکم داد که او تا پایان رسیدگی در مقام خود بماند و برکناری اعضا را مشمول بازبینی قضایی دانست. این کشمکش نشان می‌دهد استقلال بر قانون و دادگاه تکیه دارد و می‌تواند به چالش کشیده شود.
+در سال ۲۰۲۵ دونالد ترامپ، رئیس‌جمهور آمریکا، کوشید لیزا کوک، عضو هیئت‌مدیرهٔ فدرال رزرو، را برکنار کند. در ۲۹ ژوئن ۲۰۲۶ دیوان عالی با پنج رأی در برابر چهار حکم داد که او تا پایان رسیدگی به شکایتش در مقام خود بماند و قانون را چنین تفسیر کرد که پیش از برکناری یک عضو هیئت‌مدیره باید به او اطلاع داد و فرصتی برای پاسخ داد. این کشمکش نشان می‌دهد استقلال بر قانون و دادگاه تکیه دارد و می‌تواند به چالش کشیده شود.
 
 ### ترکیه
 ترکیه در آغاز دههٔ ۲۰۲۰ تورم بسیار بالایی داشت: میانگین دوازده‌ماهه در سال ۲۰۲۴ برابر ۵۸٫۵ درصد بود و تورم سالانه در دسامبر ۲۰۲۵ هنوز ۳۰٫۹ درصد. اقتصاددانانی چون رفعت گورکایناک، بورچین کیساجیک‌اوغلو و سانگ سوک لی این دوره را به پایین نگه‌داشتن نرخ بهره، بسیار کمتر از آنچه تورم لازم می‌کرد، پیوند می‌دهند.
@@ -60,9 +60,10 @@ description: پول چیست، بانک‌ها چگونه آن را خلق می�
 - McLeay, Michael, Amar Radia, and Ryland Thomas. "Money creation in the modern economy." *Bank of England Quarterly Bulletin*, 2014 Q1. https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy (Accessed 19 December 2026).
 - Alesina, Alberto, and Lawrence H. Summers. "Central Bank Independence and Macroeconomic Performance: Some Comparative Evidence." *Journal of Money, Credit and Banking*, Vol. 25, No. 2, 1993, pp. 151–162.
 - Tombini, Alexandre. "Central bank independence in a changing world." Bank for International Settlements, 12 November 2025. https://www.bis.org/speeches/sp251112.htm (Accessed 19 December 2026).
-- Trump v. Cook, No. 25A312 (2026). https://supreme.justia.com/cases/federal/us/609/25a312/ (Accessed 19 December 2026).
-- *Hürriyet Daily News*. "Türkiye's year-end annual inflation eases to 30.89 pct." January 2026. https://www.hurriyetdailynews.com/turkiyes-year-end-annual-inflation-eases-to-30-89-pct-217498 (Accessed 19 December 2026).
+- *Trump v. Cook*, No. 25A312, decided 29 June 2026. Summary: Wikipedia, "Trump v. Cook." https://en.wikipedia.org/wiki/Trump_v._Cook (Accessed 19 December 2026).
+- *Hürriyet Daily News*. "Türkiye's annual inflation rate drops to 30.89 percent in December." 5 January 2026. https://www.hurriyetdailynews.com/turkiyes-year-end-annual-inflation-eases-to-30-89-pct-217498 (Accessed 19 December 2026).
 - Gürkaynak, Refet S., Burçin Kısacıkoğlu, and Sang Seok Lee. "Exchange Rate and Inflation under Weak Monetary Policy: Turkey Verifies Theory." *Economic Policy*, No. 115, 2023.
+- Wikipedia. "Hyperinflation in the Weimar Republic." https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic (Accessed 19 December 2026).
 - Wikipedia. "CFA franc." https://en.wikipedia.org/wiki/CFA_franc (Accessed 19 December 2026).
 
 ## مطالعه‌ی بیشتر

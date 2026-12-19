@@ -52,8 +52,8 @@ description: حریم خصوصی حق رهایی از مداخله‌ی خودس
 - United Nations. *International Covenant on Civil and Political Rights* (Article 17). 1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights. Accessed 24 November 2026.
 - UN General Assembly. Resolution 68/167: *The right to privacy in the digital age*. 2013. https://undocs.org/A/RES/68/167. Accessed 24 November 2026.
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge University Press, 2008.
-- Bundesarchiv. *Hauptamtlicher Mitarbeiter* (MfS-Lexikon). https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/hauptamtlicher-mitarbeiter/ (Accessed 8 December 2026).
-- Bundesarchiv, Stasi Records Archive. *The Unofficial Collaborators of the MfS*. https://www.bundesarchiv.de/en/stasi-records-archive/education/what-was-the-state-security/the-unofficial-collaborators-of-the-mfs/ (Accessed 8 December 2026).
+- Bundesarchiv. *Hauptamtlicher Mitarbeiter* (MfS-Lexikon). https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/hauptamtlicher-mitarbeiter/ (Accessed 19 December 2026).
+- Bundesarchiv, Stasi Records Archive. *The Unofficial Collaborators of the MfS*. https://www.bundesarchiv.de/en/stasi-records-archive/education/what-was-the-state-security/the-unofficial-collaborators-of-the-mfs/ (Accessed 19 December 2026).
 - Freedom House. *Freedom on the Net 2025: Iran*. 2025. https://freedomhouse.org/country/iran/freedom-net/2025 (Accessed 8 December 2026).
 - European Court of Human Rights (Grand Chamber). *Big Brother Watch and Others v. the United Kingdom*, nos. 58170/13, 62322/14 and 24960/15, judgment of 25 May 2021.
 - European Union. *Regulation (EU) 2016/679 (General Data Protection Regulation)*. 2016.

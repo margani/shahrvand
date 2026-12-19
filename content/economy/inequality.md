@@ -36,16 +36,16 @@ There are also factual disputes: economists disagree about how much top incomes 
 ## Examples
 **The world**: the *World Inequality Report 2026* estimates that the richest 10% of people own about three quarters of global wealth and the poorest half about 2%, and that the top 10% of earners receive more income than the other 90% together. Branko Milanovic has shown that inequality *within* many countries and inequality *between* countries can move in opposite directions, partly because of fast growth in China and other Asian economies.
 
-**The United States**: in the late 19th century "Gilded Age", fortunes such as John D. Rockefeller's grew beside widespread urban hardship. Reform movements later won antitrust laws, and the Sixteenth Amendment (1913) allowed a federal income tax. According to the World Inequality Lab's data, the top 1% share of wealth then fell for much of the 20th century and rose again from under a quarter in the 1970s to about 35% around 2020.
+**The United States**: in the late 19th century "Gilded Age", fortunes such as John D. Rockefeller's grew beside widespread urban hardship. Reform movements later won antitrust laws, and the Sixteenth Amendment (1913) allowed a federal income tax. According to the *World Inequality Report 2022*, the top 1% share of wealth then fell for much of the 20th century, to less than a quarter by 1970, and rose again to nearly 35% in 2020.
 
-**South Africa** is among the most unequal countries measured anywhere: figures from the World Inequality Report 2026 give the richest tenth about two thirds of income and 85% of personal wealth. This is partly a legacy of apartheid's racial laws on land, work and schooling that has lasted long after they were repealed.
+**South Africa** is among the most unequal countries measured anywhere: according to figures published by Al Jazeera alongside the *World Inequality Report 2026*, the richest tenth receive about two thirds of income (66%) and hold 85% of personal wealth. This is partly a legacy of apartheid's racial laws on land, work and schooling that has lasted long after they were repealed.
 
 **Iran**: the Statistical Centre of Iran reported a Gini coefficient of 0.3870 for 1403 (2024/25) and 0.3849 for 1404 (2025/26). These are calculated from household spending, so they do not capture wealth well, and a stable Gini can coexist with falling living standards for most people. Inflation, currency collapse and privileged access to cheap official-rate foreign currency and import licences have been widely blamed for sharpening the divide between the well-connected and everyone else.
 
 ## Sources
 - Piketty, Thomas. *Capital in the Twenty-First Century*. Cambridge: Harvard University Press, 2014.
 - World Inequality Lab. *World Inequality Report 2026*, executive summary. https://wir2026.wid.world/?p=183 (Accessed 19 December 2026).
-- Chancel, Lucas, Thomas Piketty, Emmanuel Saez, and Gabriel Zucman. *World Inequality Report 2022*. World Inequality Lab, 2021. https://wir2022.wid.world/ (Accessed 8 December 2026).
+- Chancel, Lucas, Thomas Piketty, Emmanuel Saez, and Gabriel Zucman. *World Inequality Report 2022*. World Inequality Lab, 2021. Chapter 4. https://wir2022.wid.world/chapter-4/ (Accessed 19 December 2026).
 - Milanovic, Branko. *Global Inequality: A New Approach for the Age of Globalization*. Cambridge: Harvard University Press, 2016.
 - Rawls, John. *A Theory of Justice*. Cambridge: Harvard University Press, 1971.
 - Nozick, Robert. *Anarchy, State, and Utopia*. New York: Basic Books, 1974.

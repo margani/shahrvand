@@ -59,8 +59,8 @@ The ICCPR asks states to respect the liberty of parents to give their children r
 - European Court of Human Rights. *Factsheet: Religious symbols and clothing*. https://www.echr.coe.int/documents/d/echr/fs_religious_symbols_eng. Accessed 19 December 2026.
 - Wikipedia. "Universal Declaration of Human Rights" (abstentions). https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights. Accessed 19 December 2026.
 - Constitution of the Islamic Republic of Iran. 1979 (amended 1989). https://www.constituteproject.org/constitution/Iran_1989 (Accessed 8 December 2026).
-- Baha'i International Community. *Annex on the Baha'i minority* (A/HRC/49/44). https://www.bic.org/sites/default/files/pdf/iran/annex-bahai_minority_a_hrc_49_44_0.pdf. Accessed 19 December 2026.
-- Baha'i International Community. "Iran's government condemned at United Nations for blatantly denying Baha'i cemetery desecrations." https://www.bic.org/news/irans-government-condemned-united-nations-blatantly-denying-bahai-cemetery-desecrations. Accessed 19 December 2026.
+- UN Special Rapporteur on freedom of religion or belief. "Experiences of persons belonging to the Baha'i minority community in conditions of increasing insecurity." Annex to report A/HRC/49/44. Copy hosted by the Baha'i International Community: https://www.bic.org/sites/default/files/pdf/iran/annex-bahai_minority_a_hrc_49_44_0.pdf. Accessed 19 December 2026.
+- Baha'i International Community. "Iran's government condemned at United Nations for blatantly denying Baha'i cemetery desecrations." 11 March 2025. https://www.bic.org/news/irans-government-condemned-united-nations-blatantly-denying-bahai-cemetery-desecrations. Accessed 19 December 2026.
 
 ## Further reading
 

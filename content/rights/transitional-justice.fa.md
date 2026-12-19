@@ -46,7 +46,7 @@ description: "جامعه‌ها پس از جنگ یا دیکتاتوری چگو�
 ## نمونه‌ها
 
 - **آفریقای جنوبی.** پس از آپارتاید، «کمیسیون حقیقت و آشتی» که با قانونی در ۱۹۹۵ تشکیل شد جلسه‌های علنی برگزار کرد و می‌توانست به متقاضیان عفو فردی بدهد؛ ۸۴۹ درخواست را پذیرفت و ۵۳۹۲ درخواست را رد کرد. خانواده‌هایی، از جمله خانوادهٔ استیو بیکو، فعال کشته‌شده، طرح عفو را به چالش کشیدند، اما دادگاه قانون اساسی در ۱۹۹۶ آن را تأیید کرد. جبران خسارت کند و کمتر از پیشنهاد کمیسیون بود.
-- **آرژانتین.** کمیسیون ملی ناپدیدشدگان در ۱۹۸۴ گزارشی با ۸۹۶۰ مورد مستند داد و هشدار داد شاید آمار کامل نباشد. سران حکومت‌های نظامی در ۱۹۸۵ محاکمه شدند. قانون‌هایی در ۱۹۸۶ و ۱۹۸۷ بسیاری از افسران را مصون کرد، اما دیوان عالی در ۲۰۰۵ آن‌ها را باطل کرد و پیگردها از سر گرفته شد.
+- **آرژانتین.** کمیسیون ملی ناپدیدشدگان در ۱۹۸۴ گزارشی با ۸۹۶۱ مورد ناپدیدشدن مستند داد و هشدار داد شاید آمار کامل نباشد. سران حکومت‌های نظامی در ۱۹۸۵ محاکمه شدند. قانون‌هایی در ۱۹۸۶ و ۱۹۸۷ بسیاری از افسران را مصون کرد، اما دیوان عالی در ۲۰۰۵ آن‌ها را باطل کرد و پیگردها از سر گرفته شد.
 - **کلمبیا.** توافق صلح ۲۰۱۶ با چریک‌های فارک «دادگاه ویژهٔ صلح» را پدید آورد. کسانی که مسئولیت خود را بپذیرند می‌توانند به جای زندان معمولی تا هشت سال کار ترمیمی بگیرند. این دادگاه در سپتامبر ۲۰۲۵ هفت رهبر پیشین فارک را برای آدم‌ربایی و سپس دوازده نظامی پیشین را برای کشتن غیرنظامیانی که به دروغ شورشی معرفی شده بودند محکوم کرد. موافقان آن را اقرار و ترمیم می‌دانند؛ مخالفانی مانند حزب «مرکز دموکراتیک» می‌گویند به مصونیت راه می‌دهد.
 - **سوریه.** پس از سقوط حکومت بشار اسد در دسامبر ۲۰۲۴ کمیسیونی ملی برای عدالت انتقالی تشکیل شد و نخستین محاکمهٔ یک مقام پیشین، عاطف نجیب، در آوریل ۲۰۲۶ در دمشق آغاز شد؛ دادگاه در ماه اوت او را به قتل و شکنجه محکوم کرد و حکم اعدام داد. دیده‌بان حقوق بشر از اینکه مأموریت کمیسیون فقط نقض‌های حکومت پیشین را دربر می‌گیرد انتقاد کرده و دربارهٔ قوانین سوریه، از جمله مجازات اعدام، ابراز نگرانی کرده است. این روند تا دسامبر ۲۰۲۶ هنوز در مرحله‌های آغازین بود.
 
@@ -55,7 +55,7 @@ description: "جامعه‌ها پس از جنگ یا دیکتاتوری چگو�
 - United Nations. *Guidance Note of the Secretary-General: Transitional Justice*. 2023. https://peacemaker.un.org/sites/default/files/document/files/2024/03/202307guidancenotetransitionaljusticeen.pdf. Accessed 19 December 2026.
 - Wikipedia. "Truth and Reconciliation Commission (South Africa)." https://en.wikipedia.org/wiki/South_African_Truth_Commission. Accessed 19 December 2026.
 - Constitutional Court of South Africa. *AZAPO v President of the Republic of South Africa*. 1996. https://www.justice.gov.za/trc/legal/azapo.htm. Accessed 19 December 2026.
-- United States Institute of Peace. "Truth Commission: National Commission on the Disappeared." https://usip.org/node/80736. Accessed 19 December 2026.
+- Wikipedia. "National Commission on the Disappearance of Persons." https://en.wikipedia.org/wiki/National_Commission_on_the_Disappearance_of_Persons. Accessed 19 December 2026.
 - International Nuremberg Principles Academy. *Anniversary of the Trial against the Juntas*. https://www.nurembergacademy.org/fileadmin/user_upload/ENG_Anniversary_of_the_Trial_against_the_Juntas.pdf. Accessed 19 December 2026.
 - Al Jazeera. "Landmark ruling convicts seven FARC ex-leaders of wartime crimes." 16 September 2025. https://www.aljazeera.com/news/2025/9/16/landmark-ruling-convicts-seven-farc-ex-leaders-of-wartime-crimes. Accessed 19 December 2026.
 - Wikipedia. "Special Jurisdiction for Peace." https://en.wikipedia.org/wiki/Special_Jurisdiction_for_Peace. Accessed 19 December 2026.

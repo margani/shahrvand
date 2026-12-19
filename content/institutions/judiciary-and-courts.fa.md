@@ -59,7 +59,7 @@ description: دستگاه قضایی رکن تفسیر قانون، حل‌وف�
 - United Nations. *Basic Principles on the Independence of the Judiciary*. 1985. https://www.ohchr.org/en/instruments-mechanisms/instruments/basic-principles-independence-judiciary. Accessed 24 November 2026.
 - Constitution of the Islamic Republic of Iran. 1979 (amended 1989). Articles 156–174. https://www.constituteproject.org/constitution/Iran_1989. Accessed 19 December 2026.
 - Al Jazeera. "Turnout low as Mexico votes in controversial judicial election." 2 June 2025. https://www.aljazeera.com/news/2025/6/2/turnout-low-as-mexico-votes-in-controversial-judicial-election. Accessed 19 December 2026.
-- "Mexican Supreme Court remake: Ruling-party loyalists dominate the new bench." Yahoo News. https://www.yahoo.com/news/mexican-supreme-court-remake-ruling-213826277.html. Accessed 19 December 2026.
+- McDonnell, Patrick J. "Mexican Supreme Court remake: Ruling-party loyalists dominate the new bench." *Los Angeles Times*, via Yahoo News, 4 June 2025. https://www.yahoo.com/news/mexican-supreme-court-remake-ruling-213826277.html. Accessed 19 December 2026.
 - "Economic Freedom Fighters v Speaker of the National Assembly." Wikipedia. https://en.wikipedia.org/wiki/Economic_Freedom_Fighters_v_Speaker_of_the_National_Assembly. Accessed 19 December 2026.
 - "Islamic Revolutionary Court." Wikipedia. https://en.wikipedia.org/wiki/Islamic_Revolutionary_Court. Accessed 19 December 2026.
 - Shapiro, Martin. *Courts: A Comparative and Political Analysis*. Chicago: University of Chicago Press, 1981.

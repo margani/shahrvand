@@ -59,7 +59,7 @@ Recent cases include German unification in 1990, the dissolution of the Soviet U
 - Weber, Max. "Politics as a Vocation." 1919. In *From Max Weber: Essays in Sociology*, edited by H. H. Gerth and C. Wright Mills. New York: Oxford University Press, 1946.
 - Tilly, Charles, ed. *The Formation of National States in Western Europe*. Princeton: Princeton University Press, 1975.
 - United Nations. *Charter of the United Nations*. 1945. https://www.un.org/en/about-us/un-charter. Accessed 24 November 2026.
-- UN General Assembly. *2005 World Summit Outcome*. Resolution 60/1, paragraphs 138–139. https://docs.un.org/en/A/RES/60/1. Accessed 8 December 2026.
+- UN General Assembly. *2005 World Summit Outcome*. Resolution 60/1, paragraphs 138–139. https://docs.un.org/en/A/RES/60/1. Accessed 19 December 2026.
 - Al Jazeera. "Israel becomes first country to recognise Somaliland." 26 December 2025. https://www.aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland (Accessed 19 December 2026).
 - Al Jazeera. "Which are the 150+ countries that have recognised Palestine as of 2025?" 23 September 2025. https://aljazeera.com/news/2025/9/23/which-are-the-150-countries-that-have-recognised-palestine-as-of-2025 (Accessed 19 December 2026).
 - Osiander, Andreas. "Sovereignty, International Relations, and the Westphalian Myth." *International Organization* 55, no. 2 (2001): 251–287.

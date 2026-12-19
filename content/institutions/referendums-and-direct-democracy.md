@@ -49,7 +49,7 @@ Switzerland shows how citizen-initiated votes work: 50,000 voters (or eight cant
 - **Colombia (2016)**: voters rejected a peace agreement with the FARC guerrillas by 50.22% to 49.78%, on a turnout of about 37%. A revised agreement was then approved by Congress rather than by a new popular vote.
 - **Chile (2022 and 2023)**: voters rejected two different drafts of a new constitution, the first by 61.87%.
 - **Hungary (2016)**: over 98% of valid votes opposed EU refugee quotas, but the referendum was invalid because valid votes did not reach the 50% threshold.
-- **Italy (2026)**: in March, 53.75% voted against the government's constitutional reform of the judiciary.
+- **Italy (2026)**: on 22–23 March, 53.2% voted against the government's constitutional reform of the judiciary.
 - **Iran**: in March 1979 a referendum established the Islamic Republic with an officially reported 98.2% in favour, and in December 1979 another approved the new constitution. Article 59 of the Constitution allows legislative questions of extreme importance to be put directly to the people if two thirds of parliament's members approve the request, and Article 110 gives the Supreme Leader the power to order national referendums. No referendum has been held under Article 59; the 1989 vote on constitutional amendments followed a separate revision procedure.
 
 ## Sources
@@ -66,10 +66,10 @@ Switzerland shows how citizen-initiated votes work: 50,000 voters (or eight cant
 - Lupia, Arthur, and Mathew D. McCubbins. *The Democratic Dilemma: Can Citizens Learn What They Need to Know?* Cambridge University Press, 1998.
 - "Thirty-sixth Amendment of the Constitution of Ireland." *Wikipedia*. https://en.wikipedia.org/wiki/Thirty-sixth_Amendment_of_the_Constitution_of_Ireland. Accessed 19 December 2026.
 - "2016 Colombian peace agreement referendum." *Wikipedia*. https://en.wikipedia.org/wiki/2016_Colombian_peace_agreement_referendum. Accessed 19 December 2026.
-- "2022 Chilean national plebiscite." *Wikipedia*. https://en.wikipedia.org/wiki/2022_Chilean_national_plebiscite. Accessed 19 December 2026.
+- "2022 Chilean constitutional referendum." *Wikipedia*. https://en.wikipedia.org/wiki/2022_Chilean_constitutional_referendum. Accessed 19 December 2026.
 - "2016 Hungarian migrant quota referendum." *Wikipedia*. https://en.wikipedia.org/wiki/2016_Hungarian_migrant_quota_referendum. Accessed 19 December 2026.
 - "Meloni admits defeat as Italians reject judicial reform in major referendum." *Euronews*, 23 March 2026. https://www.euronews.com/my-europe/2026/03/23/meloni-admits-defeat-as-italians-reject-judicial-reform-in-major-referendum. Accessed 19 December 2026.
-- "Italy dispatch: voters reject judicial reform." *JURIST*, March 2026. https://www.jurist.org/news/2026/03/italy-dispatch-upcoming-vote-on-judicial-reform-to-test-separation-of-powers-and-independence. Accessed 19 December 2026.
+- "2026 Italian constitutional referendum." Wikipedia. https://en.wikipedia.org/wiki/2026_Italian_constitutional_referendum. Accessed 19 December 2026.
 
 ## Further reading
 

@@ -62,6 +62,7 @@ description: حقوق اقلیت‌ها مجموعه‌ی ضمانت‌های ح
 - United Nations Human Rights Committee. *General Comment No. 23: Article 27 (Rights of Minorities)*. 1994.
 - Constitution of India. 1950 (Articles 30 and 330).
 - UNHCR. *Stateless People*. https://www.unhcr.org/about-unhcr/who-we-protect/stateless-people. Accessed 19 December 2026.
+- UNHCR. *Mid-Year Trends 2025*. UNHCR, November 2025. https://www.uno-fluechtlingshilfe.de/fileadmin/user_upload/mid-year-trends-report-2025.pdf (copy hosted by UNO-Fluechtlingshilfe; Accessed 19 December 2026).
 
 ## مطالعه‌ی بیشتر
 

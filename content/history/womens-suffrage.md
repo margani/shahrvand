@@ -38,7 +38,7 @@ The vote did not arrive in one wave, and often not all at once within one countr
 - **France** granted the vote in 1944, **Japan** in 1945.
 - **South Africa** enfranchised white women only in 1930; most Black citizens, women and men, voted on equal terms only in 1994.
 - **Switzerland** allowed women to vote in federal elections in 1971; one canton held out on local matters until it was compelled in 1990–1991.
-- **Kuwait** restored and confirmed women's political rights in 2005, and in **Saudi Arabia** women first voted in municipal elections in December 2015.
+- **Kuwait** gave women the right to vote and stand for election in 2005, and in **Saudi Arabia** women first voted in municipal elections in December 2015.
 
 War, revolution, national independence and party competition often opened the door, but organised women had usually prepared the ground.
 

@@ -39,7 +39,7 @@ description: مبارزات اصلاح‌طلبان، روحانیون، باز�
 **هم‌روزگاران.** ایران تنها نبود. امپراتوری عثمانی در ۱۹۰۸ قانون اساسی خود را بازگرداند و انقلاب ۱۹۱۱ چین پادشاهی را برانداخت. خیزش ۱۹۰۵ روسیه نیز در تبریز و تهران با دقت دنبال می‌شد (بنگرید به [دموکراتیک‌سازی و انقلاب](../world/democratisation-and-revolution)).
 
 ## منابع
-- Amanat, Abbas, Vanessa Martin, and Mansoureh Ettehadieh. "Constitutional Revolution." *Encyclopædia Iranica*, Vol. VI, Fasc. 2, 1992. https://www.iranicaonline.org/articles/constitutional-revolution- (Accessed 24 November 2026).
+- *Encyclopædia Iranica*. "Constitutional Revolution" (multi-part entry by several authors). Vol. VI, Fasc. 2, pp. 163–216. Published 15 December 1992. https://www.iranicaonline.org/articles/constitutional-revolution- (Accessed 19 December 2026).
 - Afary, Janet. *The Iranian Constitutional Revolution, 1906–1911: Grassroots Democracy, Social Democracy, and the Origins of Feminism*. New York: Columbia University Press, 1996.
 - Bayat, Mangol. *Iran's First Revolution: Shi'ism and the Constitutional Revolution of 1905–1909*. Oxford: Oxford University Press, 1991.
 - Abrahamian, Ervand. *Iran Between Two Revolutions*. Princeton: Princeton University Press, 1982.

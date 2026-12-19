@@ -58,7 +58,7 @@ Practice has never matched the ideal fully. Stephen Krasner called sovereignty "
 - Philpott, Daniel. "Sovereignty." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/sovereignty/. Accessed 19 December 2026.
 - Krasner, Stephen D. *Sovereignty: Organized Hypocrisy*. Princeton: Princeton University Press, 1999.
 - United Nations. *Charter of the United Nations*. 1945. https://www.un.org/en/about-us/un-charter. Accessed 24 November 2026.
-- United Nations General Assembly. Resolution 60/1, *2005 World Summit Outcome*, paragraphs 138–139. https://docs.un.org/en/A/RES/60/1. Accessed 8 December 2026.
+- United Nations General Assembly. Resolution 60/1, *2005 World Summit Outcome*, paragraphs 138–139. https://docs.un.org/en/A/RES/60/1. Accessed 19 December 2026.
 - United Nations General Assembly. Resolution 68/262, *Territorial Integrity of Ukraine*. 2014. https://digitallibrary.un.org/record/767565. Accessed 19 December 2026.
 - Constitution of the Islamic Republic of Iran. Article 56. https://www.constituteproject.org/constitution/Iran_1989. Accessed 19 December 2026.
 

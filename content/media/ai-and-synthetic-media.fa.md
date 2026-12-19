@@ -66,11 +66,11 @@ description: تصویر، صدا، ویدیو و متنِ ساختهٔ هوش م
 ## منابع
 - European Commission. "Transparency obligations under Article 50 of the AI Act." https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act (Accessed 19 December 2026).
 - Chesney, Robert, and Danielle Keats Citron. "Deep Fakes: A Looming Challenge for Privacy, Democracy, and National Security." *California Law Review*, Vol. 107, 2019, pp. 1753–1820. https://www.californialawreview.org/print/deep-fakes-a-looming-challenge-for-privacy-democracy-and-national-security (Accessed 19 December 2026).
-- Coalition for Content Provenance and Authenticity. *C2PA Technical Specification*, version 2.2. https://c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification.html (Accessed 19 December 2026).
+- Coalition for Content Provenance and Authenticity. *Content Credentials: C2PA Technical Specification*, version 2.2, May 2025. https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification.html (Accessed 19 December 2026).
 - New Hampshire Public Radio. "Alleged coordinator of Biden robocall slapped with $6M fine." 26 September 2024. https://www.nhpr.org/nh-news/2024-09-26/alleged-coordinator-of-biden-robocall-slapped-with-6m-fine (Accessed 19 December 2026).
 - New Hampshire Public Radio. "Political operative behind fake Biden robocalls in NH primary found not guilty." 13 June 2025. https://www.nhpr.org/nh-news/2025-06-13/political-operative-fake-biden-robocalls-nh-primary-found-not-guilty (Accessed 19 December 2026).
 - de Nadal, Lluis, and Peter Jančárik. "Beyond the deepfake hype: AI, democracy, and 'the Slovak case'." *HKS Misinformation Review*, 22 August 2024. https://misinforeview.hks.harvard.edu/article/beyond-the-deepfake-hype-ai-democracy-and-the-slovak-case/ (Accessed 19 December 2026).
-- *Mother Jones*. "The Bizarre and Terrifying Case of the 'Deepfake' Video that Helped Bring an African Nation to the Brink." March 2019. https://adops.motherjones.com/politics/2019/03/deepfake-gabon-ali-bongo (Accessed 19 December 2026).
+- Breland, Ali. "The Bizarre and Terrifying Case of the 'Deepfake' Video that Helped Bring an African Nation to the Brink." *Mother Jones*, 15 March 2019. https://www.motherjones.com/politics/2019/03/deepfake-gabon-ali-bongo/ (Accessed 19 December 2026).
 
 ## مطالعه‌ی بیشتر
 - Paris, Britt, and Joan Donovan. *Deepfakes and Cheap Fakes: The Manipulation of Audio and Visual Evidence*. New York: Data & Society, 2019.

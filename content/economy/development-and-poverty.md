@@ -40,7 +40,7 @@ Daron Acemoglu, Simon Johnson and James Robinson argue that inclusive institutio
 ### Does aid work?
 Jeffrey Sachs has argued that well-funded, targeted investment can lift countries out of a poverty trap. William Easterly argues that large plans designed from outside often fail and escape accountability to those they claim to serve. Abhijit Banerjee and Esther Duflo suggest testing particular programmes instead of asking whether aid as a whole works.
 
-The question is urgent. According to preliminary OECD figures, official development assistance from its main donor group fell by 23.1 per cent in real terms in 2025, to 174.3 billion dollars, the largest annual drop on record.
+The question is urgent. According to preliminary OECD figures, official development assistance from its main donor group fell by about 23 per cent in real terms in 2025, the largest annual drop on record.
 
 ### Is growth enough, and at what cost?
 Growth has been central to large falls in poverty, but its benefits can be shared very unequally (see [inequality](../economy/inequality)). Rights-based approaches add that forced displacement or suppressed unions should not be accepted as the price of progress. Some environmental thinkers question endless growth in rich countries, while many in poorer ones insist on their right to develop, a tension in [climate politics](../world/climate-politics).
@@ -68,6 +68,7 @@ The World Bank projects that without faster growth per person, more people will 
 - Oxford Poverty and Human Development Initiative. "Global MPI 2026." https://ophi.org.uk/global-mpi/2026 (Accessed 19 December 2026).
 - World Bank. "Lifting 800 Million People Out of Poverty: New Report Looks at Lessons from China's Experience." 1 April 2022. https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience (Accessed 19 December 2026).
 - OECD. "International aid fell sharply in 2025, says OECD." April 2026. https://www.oecd.org/en/about/news/press-releases/2026/04/international-aid-fell-sharply-in-2025-says-oecd.html (Accessed 19 December 2026).
+- Wikipedia. "Nobel Memorial Prize in Economic Sciences" (list of laureates). https://en.wikipedia.org/wiki/Nobel_Memorial_Prize_in_Economic_Sciences (Accessed 19 December 2026).
 - Sen, Amartya. *Development as Freedom*. New York: Knopf, 1999.
 - Amsden, Alice H. *Asia's Next Giant: South Korea and Late Industrialization*. New York: Oxford University Press, 1989.
 - Acemoglu, Daron, and James A. Robinson. *Why Nations Fail*. New York: Crown, 2012.

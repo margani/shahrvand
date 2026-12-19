@@ -40,7 +40,7 @@ description: توسعه و فقر به چه معناست، چگونه سنجید
 ### آیا کمک خارجی کارساز است؟
 جفری ساکس استدلال کرده که سرمایه‌گذاریِ هدفمند با بودجهٔ کافی می‌تواند کشورها را از «تلهٔ فقر» بیرون بکشد. ویلیام ایسترلی می‌گوید طرح‌های بزرگی که از بیرون طراحی می‌شوند اغلب شکست می‌خورند و به کسانی که مدعی خدمت به آن‌ها هستند پاسخ‌گو نیستند. آبهیجیت بنرجی و استر دوفلو پیشنهاد می‌کنند به‌جای پرسیدن اینکه کمک در کل کار می‌کند یا نه، برنامه‌های مشخص آزموده شوند.
 
-این پرسش فوریت دارد. بر پایهٔ ارقام مقدماتی سازمان همکاری و توسعهٔ اقتصادی (OECD)، کمک رسمی توسعه‌ای گروه اصلی اهداکنندگانِ آن در سال ۲۰۲۵ به‌طور واقعی ۲۳٫۱ درصد کاهش یافت و به ۱۷۴٫۳ میلیارد دلار رسید که بزرگ‌ترین افت سالانهٔ ثبت‌شده است.
+این پرسش فوریت دارد. بر پایهٔ ارقام مقدماتی سازمان همکاری و توسعهٔ اقتصادی (OECD)، کمک رسمی توسعه‌ای گروه اصلی اهداکنندگانِ آن در سال ۲۰۲۵ به‌طور واقعی حدود ۲۳ درصد کاهش یافت که بزرگ‌ترین افت سالانهٔ ثبت‌شده است.
 
 ### آیا رشد کافی است و به چه بهایی؟
 رشد در کاهش‌های بزرگ فقر نقش اساسی داشته، اما منافعش می‌تواند بسیار نابرابر تقسیم شود (بنگرید به [نابرابری](../economy/inequality)). رویکرد مبتنی بر حقوق می‌افزاید که کوچاندن اجباری یا سرکوب اتحادیه‌ها را نباید بهای پیشرفت دانست. برخی اندیشمندان محیط‌زیستی رشد بی‌پایان در کشورهای ثروتمند را زیر سؤال می‌برند، در حالی که بسیاری در کشورهای فقیرتر بر حق توسعهٔ خود پافشاری می‌کنند؛ تنشی که در [سیاست اقلیم](../world/climate-politics) دیده می‌شود.
@@ -69,6 +69,7 @@ description: توسعه و فقر به چه معناست، چگونه سنجید
 - Oxford Poverty and Human Development Initiative. "Global MPI 2026." https://ophi.org.uk/global-mpi/2026 (Accessed 19 December 2026).
 - World Bank. "Lifting 800 Million People Out of Poverty: New Report Looks at Lessons from China's Experience." 1 April 2022. https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience (Accessed 19 December 2026).
 - OECD. "International aid fell sharply in 2025, says OECD." April 2026. https://www.oecd.org/en/about/news/press-releases/2026/04/international-aid-fell-sharply-in-2025-says-oecd.html (Accessed 19 December 2026).
+- Wikipedia. "Nobel Memorial Prize in Economic Sciences" (list of laureates). https://en.wikipedia.org/wiki/Nobel_Memorial_Prize_in_Economic_Sciences (Accessed 19 December 2026).
 - Sen, Amartya. *Development as Freedom*. New York: Knopf, 1999.
 - Amsden, Alice H. *Asia's Next Giant: South Korea and Late Industrialization*. New York: Oxford University Press, 1989.
 - Acemoglu, Daron, and James A. Robinson. *Why Nations Fail*. New York: Crown, 2012.

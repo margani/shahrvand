@@ -7,9 +7,9 @@ The box above shows which version of the documents this page was built from. Bel
 
 ## 19 December 2026
 
-- 23 new topics with Persian twins, among them freedom, justice, sovereignty, election integrity, fair trial, freedom of religion, conspiracy theories, AI and synthetic media, money and central banks, climate politics, nuclear weapons and the Cold War.
-- The earlier topics were revised: claims checked and updated, more depth, and the English and Persian pages brought closer together.
-- Four new learning paths: rights and freedoms, how states are governed, money and power, and world politics, with new stations in the earlier paths.
+- 23 new topics with Persian twins, among them freedom, justice, sovereignty, election integrity, fair trial, freedom of religion, conspiracy theories, AI and synthetic media, money and central banks, climate politics, nuclear weapons and the Cold War. ([#37](https://github.com/margani/shahrvand/pull/37))
+- The earlier topics were revised: claims checked and updated, more depth, and the English and Persian pages brought closer together. ([#37](https://github.com/margani/shahrvand/pull/37))
+- Four new learning paths: rights and freedoms, how states are governed, money and power, and world politics, with new stations in the earlier paths. ([#37](https://github.com/margani/shahrvand/pull/37))
 
 ## 13 December 2026
 

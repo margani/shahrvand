@@ -11,7 +11,7 @@ description: تمایز حقوقی میان مهاجر و پناهنده، تع�
 چند اصطلاح نزدیک به هم اغلب با هم اشتباه می‌شوند. **پناهجو** کسی است که درخواست حمایت داده و منتظر تصمیم است. **آوارهٔ داخلی** گریخته اما درون کشور خود مانده است. هرکس به سبب وضعیتش پناهنده است، نه به این دلیل که مأموری چنین گفته: به رسمیت شناختن، این وضعیت را تأیید می‌کند و آن را به وجود نمی‌آورد؛ پس پناهجو ممکن است از پیش پناهنده باشد.
 
 ## چرا اهمیت دارد
-بنا بر گزارش کمیساریای عالی پناهندگان سازمان ملل (UNHCR)، در پایان سال ۲۰۲۵ حدود ۱۱۸ میلیون نفر در جهان بر اثر آزار، جنگ، خشونت و نقض حقوق بشر به آوارگی اجباری دچار بودند—اندکی کمتر از ۱۲۳ میلیون نفر در یک سال پیش از آن، که نخستین کاهش در حدود یک دهه بود—و بیشترشان درون کشور خود آواره شده بودند. مهاجرت و پناهندگی از موضوعات کانونی سیاست داخلی و بین‌المللی است. قواعد مرزی تعیین می‌کنند چه کسانی به حمایت قانونی، حقوق کار و مسیر [شهروندی](citizenship) دست می‌یابند و چه کسانی با بازداشت، بی‌تابعیتی یا مسیرهای پرخطر قاچاق روبرو می‌شوند.
+بنا بر گزارش کمیساریای عالی پناهندگان سازمان ملل (UNHCR)، در پایان ژوئن ۲۰۲۵ حدود ۱۱۷٫۳ میلیون نفر در جهان بر اثر آزار، جنگ، خشونت و نقض حقوق بشر به آوارگی اجباری دچار بودند—۵٫۹ میلیون نفر کمتر از پایان ۲۰۲۴، که نخستین کاهش در یک دهه بود—و بیشترشان درون کشور خود آواره شده بودند. مهاجرت و پناهندگی از موضوعات کانونی سیاست داخلی و بین‌المللی است. قواعد مرزی تعیین می‌کنند چه کسانی به حمایت قانونی، حقوق کار و مسیر [شهروندی](citizenship) دست می‌یابند و چه کسانی با بازداشت، بی‌تابعیتی یا مسیرهای پرخطر قاچاق روبرو می‌شوند.
 
 در دموکراسی‌های میزبان، سیاست مهاجرتی بر بازار کار، بودجهٔ رفاهی، مناقشات فرهنگی و رقابت‌های انتخاباتی اثر می‌گذارد و اغلب به موضوع محوری احزاب ملی‌گرا و پوپولیست بدل می‌شود.
 
@@ -44,9 +44,8 @@ description: تمایز حقوقی میان مهاجر و پناهنده، تع�
 - United Nations Treaty Collection. *Protocol relating to the Status of Refugees* (New York, 31 January 1967), status of ratification. https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-5&chapter=5&Temp=mtdsg2&clang=_en (Accessed 8 December 2026).
 - United Nations. *Universal Declaration of Human Rights* (Article 14). 1948. https://www.un.org/en/about-us/universal-declaration-of-human-rights (Accessed 8 December 2026).
 - UNHCR. *Over one million sea arrivals reach Europe in 2015*. 30 December 2015.
-- UNHCR. *Global Trends 2025*. UNHCR, June 2026.
-- UNHCR. *Mid-Year Trends 2025*. UNHCR, November 2025. https://www.uno-fluechtlingshilfe.de/fileadmin/user_upload/mid-year-trends-report-2025.pdf (copy hosted by UNO-Fluechtlingshilfe; Accessed 8 December 2026).
-- UNHCR. *Iran–Afghanistan Returns Emergency Response*, update no. 33, as of 12 September 2026. https://www.ecoi.net/en/file/local/2145851/Iran-Afghanistan%20Returns%20Emergency%20Response%2033%20-%2012%20September%202026.pdf (Accessed 8 December 2026).
+- UNHCR. *Mid-Year Trends 2025*. UNHCR, November 2025. https://www.uno-fluechtlingshilfe.de/fileadmin/user_upload/mid-year-trends-report-2025.pdf (copy hosted by UNO-Fluechtlingshilfe; Accessed 19 December 2026).
+- UNHCR. *Iran–Afghanistan Returns Emergency Response*, update no. 33, as of 12 September 2026. https://www.ecoi.net/en/file/local/2145851/Iran-Afghanistan%20Returns%20Emergency%20Response%2033%20-%2012%20September%202026.pdf (Accessed 19 December 2026).
 - European Council. *EU-Turkey statement, 18 March 2016*. Press release 144/16 (copy hosted by Statewatch). https://www.statewatch.org/news/2016/march/eu-turkey-statement-18-3-16.pdf (Accessed 8 December 2026).
 - European Commission. *The European Union and Tunisia: political agreement on a comprehensive partnership package*. 16 July 2023. https://enlargement.ec.europa.eu/news/european-union-and-tunisia-political-agreement-comprehensive-partnership-package-2023-07-16_en (Accessed 8 December 2026).
 - Betts, Alexander, and Paul Collier. *Refuge: Rethinking Refugee Policy in a Changing World*. Oxford: Oxford University Press, 2017.

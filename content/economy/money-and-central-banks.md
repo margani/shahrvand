@@ -45,7 +45,7 @@ A minority of thinkers favour tying money to gold, limiting banks' power to crea
 ## Examples
 
 ### Pressure on the US Federal Reserve
-In 2025 President Donald Trump sought to remove Federal Reserve governor Lisa Cook. In June 2026 the Supreme Court ruled, five to four, that she could stay in office while her case continued, treating removal of a governor as subject to judicial review. The dispute shows that independence rests on law and courts and can be contested.
+In 2025 President Donald Trump sought to remove Federal Reserve governor Lisa Cook. On 29 June 2026 the Supreme Court ruled, five to four, that she could stay in office while her challenge continued, reading the law to require that a governor be given notice and some opportunity to respond before being removed. The dispute shows that independence rests on law and courts and can be contested.
 
 ### Turkey
 Turkey went through very high inflation in the early 2020s: the twelve-month average was 58.5 per cent in 2024, and annual inflation was still 30.9 per cent in December 2025. Economists Refet Gürkaynak, Burçin Kısacıkoğlu and Sang Seok Lee link the episode to keeping interest rates far below what inflation required.
@@ -60,9 +60,10 @@ In the Weimar Republic, financing the state by creating money, in the middle of 
 - McLeay, Michael, Amar Radia, and Ryland Thomas. "Money creation in the modern economy." *Bank of England Quarterly Bulletin*, 2014 Q1. https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy (Accessed 19 December 2026).
 - Alesina, Alberto, and Lawrence H. Summers. "Central Bank Independence and Macroeconomic Performance: Some Comparative Evidence." *Journal of Money, Credit and Banking*, Vol. 25, No. 2, 1993, pp. 151–162.
 - Tombini, Alexandre. "Central bank independence in a changing world." Bank for International Settlements, 12 November 2025. https://www.bis.org/speeches/sp251112.htm (Accessed 19 December 2026).
-- Trump v. Cook, No. 25A312 (2026). https://supreme.justia.com/cases/federal/us/609/25a312/ (Accessed 19 December 2026).
-- *Hürriyet Daily News*. "Türkiye's year-end annual inflation eases to 30.89 pct." January 2026. https://www.hurriyetdailynews.com/turkiyes-year-end-annual-inflation-eases-to-30-89-pct-217498 (Accessed 19 December 2026).
+- *Trump v. Cook*, No. 25A312, decided 29 June 2026. Summary: Wikipedia, "Trump v. Cook." https://en.wikipedia.org/wiki/Trump_v._Cook (Accessed 19 December 2026).
+- *Hürriyet Daily News*. "Türkiye's annual inflation rate drops to 30.89 percent in December." 5 January 2026. https://www.hurriyetdailynews.com/turkiyes-year-end-annual-inflation-eases-to-30-89-pct-217498 (Accessed 19 December 2026).
 - Gürkaynak, Refet S., Burçin Kısacıkoğlu, and Sang Seok Lee. "Exchange Rate and Inflation under Weak Monetary Policy: Turkey Verifies Theory." *Economic Policy*, No. 115, 2023.
+- Wikipedia. "Hyperinflation in the Weimar Republic." https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic (Accessed 19 December 2026).
 - Wikipedia. "CFA franc." https://en.wikipedia.org/wiki/CFA_franc (Accessed 19 December 2026).
 
 ## Further reading
