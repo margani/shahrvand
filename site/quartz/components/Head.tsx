@@ -4,6 +4,7 @@ import { CSSResourceToStyleElement, JSResourceToScriptElement } from "../util/re
 import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
+import { seo } from "../util/seo"
 
 export default (() => {
   const Head: QuartzComponent = ({
@@ -12,13 +13,20 @@ export default (() => {
     externalResources,
     ctx,
   }: QuartzComponentProps) => {
-    const titleSuffix = cfg.pageTitleSuffix ?? ""
-    const title =
-      (fileData.frontmatter?.title ?? i18n(cfg.locale).propertyDefaults.title) + titleSuffix
-    const description =
+    const ownDescription =
       fileData.frontmatter?.socialDescription ??
       fileData.frontmatter?.description ??
       unescapeHTML(fileData.description?.trim() ?? i18n(cfg.locale).propertyDefaults.description)
+    const meta = seo({
+      baseUrl: cfg.baseUrl ?? "example.com",
+      siteName: cfg.pageTitle,
+      slug: fileData.slug!,
+      title: fileData.frontmatter?.title ?? i18n(cfg.locale).propertyDefaults.title,
+      description: ownDescription,
+      modified: fileData.dates?.modified,
+      allSlugs: ctx.allSlugs,
+    })
+    const { title, description } = meta
 
     const { css, js, additionalHead } = externalResources
 
@@ -26,10 +34,6 @@ export default (() => {
     const path = url.pathname as FullSlug
     const baseDir = fileData.slug === "404" ? path : pathToRoot(fileData.slug!)
     const iconPath = joinSegments(baseDir, "static/icon.png")
-
-    // Url of current page
-    const socialUrl =
-      fileData.slug === "404" ? url.toString() : joinSegments(url.toString(), fileData.slug!)
 
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some((e) => e.name === "CustomOgImages")
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
@@ -68,9 +72,10 @@ export default (() => {
         <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossOrigin="anonymous" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-        <meta name="og:site_name" content={cfg.pageTitle}></meta>
+        <meta property="og:site_name" content={cfg.pageTitle}></meta>
+        <meta property="og:locale" content={meta.locale} />
         <meta property="og:title" content={title} />
-        <meta property="og:type" content="website" />
+        <meta property="og:type" content={meta.article ? "article" : "website"} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
@@ -92,8 +97,8 @@ export default (() => {
         {cfg.baseUrl && (
           <>
             <meta property="twitter:domain" content={cfg.baseUrl}></meta>
-            <meta property="og:url" content={socialUrl}></meta>
-            <meta property="twitter:url" content={socialUrl}></meta>
+            <meta property="og:url" content={meta.canonical}></meta>
+            <meta property="twitter:url" content={meta.canonical}></meta>
           </>
         )}
 
@@ -105,9 +110,20 @@ export default (() => {
         <meta name="theme-color" content="#1a2138" media="(prefers-color-scheme: dark)" />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-title" content="Learn" />
+        <meta name="apple-mobile-web-app-title" content={cfg.pageTitle} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
+        {meta.noindex ? (
+          <meta name="robots" content="noindex, follow" />
+        ) : (
+          <link rel="canonical" href={meta.canonical} />
+        )}
+        {meta.alternates.map((a) => (
+          <link rel="alternate" hrefLang={a.lang} href={a.href} />
+        ))}
+        {meta.jsonLd && (
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: meta.jsonLd }} />
+        )}
 
         {css.map((resource) => CSSResourceToStyleElement(resource, true))}
         {js

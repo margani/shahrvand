@@ -12,6 +12,7 @@ import { createHash } from "node:crypto"
 import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs"
 import { join, relative, sep } from "node:path"
 import { fileURLToPath } from "node:url"
+import yaml from "js-yaml"
 
 const root = join(fileURLToPath(import.meta.url), "..", "..")
 const contentDir = join(root, "..", "content")
@@ -31,7 +32,9 @@ const sha = (h) => h.digest("hex")
 
 // Obsidian metadata and OS junk are not documents.
 const isDocument = (r) =>
-  !r.split("/").some((s) => s.startsWith("_") || s === ".obsidian" || s === ".git" || s === ".DS_Store")
+  !r
+    .split("/")
+    .some((s) => s.startsWith("_") || s === ".obsidian" || s === ".git" || s === ".DS_Store")
 const docs = walk(contentDir)
   .map((p) => rel(contentDir, p))
   .filter(isDocument)
@@ -53,9 +56,36 @@ for (const r of docs)
     .update("\0")
 const content = sha(contentHash).slice(0, 8)
 
+// What search engines read. The plugin's sitemap lists tag pages (noindex) and /index
+// addresses (which redirect), and nothing told a crawler where the sitemap is.
+const base =
+  "https://" +
+  yaml.load(readFileSync(join(root, "quartz.config.yaml"), "utf8")).configuration.baseUrl
+const sitemapFile = join(publicDir, "sitemap.xml")
+const sitemap = readFileSync(sitemapFile, "utf8").replace(
+  /<url>\s*<loc>([^<]*)<\/loc>[\s\S]*?<\/url>/g,
+  (entry, loc) => {
+    const path = loc.slice(base.length)
+    if (path === "/404" || path === "/tags" || path.startsWith("/tags/")) return ""
+    return entry.replace(loc, base + (path.replace(/\/(index)?$/, "") || "/"))
+  },
+)
+writeFileSync(sitemapFile, sitemap)
+writeFileSync(
+  join(publicDir, "robots.txt"),
+  `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`,
+)
+
 // sitemap and RSS carry build dates, sw.js and version.json are generated here, _headers is
 // not content. Everything else is part of the offline copy.
-const SKIP = new Set(["sw.js", "version.json", "_headers", "sitemap.xml", "index.xml"])
+const SKIP = new Set([
+  "sw.js",
+  "version.json",
+  "_headers",
+  "sitemap.xml",
+  "index.xml",
+  "robots.txt",
+])
 const files = walk(publicDir)
   .map((p) => rel(publicDir, p))
   .filter((r) => !SKIP.has(r))
@@ -63,6 +93,34 @@ if (files.length === 0) {
   console.error("postbuild: public/ is empty; run `quartz build` first")
   process.exit(2)
 }
+
+// The search plugin indexed the full text of every page on every page view: about 6 s of blocked
+// main thread on a phone (Lighthouse, 2026-12-20). Index when the search box is first opened.
+const scriptDir = join(publicDir, "static", "scripts")
+const searchPatches = [
+  [
+    "async function Si(){Rt||(Z=await bi(),await ki(),Rt=!0)}",
+    "var Sp;function Si(){return Sp||(Sp=(async()=>{Z=await bi(),await ki(),Rt=!0})())}",
+  ],
+  ["await Si(),await wi()", "await wi()"],
+  ["W=_=>{Me=_,", "W=_=>{Si(),Me=_,"],
+  [
+    "nt=async _=>{let A=_.target.value;bt=A;",
+    "nt=async _=>{let A=_.target.value;bt=A;await Si();if(A!==_.target.value)return;",
+  ],
+]
+const searchScript = readdirSync(scriptDir)
+  .map((n) => join(scriptDir, n))
+  .find((p) => readFileSync(p, "utf8").includes(searchPatches[0][0]))
+let patched = searchScript ? readFileSync(searchScript, "utf8") : ""
+for (const [from, to] of searchPatches) {
+  if (patched.split(from).length !== 2) {
+    console.error("postbuild: the search patch no longer matches (plugin upgraded?):", from)
+    process.exit(1)
+  }
+  patched = patched.replace(from, () => to)
+}
+writeFileSync(searchScript, patched)
 
 // URL a browser asks for: pages are served without ".html" (html_handling: drop-trailing-slash).
 const urlFor = (r) => {
@@ -87,7 +145,9 @@ const version = {
   commit,
   built,
   // about/ holds site pages (what's new), not topics.
-  documents: docs.filter((d) => d.endsWith(".md") && !d.endsWith(".fa.md") && !d.startsWith("about/")).length,
+  documents: docs.filter(
+    (d) => d.endsWith(".md") && !d.endsWith(".fa.md") && !d.startsWith("about/"),
+  ).length,
   persian: docs.filter((d) => d.endsWith(".fa.md") && !d.startsWith("about/")).length,
   cache: cacheKey,
 }

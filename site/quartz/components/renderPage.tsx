@@ -368,7 +368,10 @@ export function renderPage(
   const Body = BodyConstructor()
   const frame = resolveFrame(frameName)
 
-  const lang = componentData.fileData.frontmatter?.lang ?? cfg.locale?.split("-")[0] ?? "en"
+  // A Persian twin is name.fa.md. Without this, search engines were told it is English.
+  const lang =
+    componentData.fileData.frontmatter?.lang ??
+    (slug.endsWith(".fa") ? "fa" : (cfg.locale?.split("-")[0] ?? "en"))
   const direction = i18n(cfg.locale).direction ?? "ltr"
   // During local dev (--serve), the dev server serves from root without the
   // baseUrl subpath, so basePath must be empty to avoid broken links.
