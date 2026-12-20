@@ -25,7 +25,7 @@
   // Sign-in codes are emailed through Cloudflare Email Sending; mail.whosane.dev is already onboarded.
   // Secret (never in this file): CODE_KEY, the key for the code hash (wrangler secret put CODE_KEY).
   "send_email": [{ "name": "EMAIL" }],
-  "vars": { "MAIL_FROM": "shahrvand@mail.whosane.dev" },
+  "vars": { "MAIL_FROM": "shahrvand@mail.shahrvand.app" },
   "assets": {
     "binding": "ASSETS",
     // Everything, so the old address can redirect. Static files skip the Worker.
