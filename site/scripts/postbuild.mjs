@@ -144,12 +144,16 @@ let isolated = 0
 for (const file of walk(publicDir).filter((f) => f.endsWith(".fa.html"))) {
   const html = readFileSync(file, "utf8")
   const fixed = html.replace(/<article[\s\S]*?<\/article>/g, (article) =>
-    article.replace(/<li>((?:(?!<\/?(?:li|ul|ol|p)[\s>])[\s\S])*)<\/li>/g, (li, inner) => {
-      const text = inner.replace(/<[^>]*>/g, "")
-      if (!/[A-Za-z]/.test(text) || /[\u0600-\u06FF]/.test(text)) return li
-      isolated++
-      return `<li><bdi dir="ltr">${inner}</bdi></li>`
-    }),
+    // Loose lists put the text in a <p> inside the item, so both are matched.
+    article.replace(
+      /<(li|p)>((?:(?!<\/?(?:li|ul|ol|p)[\s>])[\s\S])*)<\/\1>/g,
+      (block, tag, inner) => {
+        const text = inner.replace(/<[^>]*>/g, "")
+        if (!/[A-Za-z]/.test(text) || /[\u0600-\u06FF]/.test(text)) return block
+        isolated++
+        return `<${tag}><bdi dir="ltr">${inner}</bdi></${tag}>`
+      },
+    ),
   )
   if (fixed !== html) writeFileSync(file, fixed)
 }

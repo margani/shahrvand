@@ -29,7 +29,7 @@
   "assets": {
     "binding": "ASSETS",
     // Everything, so the old address can redirect. Static files skip the Worker.
-    "run_worker_first": ["/*", "!/static/*"],
+    "run_worker_first": ["/*", "!/static/*", "!/*.css", "!/*.js"],
     "directory": "./public",
     "not_found_handling": "404-page",
     "html_handling": "drop-trailing-slash"
