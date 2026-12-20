@@ -22,7 +22,7 @@
       "migrations_dir": "migrations"
     }
   ],
-  // Sign-in codes are emailed through Cloudflare Email Sending; mail.whosane.dev is already onboarded.
+  // Sign-in codes are emailed through Cloudflare Email Sending; mail.shahrvand.app is onboarded.
   // Secret (never in this file): CODE_KEY, the key for the code hash (wrangler secret put CODE_KEY).
   "send_email": [{ "name": "EMAIL" }],
   "vars": { "MAIL_FROM": "shahrvand@mail.shahrvand.app" },
