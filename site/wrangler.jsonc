@@ -7,7 +7,11 @@
   "compatibility_date": "2026-09-30",
   "workers_dev": false,
   "preview_urls": false,
-  "routes": [{ "pattern": "shahrvand.whosane.dev", "custom_domain": true }],
+  // The old address stays attached only to redirect (worker/index.ts).
+  "routes": [
+    { "pattern": "shahrvand.app", "custom_domain": true },
+    { "pattern": "shahrvand.whosane.dev", "custom_domain": true }
+  ],
   // Pages are static assets; only /api/* and /auth/* run the Worker (reader accounts in D1).
   "main": "worker/index.ts",
   "d1_databases": [
@@ -24,7 +28,8 @@
   "vars": { "MAIL_FROM": "shahrvand@mail.whosane.dev" },
   "assets": {
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/auth/*"],
+    // Everything, so the old address can redirect. Static files skip the Worker.
+    "run_worker_first": ["/*", "!/static/*", "!/*.css", "!/*.js"],
     "directory": "./public",
     "not_found_handling": "404-page",
     "html_handling": "drop-trailing-slash"

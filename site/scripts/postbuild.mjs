@@ -12,6 +12,7 @@ import { createHash } from "node:crypto"
 import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs"
 import { join, relative, sep } from "node:path"
 import { fileURLToPath } from "node:url"
+import yaml from "js-yaml"
 
 const root = join(fileURLToPath(import.meta.url), "..", "..")
 const contentDir = join(root, "..", "content")
@@ -31,7 +32,9 @@ const sha = (h) => h.digest("hex")
 
 // Obsidian metadata and OS junk are not documents.
 const isDocument = (r) =>
-  !r.split("/").some((s) => s.startsWith("_") || s === ".obsidian" || s === ".git" || s === ".DS_Store")
+  !r
+    .split("/")
+    .some((s) => s.startsWith("_") || s === ".obsidian" || s === ".git" || s === ".DS_Store")
 const docs = walk(contentDir)
   .map((p) => rel(contentDir, p))
   .filter(isDocument)
@@ -53,15 +56,110 @@ for (const r of docs)
     .update("\0")
 const content = sha(contentHash).slice(0, 8)
 
+// What search engines read. The plugin's sitemap lists tag pages (noindex) and /index
+// addresses (which redirect), and nothing told a crawler where the sitemap is.
+const base =
+  "https://" +
+  yaml.load(readFileSync(join(root, "quartz.config.yaml"), "utf8")).configuration.baseUrl
+const sitemapFile = join(publicDir, "sitemap.xml")
+const sitemap = readFileSync(sitemapFile, "utf8").replace(
+  /<url>\s*<loc>([^<]*)<\/loc>[\s\S]*?<\/url>/g,
+  (entry, loc) => {
+    const path = loc.slice(base.length)
+    if (path === "/404" || path === "/tags" || path.startsWith("/tags/")) return ""
+    return entry.replace(loc, base + (path.replace(/\/(index)?$/, "") || "/"))
+  },
+)
+writeFileSync(sitemapFile, sitemap)
+writeFileSync(
+  join(publicDir, "robots.txt"),
+  `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`,
+)
+
 // sitemap and RSS carry build dates, sw.js and version.json are generated here, _headers is
 // not content. Everything else is part of the offline copy.
-const SKIP = new Set(["sw.js", "version.json", "_headers", "sitemap.xml", "index.xml"])
+const SKIP = new Set([
+  "sw.js",
+  "version.json",
+  "_headers",
+  "sitemap.xml",
+  "index.xml",
+  "robots.txt",
+])
 const files = walk(publicDir)
   .map((p) => rel(publicDir, p))
   .filter((r) => !SKIP.has(r))
 if (files.length === 0) {
   console.error("postbuild: public/ is empty; run `quartz build` first")
   process.exit(2)
+}
+
+// The search plugin indexed the full text of every page on every page view: about 6 s of blocked
+// main thread on a phone (Lighthouse, 2026-12-20). Index when the search box is first opened.
+const scriptDir = join(publicDir, "static", "scripts")
+const searchPatches = [
+  [
+    "async function Si(){Rt||(Z=await bi(),await ki(),Rt=!0)}",
+    "var Sp;function Si(){return Sp||(Sp=(async()=>{Z=await bi(),await ki(),Rt=!0})())}",
+  ],
+  ["await Si(),await wi()", "await wi()"],
+  ["W=_=>{Me=_,", "W=_=>{Si(),Me=_,"],
+  [
+    "nt=async _=>{let A=_.target.value;bt=A;",
+    "nt=async _=>{let A=_.target.value;bt=A;await Si();if(A!==_.target.value)return;",
+  ],
+]
+const searchScript = readdirSync(scriptDir)
+  .map((n) => join(scriptDir, n))
+  .find((p) => readFileSync(p, "utf8").includes(searchPatches[0][0]))
+let patched = searchScript ? readFileSync(searchScript, "utf8") : ""
+for (const [from, to] of searchPatches) {
+  if (patched.split(from).length !== 2) {
+    console.error("postbuild: the search patch no longer matches (plugin upgraded?):", from)
+    process.exit(1)
+  }
+  patched = patched.replace(from, () => to)
+}
+writeFileSync(searchScript, patched)
+
+// The heading-link plugin writes role="anchor" (not a role) and an empty aria-hidden (which hides
+// nothing), so screen readers met a nameless link after every heading (#41).
+let anchors = 0
+for (const file of walk(publicDir).filter((f) => f.endsWith(".html"))) {
+  const html = readFileSync(file, "utf8")
+  const fixed = html.replace(/<a role="anchor" aria-hidden(?:="")? tabindex="-1"/g, () => {
+    anchors++
+    return '<a aria-hidden="true" tabindex="-1"'
+  })
+  if (fixed !== html) writeFileSync(file, fixed)
+}
+if (!anchors) {
+  console.error("postbuild: no heading anchors matched, recheck the heading-link markup")
+  process.exit(1)
+}
+
+// A reference written only in English, inside a right-to-left page, had its full stop and numbers
+// moved to the wrong end (#42). Isolate it; the bullet and alignment stay with the Persian page.
+let isolated = 0
+for (const file of walk(publicDir).filter((f) => f.endsWith(".fa.html"))) {
+  const html = readFileSync(file, "utf8")
+  const fixed = html.replace(/<article[\s\S]*?<\/article>/g, (article) =>
+    // Loose lists put the text in a <p> inside the item, so both are matched.
+    article.replace(
+      /<(li|p)>((?:(?!<\/?(?:li|ul|ol|p)[\s>])[\s\S])*)<\/\1>/g,
+      (block, tag, inner) => {
+        const text = inner.replace(/<[^>]*>/g, "")
+        if (!/[A-Za-z]/.test(text) || /[\u0600-\u06FF]/.test(text)) return block
+        isolated++
+        return `<${tag}><bdi dir="ltr">${inner}</bdi></${tag}>`
+      },
+    ),
+  )
+  if (fixed !== html) writeFileSync(file, fixed)
+}
+if (!isolated) {
+  console.error("postbuild: no English list items found on Persian pages, recheck the markup")
+  process.exit(1)
 }
 
 // URL a browser asks for: pages are served without ".html" (html_handling: drop-trailing-slash).
@@ -87,7 +185,9 @@ const version = {
   commit,
   built,
   // about/ holds site pages (what's new), not topics.
-  documents: docs.filter((d) => d.endsWith(".md") && !d.endsWith(".fa.md") && !d.startsWith("about/")).length,
+  documents: docs.filter(
+    (d) => d.endsWith(".md") && !d.endsWith(".fa.md") && !d.startsWith("about/"),
+  ).length,
   persian: docs.filter((d) => d.endsWith(".fa.md") && !d.startsWith("about/")).length,
   cache: cacheKey,
 }
@@ -95,10 +195,24 @@ writeFileSync(join(publicDir, "version.json"), JSON.stringify(version) + "\n")
 
 const urls = ["/version.json", ...manifest.map(([u]) => u)]
 const sw = `// Generated by scripts/postbuild.mjs. Do not edit.
+// On the old address this worker only removes itself, so that the next load reaches the redirect.
+const MOVED = self.location.hostname === "shahrvand.whosane.dev"
+if (MOVED) {
+  self.addEventListener("install", () => self.skipWaiting())
+  self.addEventListener("activate", (event) => {
+    event.waitUntil((async () => {
+      for (const k of await caches.keys()) await caches.delete(k)
+      await self.registration.unregister()
+      for (const c of await self.clients.matchAll({ type: "window" })) c.navigate(c.url)
+    })())
+  })
+}
+
 const CACHE = ${JSON.stringify("shahrvand-" + cacheKey)}
 const FONTS = "shahrvand-fonts"
 const PRECACHE = ${JSON.stringify(urls)}
 
+if (!MOVED) {
 self.addEventListener("install", (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE)
@@ -162,6 +276,7 @@ self.addEventListener("fetch", (event) => {
     return fetch(req)
   })())
 })
+}
 `
 writeFileSync(join(publicDir, "sw.js"), sw)
 

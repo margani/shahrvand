@@ -8,3 +8,4 @@ if [ "$(git rev-parse --is-shallow-repository)" = true ]; then
 fi
 npm run build:site
 npm run audit:content
+npm run audit:seo

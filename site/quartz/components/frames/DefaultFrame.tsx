@@ -32,7 +32,7 @@ export const DefaultFrame: PageFrame = {
           ))}
           {slug && <TopNav {...componentData} />}
         </div>
-        <div class={home ? "center rm-is-home" : "center"}>
+        <main class={home ? "center rm-is-home" : "center"}>
           {home ? (
             <Home {...componentData} />
           ) : (
@@ -59,7 +59,7 @@ export const DefaultFrame: PageFrame = {
               </div>
             </>
           )}
-        </div>
+        </main>
         <div class="right sidebar" data-sidebar-mode={sidebars?.right ?? "fit"}>
           {!home && right.map((BodyComponent) => <BodyComponent {...componentData} />)}
         </div>

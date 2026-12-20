@@ -5,7 +5,7 @@ political literacy: how politics works, the ideas and vocabulary behind it,
 and how to read political news critically.
 
 Shahrvand (شهروند) means "citizen". Read it at
-<https://shahrvand.whosane.dev>. The text is machine-written and no person has
+<https://shahrvand.app>. The text is machine-written and no person has
 reviewed it yet; corrections are welcome.
 
 ## How it reads

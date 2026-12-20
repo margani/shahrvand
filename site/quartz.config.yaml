@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics: null
   locale: en-US
-  baseUrl: shahrvand.whosane.dev
+  baseUrl: shahrvand.app
   ignorePatterns:
     - private
     - templates

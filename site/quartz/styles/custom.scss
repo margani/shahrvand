@@ -767,3 +767,65 @@ html[lang="fa"] article ol {
   color: var(--darkgray);
   font-size: 0.85rem;
 }
+
+// Until Vazirmatn arrives, lay out with a system font squeezed to its size, or the page jumps when it
+// lands (#41, CLS 0.18). size-adjust is the measured width ratio for Latin and for Persian text; the
+// overrides are Vazirmatn's ascent (102.5%) and descent (53.7%) divided by it.
+@font-face {
+  font-family: "Vazirmatn Fallback";
+  font-weight: 100 500;
+  src: local("Arial"), local("Liberation Sans"), local("Roboto");
+  unicode-range: U+0000-05FF, U+2000-206F;
+  size-adjust: 100%;
+  ascent-override: 102.5%;
+  descent-override: 53.7%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Vazirmatn Fallback";
+  font-weight: 100 500;
+  src: local("Arial"), local("DejaVu Sans");
+  unicode-range: U+0600-06FF, U+0750-077F, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF;
+  size-adjust: 93%;
+  ascent-override: 110.2%;
+  descent-override: 57.7%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Vazirmatn Fallback";
+  font-weight: 600 900;
+  src: local("Arial Bold"), local("Liberation Sans Bold"), local("Roboto Bold");
+  unicode-range: U+0000-05FF, U+2000-206F;
+  size-adjust: 100%;
+  ascent-override: 102.5%;
+  descent-override: 53.7%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Vazirmatn Fallback";
+  font-weight: 600 900;
+  src: local("Arial Bold"), local("DejaVu Sans Bold");
+  unicode-range: U+0600-06FF, U+0750-077F, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF;
+  size-adjust: 93%;
+  ascent-override: 110.2%;
+  descent-override: 57.7%;
+  line-gap-override: 0%;
+}
+// Doubled selector: the generated theme sets the same variables on :root.
+:root:root {
+  --titleFont: "Vazirmatn", "Vazirmatn Fallback", system-ui, sans-serif;
+  --headerFont: "Vazirmatn", "Vazirmatn Fallback", system-ui, sans-serif;
+  --bodyFont: "Vazirmatn", "Vazirmatn Fallback", system-ui, sans-serif;
+}
+
+// The fonts plugin names Vazirmatn alone on headings, after the variables above.
+:is(h1, h2, h3, h4, h5, h6)[class],
+:is(h1, h2, h3, h4, h5, h6):not(#_) {
+  font-family: var(--headerFont);
+}
+
+// The stock footer is faded to 70%, which fails the contrast check on its links.
+.page > #quartz-body > footer {
+  opacity: 1;
+  color: var(--gray);
+}
