@@ -44,6 +44,22 @@ const hex = (b: ArrayBuffer) =>
   [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("")
 const sha256 = async (s: string) =>
   hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))
+// Plain text takes the message's left-to-right direction, which put the full stop on the wrong
+// side of the Persian lines in Gmail. The HTML part states the direction; U+200F helps text readers.
+function signInMail(code: string) {
+  const en = [
+    `Your Shahrvand sign-in code is ${code}`,
+    "It works once and expires in 10 minutes. If you did not ask for it, ignore this message.",
+  ]
+  const fa = [`کد ورود شما به شهروند: ${code}`, "این کد یک‌بار مصرف است و تا ۱۰ دقیقه اعتبار دارد."]
+  const block = (dir: string, lang: string, lines: string[]) =>
+    `<div dir="${dir}" lang="${lang}">${lines.map((l) => `<p>${l}</p>`).join("")}</div>`
+  return {
+    text: `${en.join("\n\n")}\n\n${fa.map((l) => `\u200F${l}`).join("\n")}`,
+    html: block("ltr", "en", en) + block("rtl", "fa", fa),
+  }
+}
+
 async function hmac(key: string, s: string) {
   const k = await crypto.subtle.importKey(
     "raw",
@@ -171,7 +187,7 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
         to: email,
         from: { email: env.MAIL_FROM, name: "Shahrvand" },
         subject: `${code} is your Shahrvand code`,
-        text: `Your Shahrvand sign-in code is ${code}\n\nIt works once and expires in 10 minutes. If you did not ask for it, ignore this message.\n\nکد ورود شما به شهروند: ${code}\nاین کد یک‌بار مصرف است و تا ۱۰ دقیقه اعتبار دارد.`,
+        ...signInMail(code),
       })
     } catch (e) {
       await env.DB.prepare("DELETE FROM login_codes WHERE id = ?").bind(id).run()
