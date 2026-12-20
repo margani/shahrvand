@@ -122,6 +122,42 @@ for (const [from, to] of searchPatches) {
 }
 writeFileSync(searchScript, patched)
 
+// The heading-link plugin writes role="anchor" (not a role) and an empty aria-hidden (which hides
+// nothing), so screen readers met a nameless link after every heading (#41).
+let anchors = 0
+for (const file of walk(publicDir).filter((f) => f.endsWith(".html"))) {
+  const html = readFileSync(file, "utf8")
+  const fixed = html.replace(/<a role="anchor" aria-hidden(?:="")? tabindex="-1"/g, () => {
+    anchors++
+    return '<a aria-hidden="true" tabindex="-1"'
+  })
+  if (fixed !== html) writeFileSync(file, fixed)
+}
+if (!anchors) {
+  console.error("postbuild: no heading anchors matched, recheck the heading-link markup")
+  process.exit(1)
+}
+
+// A reference written only in English, inside a right-to-left page, had its full stop and numbers
+// moved to the wrong end (#42). Isolate it; the bullet and alignment stay with the Persian page.
+let isolated = 0
+for (const file of walk(publicDir).filter((f) => f.endsWith(".fa.html"))) {
+  const html = readFileSync(file, "utf8")
+  const fixed = html.replace(/<article[\s\S]*?<\/article>/g, (article) =>
+    article.replace(/<li>((?:(?!<\/?(?:li|ul|ol|p)[\s>])[\s\S])*)<\/li>/g, (li, inner) => {
+      const text = inner.replace(/<[^>]*>/g, "")
+      if (!/[A-Za-z]/.test(text) || /[\u0600-\u06FF]/.test(text)) return li
+      isolated++
+      return `<li><bdi dir="ltr">${inner}</bdi></li>`
+    }),
+  )
+  if (fixed !== html) writeFileSync(file, fixed)
+}
+if (!isolated) {
+  console.error("postbuild: no English list items found on Persian pages, recheck the markup")
+  process.exit(1)
+}
+
 // URL a browser asks for: pages are served without ".html" (html_handling: drop-trailing-slash).
 const urlFor = (r) => {
   if (r === "index.html") return "/"
