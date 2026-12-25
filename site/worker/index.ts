@@ -15,6 +15,10 @@ type Env = {
   MAIL_FROM: string
   // Secret that keys the code hash. Without it sign-in refuses to run rather than weakening itself.
   CODE_KEY?: string
+  // The bot check on code requests. On only when both are set, so that a half-configured server
+  // still lets people sign in. The site key is public, the secret is not.
+  TURNSTILE_SITEKEY?: string
+  TURNSTILE_SECRET?: string
   // Local tests only: return the code in the response instead of emailing it. Never set in production.
   DEV_RETURN_CODE?: string
 }
@@ -32,6 +36,9 @@ const PER_EMAIL_PER_HOUR = 5
 // Every code allows MAX_ATTEMPTS guesses, so codes per day is what bounds guessing at one address.
 const PER_EMAIL_PER_DAY = 10
 const PER_IP_PER_HOUR = 20
+// Across everybody. The limits above are per address and per sender, so many of each could send mail
+// without end; this bounds what a bad day can cost and what it does to the sending domain.
+const PER_DAY_TOTAL = 200
 // Request rows hold an address, so they go as soon as no limit needs them.
 const CODE_KEEP_MS = 24 * 3600 * 1000
 // Per reader. Without these one account could fill the database for everybody.
@@ -206,6 +213,25 @@ async function startSession(env: Env, userId: string) {
   return token
 }
 
+const botCheckOn = (env: Env) => Boolean(env.TURNSTILE_SITEKEY && env.TURNSTILE_SECRET)
+
+async function passedBotCheck(env: Env, token: unknown, ip: string) {
+  if (typeof token !== "string" || token.length === 0 || token.length > 2048) return false
+  try {
+    const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ secret: env.TURNSTILE_SECRET, response: token, remoteip: ip }),
+      signal: AbortSignal.timeout(5000),
+    })
+    return ((await res.json()) as { success?: unknown }).success === true
+  } catch (e) {
+    // Closed on failure: an unreachable check must not switch the protection off.
+    console.error("bot check failed", e instanceof Error ? e.message : e)
+    return false
+  }
+}
+
 // Also run daily by the cron trigger: with cleanup only on sign-in requests, addresses stayed
 // stored for as long as nobody else asked for a code.
 async function sweep(env: Env) {
@@ -221,6 +247,8 @@ async function sweep(env: Env) {
 async function authRoute(request: Request, env: Env, url: URL): Promise<Response> {
   const now = new Date()
   const iso = now.toISOString()
+  if (request.method === "GET" && url.pathname === "/auth/config")
+    return json({ turnstile: botCheckOn(env) ? env.TURNSTILE_SITEKEY : null })
   if (request.method !== "POST") return json({ error: "Not found" }, 404)
 
   if (url.pathname === "/auth/request") {
@@ -230,6 +258,8 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
     const email = text(b.email, "email", 320, true).trim().toLowerCase()
     if (!EMAIL.test(email)) throw new BadRequest("Bad email")
     const address = request.headers.get("cf-connecting-ip") ?? ""
+    if (botCheckOn(env) && !(await passedBotCheck(env, b.turnstile, address)))
+      return json({ error: "The bot check failed. Try again." }, 403)
     // Keyed hash: enough to count requests, and no reader's IP address is stored.
     const ip = address && (await hmac(env.CODE_KEY, `ip:${ipBucket(address)}`))
     const ago = (ms: number) => new Date(now.getTime() - ms).toISOString()
@@ -241,7 +271,8 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
        SELECT ?1, ?2, ?3, ?4, ?5, ?6
        WHERE (SELECT COUNT(*) FROM login_codes WHERE email = ?2 AND created_at > ?7) < ${PER_EMAIL_PER_HOUR}
          AND (SELECT COUNT(*) FROM login_codes WHERE email = ?2 AND created_at > ?8) < ${PER_EMAIL_PER_DAY}
-         AND (?4 = '' OR (SELECT COUNT(*) FROM login_codes WHERE ip = ?4 AND created_at > ?7) < ${PER_IP_PER_HOUR})`,
+         AND (?4 = '' OR (SELECT COUNT(*) FROM login_codes WHERE ip = ?4 AND created_at > ?7) < ${PER_IP_PER_HOUR})
+         AND (SELECT COUNT(*) FROM login_codes WHERE created_at > ?8) < ${PER_DAY_TOTAL}`,
     )
       .bind(
         id,
