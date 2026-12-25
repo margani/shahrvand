@@ -1,0 +1,68 @@
+{
+  "paths": {
+    "en": [
+      "Learning paths",
+      "Ordered reading routes through politics, from the first page to the last."
+    ],
+    "fa": ["مسیرهای یادگیری", "مسیرهای مرتب برای خواندن دربارهٔ سیاست، از صفحهٔ اول تا آخر."]
+  },
+  "foundations": {
+    "en": [
+      "Foundations",
+      "The basic ideas and words of politics: power, the state, ideologies, justice and freedom."
+    ],
+    "fa": ["مبانی", "ایده‌ها و واژه‌های پایهٔ سیاست: قدرت، دولت، ایدئولوژی‌ها، عدالت و آزادی."]
+  },
+  "institutions": {
+    "en": [
+      "Institutions",
+      "Constitutions, parliaments, courts, parties and elections: how decisions are made and checked."
+    ],
+    "fa": [
+      "نهادها",
+      "قانون اساسی، پارلمان، دادگاه، حزب و انتخابات: تصمیم‌ها چگونه گرفته و مهار می‌شوند."
+    ]
+  },
+  "rights": {
+    "en": [
+      "Rights",
+      "Human rights and civil liberties: what they are, where they come from and how they are contested."
+    ],
+    "fa": [
+      "حقوق",
+      "حقوق بشر و آزادی‌های مدنی: چه هستند، از کجا آمده‌اند و بر سر چه چیزی اختلاف است."
+    ]
+  },
+  "media": {
+    "en": [
+      "Media literacy",
+      "How to read political news critically: sources, propaganda, polls and misinformation."
+    ],
+    "fa": [
+      "سواد رسانه‌ای",
+      "چگونه خبر سیاسی را نقادانه بخوانیم: منبع‌ها، پروپاگاندا، نظرسنجی‌ها و اطلاعات نادرست."
+    ]
+  },
+  "economy": {
+    "en": [
+      "Political economy",
+      "Money, markets, inequality, welfare and trade, and the political choices behind them."
+    ],
+    "fa": ["اقتصاد سیاسی", "پول، بازار، نابرابری، رفاه و تجارت، و انتخاب‌های سیاسی پشت آن‌ها."]
+  },
+  "world": {
+    "en": [
+      "World politics",
+      "States, international organisations, war, peace and the rules between countries."
+    ],
+    "fa": ["سیاست جهانی", "کشورها، سازمان‌های بین‌المللی، جنگ، صلح و قاعده‌های میان کشورها."]
+  },
+  "history": {
+    "en": ["History", "The events and movements that shaped the politics of today."],
+    "fa": ["تاریخ", "رویدادها و جنبش‌هایی که سیاست امروز را ساخته‌اند."]
+  },
+  "about": {
+    "en": ["About", "About Shahrvand, a free bilingual site on political literacy."],
+    "fa": ["درباره", "دربارهٔ شهروند، سایتی رایگان و دوزبانه برای سواد سیاسی."]
+  }
+}

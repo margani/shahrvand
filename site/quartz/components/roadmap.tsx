@@ -4,6 +4,7 @@
 import type { Element, Root, RootContent } from "hast"
 import { QuartzComponentProps } from "./types"
 import { QuartzPluginData } from "../plugins/vfile"
+import { SECTION_TEXT } from "../util/seo"
 
 const MAIN_PATH = "paths/politics-from-zero"
 
@@ -60,7 +61,8 @@ export function sectionsOf(all: QuartzPluginData[], fa: boolean) {
       .filter((k) => k.startsWith(folder + "/") && !isFa(k) && !k.endsWith("/index"))
       .map((k) => {
         const slug = twin(files, k, fa)
-        return { key: k, slug, title: title(files.get(slug)!) }
+        const f = files.get(slug)!
+        return { key: k, slug, title: title(f), description: blurb(f) }
       })
       .sort((a, b) => a.title.localeCompare(b.title, fa ? "fa" : "en"))
     return { folder, name: fa ? faName : en, topics }
@@ -70,7 +72,7 @@ export function sectionsOf(all: QuartzPluginData[], fa: boolean) {
 function A({ slug, children, ...rest }: { slug: string; children: any; [k: string]: any }) {
   const cls = rest.class ? rest.class + " internal" : "internal"
   return (
-    <a {...rest} class={cls} href={"/" + (slug === "index" ? "" : slug)} data-slug={slug}>
+    <a {...rest} class={cls} href={"/" + slug.replace(/(^|\/)index$/, "")} data-slug={slug}>
       {children}
     </a>
   )
@@ -92,7 +94,12 @@ export function TopNav({ fileData }: QuartzComponentProps) {
     </a>
   )
   return (
-    <nav class="rm-nav">
+    <nav
+      class="rm-nav"
+      aria-label={fa ? "بخش‌های سایت" : "Site"}
+      data-en="Site"
+      data-fa="بخش‌های سایت"
+    >
       {link("path", "Paths", "مسیرها")}
       {link("topics", "Topics", "موضوع‌ها")}
     </nav>
@@ -193,6 +200,38 @@ export function Home({ fileData, allFiles }: QuartzComponentProps) {
   )
 }
 
+// The list page of one section: by title, or in the home page's order for the paths.
+export function SectionList({ fileData, allFiles }: QuartzComponentProps) {
+  const slug = fileData.slug as string
+  const fa = isFa(slug)
+  const folder = slug.split("/")[0]
+  const files = bySlug(allFiles)
+  const items =
+    folder === "paths"
+      ? pathsOf(allFiles, fa).map((p) => ({ ...p, description: blurb(files.get(p.slug)!) }))
+      : (sectionsOf(allFiles, fa).find((s) => s.folder === folder)?.topics ??
+        [...files.values()]
+          .filter((f) => {
+            const s = f.slug as string
+            return s.startsWith(folder + "/") && isFa(s) === fa && !base(s).endsWith("/index")
+          })
+          .map((f) => ({ slug: f.slug as string, title: title(f), description: blurb(f) })))
+  if (items.length === 0) throw new Error(`roadmap: no pages to list on ${slug}`)
+  return (
+    <article class="popover-hint rm-section" dir={fa ? "rtl" : "ltr"}>
+      <p class="rm-section-intro">{SECTION_TEXT[folder]?.[fa ? "fa" : "en"][1]}</p>
+      <ul class="rm-list">
+        {items.map((i) => (
+          <li>
+            <A slug={i.slug}>{i.title}</A>
+            {i.description && <p>{i.description}</p>}
+          </li>
+        ))}
+      </ul>
+    </article>
+  )
+}
+
 const placesOf = ({ fileData, allFiles }: QuartzComponentProps) => {
   const slug = fileData.slug as string
   return pathsOf(allFiles, isFa(slug))
@@ -203,7 +242,7 @@ const placesOf = ({ fileData, allFiles }: QuartzComponentProps) => {
 // Above the article: the page's place in each of its paths, then its one-sentence summary.
 export function TopicHead(props: QuartzComponentProps) {
   const slug = props.fileData.slug as string
-  if (!SECTIONS.some(([folder]) => slug.startsWith(folder + "/")) || slug.endsWith("/index"))
+  if (!SECTIONS.some(([folder]) => slug.startsWith(folder + "/")) || base(slug).endsWith("/index"))
     return null
   const fa = isFa(slug)
   const summary = props.fileData.frontmatter?.description as string | undefined
@@ -240,11 +279,40 @@ export function TopicHead(props: QuartzComponentProps) {
   )
 }
 
+// A topic on no path ended without a way on. The next topics of its section, in the order of the
+// section's list, starting over after the last.
+function MoreInSection({ fileData, allFiles }: QuartzComponentProps) {
+  const slug = fileData.slug as string
+  const fa = isFa(slug)
+  const section = sectionsOf(allFiles, fa).find((s) => slug.startsWith(s.folder + "/"))
+  const at = section ? section.topics.findIndex((t) => t.key === base(slug)) : -1
+  if (!section || at < 0) return null
+  const more = [...section.topics.slice(at + 1), ...section.topics.slice(0, at)].slice(0, 4)
+  return (
+    <nav class="rm-card rm-more-section" dir={fa ? "rtl" : "ltr"} aria-labelledby="rm-more-h">
+      <h2 id="rm-more-h">{fa ? "بیشتر در این بخش" : "More in this section"}</h2>
+      <ul class="rm-list">
+        {more.map((t) => (
+          <li>
+            <A slug={t.slug}>{t.title}</A>
+            {t.description && <p>{t.description}</p>}
+          </li>
+        ))}
+      </ul>
+      <p>
+        <A slug={`${section.folder}/index${fa ? ".fa" : ""}`}>
+          {fa ? `همهٔ موضوع‌های «${section.name}»` : `All topics in ${section.name}`}
+        </A>
+      </p>
+    </nav>
+  )
+}
+
 // Below the article: previous and next in the first path that holds the page.
 export function TopicNav(props: QuartzComponentProps) {
   const place = placesOf(props)[0]
-  if (!place) return null
   const fa = isFa(props.fileData.slug as string)
+  if (!place) return <MoreInSection {...props} />
   const { path, i } = place
   const prev = path.steps[i - 1]
   const next = path.steps[i + 1]

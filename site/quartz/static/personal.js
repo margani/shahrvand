@@ -28,9 +28,12 @@
     Email: "ایمیل", "Send code": "ارسال کد", Code: "کد", "Check code": "بررسی کد",
     "We sent a code to": "کدی فرستادیم به", "Use another email": "ایمیل دیگر",
     "Something went wrong. Try again.": "مشکلی پیش آمد. دوباره تلاش کنید.",
+    Yellow: "زرد", Green: "سبز", Blue: "آبی", Pink: "صورتی",
+    "Highlight colour": "رنگ هایلایت", "Edit highlight": "ویرایش هایلایت", "Highlight the selected text": "هایلایت متن انتخاب‌شده",
   }
   function T(k) { return document.documentElement.lang === "fa" && FA[k] ? FA[k] : k }
   var colors = ["yellow", "green", "blue", "pink"]
+  var COLOR_NAMES = { yellow: "Yellow", green: "Green", blue: "Blue", pink: "Pink" }
   var CTX = 40
   // Icon-only buttons; the accessible name and tooltip are set in paintBar. Static markup, no user text.
   var ICON_READ = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>'
@@ -48,7 +51,8 @@
       return r.json()
     })
   }
-  function titles() { return Promise.resolve(typeof fetchData !== "undefined" ? fetchData : {}).then(function (d) { return (d && d.content) || d || {} }) }
+  // slug -> title. The small list, not the search index: that one is several megabytes.
+  function titles() { return typeof sitePages === "function" ? sitePages() : Promise.resolve({}) }
   function slug() { return document.body.dataset.slug }
   // Read and Favorite belong to the topic, not to a language: name.fa is the Persian twin of name.
   // Highlights and notes stay per page, because the quoted text differs between the languages.
@@ -167,7 +171,7 @@
     var old = document.getElementById("ps-bar"); if (old) old.remove()
     var s = slug(), art = document.querySelector("article")
     // A section list or the 404 page is not something one reads, so it gets no read mark.
-    if (!s || !art || s === "index" || s === "404" || /\/index$/.test(s)) return
+    if (!s || !art || s === "404" || /(^|\/)index(\.fa)?$/.test(s)) return
     var bar = el("div", "ps-bar"); bar.id = "ps-bar"
     var r = el("button", "ps-btn ps-read-btn"); r.type = "button"
     var f = el("button", "ps-btn ps-fav-btn"); f.type = "button"
@@ -195,7 +199,7 @@
       Array.from(state.favorites).forEach(function (s) {
         if (!d[s]) return
         var fa = document.documentElement.lang === "fa" && d[s + ".fa"] ? s + ".fa" : s
-        var li = el("li"), a = el("a", "internal", d[fa].title); a.href = "/" + fa; a.setAttribute("data-slug", fa)
+        var li = el("li"), a = el("a", "internal", d[fa]); a.href = "/" + fa; a.setAttribute("data-slug", fa)
         li.appendChild(a); ul.appendChild(li)
       })
       if (!ul.children.length) return
@@ -240,6 +244,12 @@
       if (s - m.start > 0) node = node.splitText(s - m.start)
       var mk = el("mark", "ps-mark ps-" + a.color + (a.note ? " has-note" : ""))
       mk.setAttribute("data-ann", a.id)
+      // One highlight can be cut into several marks by the links and bold text inside it; only the
+      // first is a tab stop. Marks answered to the mouse alone before.
+      if (!marks.length) {
+        mk.tabIndex = 0; mk.setAttribute("role", "button"); mk.setAttribute("aria-haspopup", "dialog")
+        mk.setAttribute("aria-description", T("Edit highlight"))
+      }
       node.parentNode.replaceChild(mk, node); mk.appendChild(node)
       marks.push(mk)
     })
@@ -298,7 +308,13 @@
 
   // ---- popup for a text selection, and for an existing mark ----
   var pop = null
-  function closePop() { if (pop) { pop.remove(); pop = null } }
+  var popKey = "" // which selection the open popup belongs to
+  function closePop() { if (pop) { pop.remove(); pop = null; popKey = "" } }
+  // Back to the highlight the popup was opened from; saving redraws the marks, so look it up again.
+  function focusMark(id) {
+    var mk = document.querySelector('mark.ps-mark[tabindex][data-ann="' + id + '"]')
+    if (mk) mk.focus({ preventScroll: true })
+  }
   function place(box, rect) {
     document.body.appendChild(box)
     var w = box.offsetWidth
@@ -307,20 +323,30 @@
     box.style.top = (rect.bottom + window.scrollY + 8) + "px"
   }
   function colorRow(current, onPick) {
-    var row = el("div", "ps-colors")
+    var row = el("div", "ps-colors"); row.setAttribute("role", "group"); row.setAttribute("aria-label", T("Highlight colour"))
+    function paint(now) {
+      row.querySelectorAll(".ps-dot").forEach(function (d) {
+        var on = d.getAttribute("data-c") === now
+        d.classList.toggle("on", on); d.setAttribute("aria-pressed", on)
+      })
+    }
     colors.forEach(function (c) {
-      var b = el("button", "ps-dot ps-" + c); b.type = "button"; b.title = c
-      b.setAttribute("aria-label", c); if (c === current) b.classList.add("on")
-      b.addEventListener("click", function () { onPick(c) })
+      var b = el("button", "ps-dot ps-" + c); b.type = "button"; b.setAttribute("data-c", c)
+      b.title = b.ariaLabel = T(COLOR_NAMES[c])
+      b.addEventListener("click", function () { paint(c); onPick(c) })
       row.appendChild(b)
     })
+    paint(current)
     return row
   }
   function contextOf(range, art) {
     var nodes = textNodes(art), full = "", start = -1, end = -1
     nodes.forEach(function (n) {
+      // A triple click or a dragged touch handle can end on an element instead of a text node.
       if (n === range.startContainer) start = full.length + range.startOffset
+      else if (start < 0 && range.comparePoint(n, 0) === 0) start = full.length
       if (n === range.endContainer) end = full.length + range.endOffset
+      else if (range.comparePoint(n, n.nodeValue.length) === 0) end = full.length + n.nodeValue.length
       full += n.nodeValue
     })
     if (start < 0 || end < 0 || end <= start) return null
@@ -333,9 +359,11 @@
     var range = sel.getRangeAt(0)
     if (!art.contains(range.commonAncestorContainer) || (pop && pop.contains(range.commonAncestorContainer))) return
     var ctx = contextOf(range, art); if (!ctx || !ctx.quote.trim() || ctx.quote.length > 2000) return
+    var key = ctx.prefix + "\0" + ctx.quote + "\0" + ctx.suffix
+    if (pop && popKey === key) return // already open for this selection, perhaps with a note half typed
     var rect = range.getBoundingClientRect()
-    closePop()
-    pop = el("div", "ps-pop ps-ui")
+    closePop(); popKey = key
+    pop = el("div", "ps-pop ps-ui"); pop.setAttribute("role", "dialog"); pop.setAttribute("aria-label", T("Highlight the selected text"))
     var hl = el("button", "ps-btn", T("Highlight")); hl.type = "button"
     var nt = el("button", "ps-btn", T("Note")); nt.type = "button"
     function save(note, color) {
@@ -347,10 +375,10 @@
     hl.addEventListener("click", function () { save("", "yellow") })
     nt.addEventListener("click", function () {
       pop.textContent = ""
-      var ta = el("textarea", "ps-text"); ta.rows = 3; ta.placeholder = T("Note"); ta.setAttribute("dir", "auto")
+      var ta = el("textarea", "ps-text"); ta.rows = 3; ta.placeholder = ta.ariaLabel = T("Note"); ta.setAttribute("dir", "auto")
       var color = "yellow"
       var row = colorRow(color, function (c) {
-        color = c; row.querySelectorAll(".ps-dot").forEach(function (d) { d.classList.toggle("on", d.title === c) })
+        color = c
       })
       var ok = el("button", "ps-btn", T("Save")); ok.type = "button"
       ok.addEventListener("click", function () { save(ta.value, color) })
@@ -362,25 +390,44 @@
   function markPopup(mk) {
     var a = notes.filter(function (n) { return n.id === mk.getAttribute("data-ann") })[0]; if (!a) return
     closePop()
-    pop = el("div", "ps-pop ps-ui")
-    var ta = el("textarea", "ps-text"); ta.rows = 3; ta.value = a.note; ta.placeholder = T("Note"); ta.setAttribute("dir", "auto")
+    pop = el("div", "ps-pop ps-ui"); pop.setAttribute("role", "dialog"); pop.setAttribute("aria-label", T("Edit highlight"))
+    pop.setAttribute("data-for", a.id)
+    var ta = el("textarea", "ps-text"); ta.rows = 3; ta.value = a.note; ta.placeholder = ta.ariaLabel = T("Note"); ta.setAttribute("dir", "auto")
     var color = a.color
     var row = colorRow(color, function (c) {
-      color = c; row.querySelectorAll(".ps-dot").forEach(function (d) { d.classList.toggle("on", d.title === c) })
+      color = c
     })
     var ok = el("button", "ps-btn", T("Save")); ok.type = "button"
     var del = el("button", "ps-btn danger", T("Delete")); del.type = "button"
     ok.addEventListener("click", function () {
       api("PATCH", "/api/annotations/" + a.id, { note: ta.value, color: color }).then(function () {
-        a.note = ta.value; a.color = color; closePop(); paintAnnotations()
+        a.note = ta.value; a.color = color; closePop(); paintAnnotations(); focusMark(a.id)
       }).catch(function () { alert(T("Could not save")) })
     })
     del.addEventListener("click", function () { removeAnn(a.id) })
     pop.appendChild(ta); pop.appendChild(row); pop.appendChild(ok); pop.appendChild(del)
     place(pop, mk.getBoundingClientRect())
+    ta.focus({ preventScroll: true })
   }
 
+  // The mouse opens the popup on release. A finger or the keyboard gives no such moment (the touch
+  // selection handles raise no mouse events at all), so there it follows the selection settling.
+  var dragging = false, settle = null
+  document.addEventListener("mousedown", function () { dragging = true })
+  document.addEventListener("selectionchange", function () {
+    clearTimeout(settle)
+    settle = setTimeout(function () {
+      if (dragging || !state || (pop && pop.contains(document.activeElement))) return
+      selectionPopup()
+    }, 400)
+  })
+  document.addEventListener("keydown", function (e) {
+    var mk = e.target.closest && e.target.closest("mark.ps-mark")
+    if (!mk || (e.key !== "Enter" && e.key !== " ")) return
+    e.preventDefault(); markPopup(mk)
+  })
   document.addEventListener("mouseup", function (e) {
+    dragging = false
     if (!state || (pop && pop.contains(e.target))) return
     var mk = e.target.closest && e.target.closest("mark.ps-mark")
     setTimeout(function () {
@@ -390,29 +437,56 @@
       else closePop()
     }, 0)
   })
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") { closePop(); closePanel() } })
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return
+    var id = pop && pop.contains(document.activeElement) && pop.getAttribute("data-for")
+    closePop(); if (id) focusMark(id)
+    closePanel(true)
+  })
 
   // ---- global list of highlights and notes ----
   var ICON_LIST = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg>'
   var panelFilter = "all"
-  function closePanel() { var p = document.getElementById("ps-panel-all"); if (p) p.remove() }
+  // back: the reader closed it, so focus returns to the button. A followed link moves on by itself.
+  function closePanel(back) {
+    var p = document.getElementById("ps-panel-all"); if (!p) return
+    p.remove()
+    var b = document.getElementById("ps-open-all"); if (!b) return
+    b.setAttribute("aria-expanded", "false")
+    if (back === true) b.focus()
+  }
   function openPanel() {
     closePanel()
     var box = el("aside", "ps-all ps-ui"); box.id = "ps-panel-all"; box.setAttribute("aria-label", T("Notes and highlights"))
     var head = el("div", "ps-all-head")
     head.appendChild(el("strong", null, T("Notes and highlights")))
     var close = el("button", "ps-btn ps-icon", "×"); close.type = "button"; close.title = close.ariaLabel = T("Close")
-    close.addEventListener("click", closePanel); head.appendChild(close); box.appendChild(head)
+    close.addEventListener("click", function () { closePanel(true) }); head.appendChild(close); box.appendChild(head)
     var tabs = el("div", "ps-tabs")
-    var body = el("div", "ps-all-body")
+    var body = el("div", "ps-all-body"); body.setAttribute("aria-live", "polite")
+    // Only the list is redrawn: rebuilding the whole panel threw keyboard focus back to the page.
+    function pick(f) {
+      panelFilter = f
+      tabs.querySelectorAll("button").forEach(function (b) {
+        var on = b.getAttribute("data-f") === f
+        b.classList.toggle("on", on); b.setAttribute("aria-pressed", on)
+      })
+      fillPanel(body)
+    }
     ;[["all", T("All")], ["notes", T("Notes")], ["highlights", T("Highlights")]].forEach(function (t) {
-      var b = el("button", "ps-btn small" + (panelFilter === t[0] ? " on" : ""), t[1]); b.type = "button"
-      b.addEventListener("click", function () { panelFilter = t[0]; openPanel() })
+      var b = el("button", "ps-btn small", t[1]); b.type = "button"; b.setAttribute("data-f", t[0])
+      b.addEventListener("click", function () { pick(t[0]) })
       tabs.appendChild(b)
     })
     box.appendChild(tabs); box.appendChild(body); document.body.appendChild(box)
+    document.getElementById("ps-open-all").setAttribute("aria-expanded", "true")
+    pick(panelFilter); close.focus()
+  }
+  function fillPanel(body) {
+    var filter = panelFilter
     body.textContent = T("Loading…")
     Promise.all([api("GET", "/api/all"), titles()]).then(function (res) {
+      if (filter !== panelFilter) return // another tab was chosen meanwhile
       var list = res[0].annotations.filter(function (a) {
         return panelFilter === "all" || (panelFilter === "notes" ? a.note : !a.note)
       })
@@ -425,11 +499,11 @@
       list.forEach(function (a) { if (!groups[a.slug]) { groups[a.slug] = []; order.push(a.slug) } groups[a.slug].push(a) })
       order.forEach(function (s) {
         var sec = el("section", "ps-group")
-        var h = el("a", "ps-group-title internal", (res[1][s] && res[1][s].title) || s); h.href = "/" + s
-        h.addEventListener("click", closePanel); sec.appendChild(h)
+        var h = el("a", "ps-group-title internal", res[1][s] || s); h.href = "/" + s
+        h.addEventListener("click", function () { closePanel() }); sec.appendChild(h)
         groups[s].forEach(function (a) {
           var row = el("a", "ps-item internal ps-b-" + a.color); row.href = "/" + s + "#ann-" + a.id
-          row.addEventListener("click", closePanel)
+          row.addEventListener("click", function () { closePanel() })
           row.appendChild(el("span", "ps-quote", a.quote.length > 160 ? a.quote.slice(0, 160) + "…" : a.quote))
           if (a.note) row.appendChild(el("span", "ps-note", a.note))
           row.querySelectorAll("span").forEach(function (x) { x.setAttribute("dir", "auto") })
@@ -443,7 +517,8 @@
     if (document.getElementById("ps-open-all")) return
     var b = el("button", "ps-btn ps-fab"); b.type = "button"; b.id = "ps-open-all"; b.innerHTML = ICON_LIST
     b.title = b.ariaLabel = T("Notes and highlights")
-    b.addEventListener("click", function () { if (document.getElementById("ps-panel-all")) closePanel(); else openPanel() })
+    b.setAttribute("aria-expanded", "false")
+    b.addEventListener("click", function () { if (document.getElementById("ps-panel-all")) closePanel(true); else openPanel() })
     document.body.appendChild(b)
   }
 
@@ -452,17 +527,30 @@
     return fetch(path, { method: "POST", credentials: "same-origin", headers: { "content-type": "application/json" }, body: JSON.stringify(body || {}) })
       .then(function (r) { return r.json().catch(function () { return {} }).then(function (d) { if (!r.ok) throw new Error(d.error || T("Something went wrong. Try again.")); return d }) })
   }
-  function closeDialog() { var d = document.getElementById("ps-dialog"); if (d) d.remove() }
+  function closeDialog() { var d = document.getElementById("ps-dialog"); if (d) d.close() }
+  // People type the code with the keyboard they have, and paste it with spaces; the mail shows plain
+  // digits. A pattern or maxlength on the field refused both before the server ever saw them.
+  function digits(v) {
+    return v.replace(/[۰-۹]/g, function (c) { return String(c.charCodeAt(0) - 0x6f0) })
+      .replace(/[٠-٩]/g, function (c) { return String(c.charCodeAt(0) - 0x660) })
+      .replace(/[^0-9]/g, "").slice(0, 6)
+  }
   // Two steps in one dialog: email, then the six-digit code. Text only goes in via textContent.
+  // A native modal <dialog> keeps the keyboard inside and hides the page from screen readers.
   function openDialog() {
     closeDialog()
-    var wrap = el("div", "ps-dialog-bg ps-ui"); wrap.id = "ps-dialog"
-    var box = el("form", "ps-dialog"); box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true")
-    wrap.appendChild(box); wrap.addEventListener("mousedown", function (e) { if (e.target === wrap) closeDialog() })
+    var wrap = el("dialog", "ps-dialog-bg ps-ui"); wrap.id = "ps-dialog"; wrap.setAttribute("aria-labelledby", "ps-dialog-h")
+    var h = el("h2", "ps-dialog-h", T("Sign in")); h.id = "ps-dialog-h"
+    var box = el("form", "ps-dialog"); wrap.appendChild(box)
+    wrap.addEventListener("mousedown", function (e) { if (e.target === wrap) closeDialog() })
+    wrap.addEventListener("close", function () {
+      wrap.remove()
+      var from = document.querySelector("#ps-auth a"); if (from) from.focus({ preventScroll: true })
+    })
     var err = el("p", "ps-dialog-err"); err.setAttribute("role", "alert")
     function msg(m) { err.textContent = m || "" }
     function stepEmail() {
-      box.textContent = ""
+      box.textContent = ""; box.appendChild(h)
       box.appendChild(el("p", null, T("Sign in to keep your reading progress, favorites, highlights and notes.")))
       box.appendChild(el("p", "ps-dialog-small", T("We only store your email address. No password: we send a six-digit code.")))
       var inp = el("input", "ps-input"); inp.type = "email"; inp.required = true; inp.autocomplete = "email"; inp.placeholder = T("Email"); inp.setAttribute("aria-label", T("Email")); inp.dir = "ltr"
@@ -476,20 +564,25 @@
       inp.focus()
     }
     function stepCode(email) {
-      box.textContent = ""
+      box.textContent = ""; box.appendChild(h)
       var p = el("p"); p.appendChild(document.createTextNode(T("We sent a code to") + " ")); p.appendChild(el("bdi", null, email)); box.appendChild(p)
-      var inp = el("input", "ps-input"); inp.inputMode = "numeric"; inp.autocomplete = "one-time-code"; inp.maxLength = 6; inp.pattern = "[0-9]{6}"; inp.required = true; inp.placeholder = T("Code"); inp.setAttribute("aria-label", T("Code")); inp.dir = "ltr"
+      var inp = el("input", "ps-input"); inp.inputMode = "numeric"; inp.autocomplete = "one-time-code"; inp.required = true; inp.placeholder = T("Code"); inp.setAttribute("aria-label", T("Code")); inp.dir = "ltr"
+      inp.addEventListener("input", function (e) {
+        if (e.isComposing) return
+        var v = digits(inp.value); if (v !== inp.value) inp.value = v
+      })
       var go = el("button", "ps-btn ps-go", T("Check code")); go.type = "submit"
       var back = el("button", "ps-btn small", T("Use another email")); back.type = "button"; back.addEventListener("click", stepEmail)
       box.appendChild(inp); box.appendChild(go); box.appendChild(back); box.appendChild(err)
       box.onsubmit = function (e) {
         e.preventDefault(); msg(""); go.disabled = true
-        post("/auth/verify", { email: email, code: inp.value.trim() }).then(function () { location.reload() })
+        post("/auth/verify", { email: email, code: digits(inp.value) }).then(function () { location.reload() })
           .catch(function (x) { msg(x.message); go.disabled = false })
       }
       inp.focus()
     }
-    stepEmail(); document.body.appendChild(wrap)
+    // Shown first: a field outside the page cannot take focus, so the dialog used to open without it.
+    document.body.appendChild(wrap); wrap.showModal(); stepEmail()
   }
   function authLinks(signedIn) {
     var old = document.getElementById("ps-auth"); if (old) old.remove()
@@ -518,7 +611,6 @@
     renderFavorites(); decorate()
     notes = []; loadAnnotations()
   }
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDialog() })
   api("GET", "/api/state").then(function (s) {
     state = { email: s.email, read: new Set(s.read), favorites: new Set(s.favorites) }
     document.documentElement.classList.add("ps-on")

@@ -199,12 +199,13 @@ function pump() {
   }
 }
 
-// Links on screen are fetched only when they name a page the site has (the content index, plus
+// Links on screen are fetched only when they name a page the site has (the page list, plus
 // the folder and tag pages it doesn't list): a link in a layout to a page that doesn't exist
-// would otherwise log a 404 on every page view. Without a content index, any link counts.
+// would otherwise log a 404 on every page view. Without a page list, any link counts.
 let known: Set<string> | undefined
+// Not fetchData: that would download the full-text index on every page view.
 const knownReady: Promise<void> = (
-  typeof fetchData === "undefined" ? Promise.resolve({}) : fetchData
+  typeof window.sitePages === "function" ? window.sitePages() : Promise.resolve({})
 ).then((index) => {
   const slugs = Object.keys(index ?? {})
   if (slugs.length > 0) known = new Set(slugs)

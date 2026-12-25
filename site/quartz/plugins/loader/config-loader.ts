@@ -727,7 +727,10 @@ export async function loadQuartzConfig(
     builtinPlugins.Assets(),
     builtinPlugins.Static(),
   ]
-  const builtinPageTypes = [builtinPlugins.PageTypes.NotFoundPageType()]
+  const builtinPageTypes = [
+    builtinPlugins.PageTypes.SectionPageType(),
+    builtinPlugins.PageTypes.NotFoundPageType(),
+  ]
 
   // Built-in processing steps take their place in plugin order (frontmatter at 0, links at 60 …);
   // on equal order a built-in runs before plugins (stable sort, built-ins listed first).

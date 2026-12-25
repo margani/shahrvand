@@ -1,4 +1,3 @@
-import { i18n } from "../../i18n"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "../types"
 
 const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
@@ -6,15 +5,36 @@ const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
   const baseDir = ctx.argv.serve ? "/" : url.pathname
 
   return (
-    <article class="popover-hint">
+    // One page for both languages: the server cannot know which one the reader wanted.
+    <article class="popover-hint rm-404">
       <h1>404</h1>
-      <p>{i18n(cfg.locale).pages.error.notFound}</p>
-      <a href={baseDir}>{i18n(cfg.locale).pages.error.home}</a>
+      <section lang="en" dir="ltr">
+        <p>This page does not exist. If you are offline, it may not be saved on this device yet.</p>
+        <ul>
+          <li>
+            <a href={baseDir}>Home</a>
+          </li>
+          <li>
+            <a href={baseDir + "paths"}>Learning paths</a>
+          </li>
+        </ul>
+      </section>
+      <section lang="fa" dir="rtl">
+        <p>این صفحه وجود ندارد. اگر آفلاین هستید، شاید هنوز روی این دستگاه ذخیره نشده باشد.</p>
+        <ul>
+          <li>
+            <a href={baseDir + "index.fa"}>خانه</a>
+          </li>
+          <li>
+            <a href={baseDir + "paths/index.fa"}>مسیرهای یادگیری</a>
+          </li>
+        </ul>
+      </section>
       <script
         dangerouslySetInnerHTML={{
           __html: `
-          if (typeof fetchData !== "undefined") {
-            fetchData.then(function(index) {
+          if (window.sitePages && /[A-Z]/.test(location.pathname)) {
+            sitePages().then(function(index) {
               var basePath = document.body.dataset.basepath || "";
               if (basePath.length > 1 && basePath.endsWith("/")) {
                 basePath = basePath.slice(0, -1);

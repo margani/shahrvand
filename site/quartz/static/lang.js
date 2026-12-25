@@ -18,6 +18,8 @@
     "What's new": "تازه‌ها",
     "Learning paths": "مسیرهای یادگیری",
   }
+  // Names a screen reader speaks. They stayed English on Persian pages.
+  var LABELS = { Search: "جستجو", "Search for something...": "جستجو در سایت", "Dark mode": "حالت تاریک", "Light mode": "حالت روشن" }
   function stored() {
     try {
       var v = localStorage.getItem(KEY)
@@ -29,11 +31,11 @@
   function pageIsFa() {
     return FA.test(document.body.dataset.slug || "")
   }
-  // Section lists, tag lists and the 404 page exist once, so their address says nothing about the
-  // reader: a Persian reader following the breadcrumb got the whole page in English.
+  // Tag lists and the 404 page exist once, so their address says nothing about the
+  // reader: a Persian reader got the whole page in English.
   var LAST = "shahrvand.lastlang"
   function oneForBoth() {
-    return /(^|\/)index$|^404$|^tags(\/|$)/.test(document.body.dataset.slug || "") && document.body.dataset.slug !== "index"
+    return /^404$|^tags(\/|$)/.test(document.body.dataset.slug || "")
   }
   function lastRead() {
     try {
@@ -46,10 +48,9 @@
   function lang() {
     return stored() || (oneForBoth() ? lastRead() : pageIsFa() ? "fa" : "en")
   }
+  // Which pages exist, by slug. Only the titles: the full index is 660 KB and only search needs it.
   function index() {
-    return Promise.resolve(typeof fetchData !== "undefined" ? fetchData : {}).then(function (d) {
-      return (d && d.content) || d || {}
-    })
+    return typeof sitePages === "function" ? sitePages() : Promise.resolve({})
   }
   // Writing the same value back is still a DOM mutation and would re-fire the observer forever,
   // so every write goes through these two, which do nothing when the value is already right.
@@ -69,7 +70,7 @@
   }
 
   function go(slug) {
-    location.assign("/" + (slug === "index" ? "" : slug))
+    location.assign("/" + slug.replace(/(^|\/)index$/, ""))
   }
   function twinOf(d, s, toFa) {
     var base = s.replace(FA, "")
@@ -101,7 +102,8 @@
     // The button names the language it switches to.
     setText(b, L === "fa" ? "EN" : "فا")
     setAttr(b, "lang", L === "fa" ? "en" : "fa")
-    var label = L === "fa" ? "Switch the site to English" : "تغییر زبان سایت به فارسی"
+    var label = L === "fa" ? "EN: switch the site to English" : "فا: تغییر زبان سایت به فارسی"
+    // Starts with the letters on the button, or voice control cannot find "EN".
     setAttr(b, "aria-label", label)
     setAttr(b, "title", label)
   }
@@ -123,7 +125,7 @@
       var i = h.indexOf("#")
       var hash = i >= 0 ? h.slice(i) : ""
       var path = i >= 0 ? h.slice(0, i) : h
-      setAttr(a, "href", toFa ? path + ".fa" + hash : path.replace(/\.fa$/, "") + hash)
+      setAttr(a, "href", toFa && /\/index\.fa$/.test(want) ? "/" + want + hash : !toFa && /\/index$/.test(want) ? "/" + want.replace(/\/index$/, "") + hash : toFa ? path + ".fa" + hash : path.replace(/\.fa$/, "") + hash)
     })
   }
   function translateUi(d) {
@@ -143,6 +145,14 @@
     // A section list is titled with its folder name.
     var heading = document.querySelector(".article-title")
     if (heading && FOLDERS[heading.textContent.trim()]) setText(heading, FOLDERS[heading.textContent.trim()])
+    document.querySelectorAll("[aria-label]").forEach(function (e) {
+      var v = LABELS[e.getAttribute("aria-label")]
+      if (v) setAttr(e, "aria-label", v)
+    })
+    document.querySelectorAll("footer p").forEach(function (p) {
+      var first = p.firstChild
+      if (first && first.nodeType === 3 && /^Created with\s*$/.test(first.data)) first.data = "ساخته‌شده با "
+    })
     var q = document.querySelector(".search input, input.search-bar")
     setAttr(q, "placeholder", "جستجو…")
     document.querySelectorAll(".search-button p").forEach(function (p) {
@@ -178,6 +188,12 @@
       setAttr(a, "href", toFa ? "/about/updates.fa" : "/about/updates")
       setText(a, toFa ? UI["What's new"] : "What's new")
     })
+    document.querySelectorAll("a.ps-skip").forEach(function (a) {
+      setText(a, a.getAttribute(toFa ? "data-fa" : "data-en"))
+    })
+    document.querySelectorAll("nav.rm-nav").forEach(function (n) {
+      setAttr(n, "aria-label", n.getAttribute(toFa ? "data-fa" : "data-en"))
+    })
     // The top bar's own words and home address, for pages that have no twin (folders, 404).
     document.querySelectorAll("a.rm-nav-link").forEach(function (a) {
       setText(a, a.getAttribute(toFa ? "data-fa" : "data-en"))
@@ -190,6 +206,20 @@
     })
     if (toFa) translateUi(d)
   }
+
+  // The router scrolls to an in-page link but leaves the focus behind, so the next Tab went back to
+  // the top bar.
+  document.addEventListener(
+    "click",
+    function (e) {
+      if (!e.target.closest || !e.target.closest("a.ps-skip")) return
+      e.preventDefault()
+      e.stopPropagation()
+      var main = document.getElementById("ps-main")
+      if (main) main.focus()
+    },
+    true,
+  )
 
   var watching = null
   function apply() {

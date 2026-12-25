@@ -33,6 +33,7 @@ for (const f of files) {
 }
 
 let topics = 0
+let sections = 0
 const titles = new Map()
 for (const [url, { f, html }] of pages) {
   const head = html.split("</head>")[0]
@@ -58,12 +59,17 @@ for (const [url, { f, html }] of pages) {
   let types = []
   try { types = ld.flatMap((m) => JSON.parse(m[1])["@graph"].map((n) => n["@type"])) } catch {}
   if (/^index(\.fa)?\.html$/.test(f)) check(types.includes("WebSite"), `${f}: no WebSite data`)
-  else if (!f.endsWith("index.html") && !f.startsWith("about/")) {
+  else if (/\/index(\.fa)?\.html$/.test(f)) {
+    sections++
+    check(existsSync(join(pub, twin)), `${f}: a section list needs both languages`)
+    check(types.includes("CollectionPage") && types.includes("BreadcrumbList"), `${f}: no CollectionPage/BreadcrumbList data`)
+  } else if (!f.startsWith("about/")) {
     topics++
     check(types.includes("Article") && types.includes("BreadcrumbList"), `${f}: no Article/BreadcrumbList data`)
   }
 }
 check(topics > 0, "no topic pages were audited")
+check(sections > 0, "no section lists were audited")
 
 const map = existsSync(join(pub, "sitemap.xml")) ? readFileSync(join(pub, "sitemap.xml"), "utf8") : ""
 const locs = [...map.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
