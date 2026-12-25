@@ -17,18 +17,22 @@
       "binding": "DB",
       "database_name": "shahrvand",
       "database_id": "447c9436-5922-4629-bae3-433850b31024",
-      "migrations_dir": "migrations"
-    }
+      "migrations_dir": "migrations",
+    },
   ],
   // Sign-in codes are emailed through Cloudflare Email Sending; mail.shahrvand.app is onboarded.
   // Secret (never in this file): CODE_KEY, the key for the code hash (wrangler secret put CODE_KEY).
-  "vars": { "MAIL_FROM": "shahrvand@mail.shahrvand.app", "DEV_RETURN_CODE": "1", "CODE_KEY": "local-test-key-not-a-secret" },
+  "vars": {
+    "MAIL_FROM": "shahrvand@mail.shahrvand.app",
+    "DEV_RETURN_CODE": "1",
+    "CODE_KEY": "local-test-key-not-a-secret",
+  },
   "assets": {
     "binding": "ASSETS",
     // Everything, so the old address can redirect. Static files skip the Worker.
     "run_worker_first": ["/*", "!/static/*", "!/*.css", "!/*.js"],
     "directory": "./public",
     "not_found_handling": "404-page",
-    "html_handling": "drop-trailing-slash"
-  }
+    "html_handling": "drop-trailing-slash",
+  },
 }

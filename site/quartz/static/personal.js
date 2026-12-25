@@ -28,6 +28,9 @@
     Email: "ایمیل", "Send code": "ارسال کد", Code: "کد", "Check code": "بررسی کد",
     "We sent a code to": "کدی فرستادیم به", "Use another email": "ایمیل دیگر",
     "Something went wrong. Try again.": "مشکلی پیش آمد. دوباره تلاش کنید.",
+    "Too many codes requested. Try again later.": "درخواست کد بیش از حد شد. بعداً دوباره تلاش کنید.",
+    "That code is wrong or expired.": "کد نادرست است یا مهلتش گذشته.",
+    "Bad email": "نشانی ایمیل درست نیست.", "Bad code": "کد باید شش رقم باشد.",
     Yellow: "زرد", Green: "سبز", Blue: "آبی", Pink: "صورتی",
     "Highlight colour": "رنگ هایلایت", "Edit highlight": "ویرایش هایلایت", "Highlight the selected text": "هایلایت متن انتخاب‌شده",
   }
@@ -536,7 +539,11 @@
   // ---- sign in / out ----
   function post(path, body) {
     return fetch(path, { method: "POST", credentials: "same-origin", headers: { "content-type": "application/json" }, body: JSON.stringify(body || {}) })
-      .then(function (r) { return r.json().catch(function () { return {} }).then(function (d) { if (!r.ok) throw new Error(d.error || T("Something went wrong. Try again.")); return d }) })
+      .then(function (r) { return r.json().catch(function () { return {} }).then(function (d) {
+        // A message with no Persian entry must not surface in English on a Persian page.
+        if (!r.ok) throw new Error(document.documentElement.lang === "fa" ? FA[d.error] || T("Something went wrong. Try again.") : d.error || "Something went wrong. Try again.")
+        return d
+      }) })
   }
   function closeDialog() { var d = document.getElementById("ps-dialog"); if (d) d.close() }
   // People type the code with the keyboard they have, and paste it with spaces; the mail shows plain

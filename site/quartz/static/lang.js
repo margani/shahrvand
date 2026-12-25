@@ -152,6 +152,8 @@
     document.querySelectorAll("footer p").forEach(function (p) {
       var first = p.firstChild
       if (first && first.nodeType === 3 && /^Created with\s*$/.test(first.data)) first.data = "ساخته‌شده با "
+      var last = p.lastChild
+      if (last && last.nodeType === 3) setText(last, last.data.replace(/\d/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹"[d] }))
     })
     var q = document.querySelector(".search input, input.search-bar")
     setAttr(q, "placeholder", "جستجو…")
