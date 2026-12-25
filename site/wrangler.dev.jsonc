@@ -10,6 +10,8 @@
   "preview_urls": false,
   // Pages are static assets; only /api/* and /auth/* run the Worker (reader accounts in D1).
   "main": "worker/index.ts",
+  // Deletes expired sign-in codes and sessions.
+  "triggers": { "crons": ["17 3 * * *"] },
   "d1_databases": [
     {
       "binding": "DB",
