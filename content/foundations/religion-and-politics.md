@@ -61,4 +61,4 @@ José Casanova argued that modern religion has not simply retreated into private
 
 - Fox, Jonathan. *An Introduction to Religion and Politics: Theory and Practice*. 2nd ed. Routledge, 2018.
 - Asad, Talal. *Formations of the Secular: Christianity, Islam, Modernity*. Stanford University Press, 2003.
-- Related topics: [Secularism](secularism), [Legitimacy](legitimacy), [Civil society](civil-society).
+- Related topics: [Secularism](secularism), [Legitimacy](legitimacy), [Civil society](civil-society), [Political Islam (Islamism)](islamism).

@@ -69,4 +69,4 @@ description: ایدئولوژی سیاسی مجموعه‌ای به‌هم‌پ�
 
 - Heywood, Andrew. *Political Ideologies: An Introduction*. 7th ed. Red Globe Press, 2021 — درآمدی پرکاربرد برای دانشجویان.
 - Freeden, Michael. *Ideology: A Very Short Introduction*. Oxford University Press, 2003.
-- موضوعات مرتبط: [چپ و راست](left-and-right)، [فرهنگ سیاسی](political-culture)، [متفکران کلاسیک سیاست](political-theory-classics).
+- موضوعات مرتبط: [چپ و راست](left-and-right)، [فرهنگ سیاسی](political-culture)، [متفکران کلاسیک سیاست](political-theory-classics)، [کمونیسم](communism)، [اسلام سیاسی (اسلام‌گرایی)](islamism).

@@ -66,4 +66,4 @@ In some countries many groups compete for attention independently. In others, es
 ## Further reading
 
 - Grant, Wyn. *Pressure Groups and British Politics*. Palgrave Macmillan, 2000.
-- Related topics: [Civil society](../foundations/civil-society), [Political parties](political-parties).
+- Related topics: [Civil society](../foundations/civil-society), [Political parties](political-parties), [Money in politics](money-in-politics).

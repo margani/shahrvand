@@ -38,7 +38,7 @@ The harm from attacks is real and very unevenly spread. The Global Terrorism Ind
 
 **Iran** has suffered deadly attacks, including the June 1981 bombing of the Islamic Republican Party headquarters, which killed 74 people. Iranian authorities and many scholars attribute it to the People's Mojahedin, which never confirmed or denied responsibility; some scholars have questioned that attribution. Western governments have also accused Iran of backing armed groups. The United States listed its Revolutionary Guards as a terrorist organisation in 2019, and the European Union did so in 2026, citing the deadly repression of protests. Iran rejected the EU decision as illegal and political.
 
-**Protest groups.** The British government banned Palestine Action under terrorism law in July 2025. The High Court ruled the ban unlawful in February 2026; the Court of Appeal reversed that ruling in June 2026. The Supreme Court heard a further appeal in November 2026 and, as of early December, had not given judgment.
+**Protest groups.** The British government banned Palestine Action under terrorism law in July 2025. The High Court ruled the ban unlawful in February 2026; the Court of Appeal reversed that ruling in June 2026. The Supreme Court heard a further appeal in November 2026 and, as of 20 December 2026, had not given judgment.
 
 ## Sources
 - United Nations. Press release on Security Council Resolution 1566, 8 October 2004. https://www.un.org/press/en/2004/sc8214.doc.htm (Accessed 19 December 2026).
@@ -53,7 +53,7 @@ The harm from attacks is real and very unevenly spread. The Global Terrorism Ind
 - Wikipedia. "Hafte Tir bombing." https://en.wikipedia.org/wiki/Hafte_Tir_bombing (Accessed 19 December 2026).
 - Al Jazeera. "Iran slams 'selective outrage' after EU labels IRGC a 'terrorist' group." 29 January 2026. https://www.aljazeera.com/news/2026/1/29/iran-slams-selective-outrage-after-eu-labels-irgc-a-terrorist-group (Accessed 19 December 2026).
 - Wikipedia. "Islamic Revolutionary Guard Corps." https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps (Accessed 19 December 2026).
-- Wikipedia. "Palestine Action." https://en.wikipedia.org/wiki/Palestine_Action (Accessed 19 December 2026).
+- Wikipedia. "Palestine Action." https://en.wikipedia.org/wiki/Palestine_Action (Accessed 25 December 2026).
 
 ## Further reading
 - Hoffman, Bruce. *Inside Terrorism*. New York: Columbia University Press.

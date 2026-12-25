@@ -45,7 +45,7 @@ A military can also gain political weight without any coup: by owning businesses
 - **Turkey**: the military saw itself as guardian of the secular republic founded by Mustafa Kemal Atatürk and removed or forced out governments in 1960, 1971, 1980 and 1997 (the "postmodern coup"), citing reasons from government authoritarianism to political disorder and threats to secularism. A further coup attempt in July 2016 failed. The mass detentions and dismissals that followed, reaching far beyond the armed forces, were defended by the government as a necessary response and criticised by opponents as a purge.
 - **Latin America**: coups brought military rule to Brazil (1964), Chile (1973, under Augusto Pinochet) and Argentina (1976). The regimes used "national security" doctrines to justify severe repression.
 - **Recent coups**: the military seized power in Myanmar (2021), and in several African states, including Mali (2020 and 2021), Guinea and Sudan (2021), Burkina Faso (2022), Niger and Gabon (2023), Madagascar and Guinea-Bissau (2025). Coup leaders often point to insecurity, corruption or disputed elections; critics answer that military rule removes the means of holding anyone to account.
-- **South Korea**: on 3 December 2024 President Yoon Suk Yeol declared martial law and troops were sent to the National Assembly. Lawmakers voted it down within hours. The Constitutional Court removed Yoon from office in April 2025, and in February 2026 a court convicted him of insurrection and sentenced him to life in prison.
+- **South Korea**: on 3 December 2024 President Yoon Suk Yeol declared martial law and troops were sent to the National Assembly. Lawmakers voted it down within hours. The Constitutional Court removed Yoon from office in April 2025, and in February 2026 a court convicted him of insurrection and sentenced him to life in prison. Yoon appealed; as of December 2026 the appeal ruling was due on 26 January 2027.
 - **Costa Rica**: abolished its standing army after the 1948 civil war and wrote this into its 1949 constitution, an unusual answer to the problem of who guards the guards.
 - **Iran**: the armed forces have shaped modern history. The 1921 coup brought Reza Khan to power, and the army became a pillar of Pahlavi state-building; a coup in 1953, backed by the United States and Britain, overthrew Prime Minister Mohammad Mosaddegh. After the 1979 Revolution the new leadership created the Islamic Revolutionary Guard Corps (IRGC) alongside the regular army (*Artesh*). The IRGC has its own ideological mission, large economic interests, intelligence and foreign operations and wide domestic political influence.
 
@@ -58,10 +58,11 @@ A military can also gain political weight without any coup: by owning businesses
 - Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
 - "2016 Turkish coup attempt." *Wikipedia*. https://en.wikipedia.org/wiki/2016_Turkish_coup_attempt. Accessed 19 December 2026.
 - "2024 South Korean martial law crisis." *Wikipedia*. https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis. Accessed 19 December 2026.
+- *Financial News* (파이낸셜뉴스). Report on the Yoon trials two years after martial law (in Korean). 29 November 2026. https://www.fnnews.com/news/202611290601407765. Accessed 25 December 2026.
 - "YEAR-ENDER - Africa in 2025: 2 military coups and 1 failed attempt." *Anadolu Agency*. https://www.aa.com.tr/en/africa/year-ender-africa-in-2025-2-military-coups-and-1-failed-attempt/3786062. Accessed 19 December 2026.
 - Feaver, Peter D. *Armed Servants: Agency, Oversight, and Civil-Military Relations*. Cambridge, MA: Harvard University Press, 2003.
 
 ## Further reading
 
 - Stepan, Alfred. *Rethinking Military Politics: Brazil and the Southern Cone*. Princeton University Press, 1988.
-- Related topics: [The state](../foundations/the-state), [Authoritarianism and totalitarianism](../foundations/authoritarianism-and-totalitarianism).
+- Related topics: [The state](../foundations/the-state), [Authoritarianism and totalitarianism](../foundations/authoritarianism-and-totalitarianism), [Emergency powers](emergency-powers).

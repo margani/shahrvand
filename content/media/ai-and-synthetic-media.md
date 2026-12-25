@@ -29,7 +29,7 @@ No single test is reliable. Detection software makes mistakes in both directions
 Another approach records where material came from. The C2PA standard, known as Content Credentials, attaches signed information about how a file was made and edited. It can help show the history of a file that carries it. A missing credential does not prove that something is fake, and a valid one does not prove that the scene it shows is true.
 
 ### Law
-As of December 2026, the transparency duties in Article 50 of the EU's AI Act apply, from 2 August 2026. Providers of generative systems must mark output in a machine-readable way, and those who publish deepfakes must disclose it, with lighter requirements for artistic and satirical work. Older systems had until 2 December 2026 to meet the marking duty. Rules elsewhere differ, and a label rule cannot by itself stop someone who intends to deceive.
+The transparency duties in Article 50 of the EU's AI Act have applied since 2 August 2026. Providers of generative systems must mark output in a machine-readable way, and those who publish deepfakes must disclose it, with lighter requirements for artistic and satirical work. Older systems had until 2 December 2026 to meet the marking duty. Rules elsewhere differ, and a label rule cannot by itself stop someone who intends to deceive.
 
 ## Contested points
 

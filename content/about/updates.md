@@ -5,6 +5,13 @@ description: The version of the documents you are reading and what changed in ea
 
 The box above shows which version of the documents this page was built from. Below, each change links to the pull request that made it.
 
+## 25 December 2026
+
+- Five new topics with Persian twins: emergency powers, money in politics, public debt, communism, and political Islam. ([#PRNUM](https://github.com/margani/shahrvand/pull/PRNUM))
+- Current-affairs claims were checked against their sources and dated, and a few broken or weak sources were replaced. ([#PRNUM](https://github.com/margani/shahrvand/pull/PRNUM))
+- The Persian pages were reread against the English ones: mistranslations fixed, missing sentences added, terms and spelling made consistent. ([#PRNUM](https://github.com/margani/shahrvand/pull/PRNUM))
+- Sign-in by email is harder to abuse, and old sign-in codes and expired sessions are now deleted every day. ([#PRNUM](https://github.com/margani/shahrvand/pull/PRNUM))
+
 ## 19 December 2026
 
 - 23 new topics with Persian twins, among them freedom, justice, sovereignty, election integrity, fair trial, freedom of religion, conspiracy theories, AI and synthetic media, money and central banks, climate politics, nuclear weapons and the Cold War. ([#37](https://github.com/margani/shahrvand/pull/37))

@@ -67,4 +67,4 @@ A country's official name is not enough either. A state may call itself socialis
 
 - Berman, Sheri. *The Primacy of Politics*. Cambridge University Press, 2006: a history arguing for social democracy's central role in twentieth-century Europe.
 - Wright, Erik Olin. *Envisioning Real Utopias*. Verso, 2010: a contemporary socialist argument.
-- Related topics: [Left and right](left-and-right), [Liberalism](liberalism), [Inequality](../economy/inequality), [Economic and social rights](../rights/economic-and-social-rights).
+- Related topics: [Left and right](left-and-right), [Liberalism](liberalism), [Inequality](../economy/inequality), [Economic and social rights](../rights/economic-and-social-rights), [Communism](communism).

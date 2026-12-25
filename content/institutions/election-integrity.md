@@ -65,4 +65,4 @@ Ask: What exactly is said to have happened, where, and how many votes could it a
 ## Further reading
 
 - Electoral Integrity Project — academic research comparing election quality across countries.
-- Related topics: [Elections and voting systems](elections-and-voting-systems), [Political participation](../foundations/political-participation), [Propaganda and disinformation](../media/propaganda-and-disinformation).
+- Related topics: [Elections and voting systems](elections-and-voting-systems), [Political participation](../foundations/political-participation), [Propaganda and disinformation](../media/propaganda-and-disinformation), [Money in politics](money-in-politics).

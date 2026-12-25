@@ -68,4 +68,4 @@ Article 14 is not formally on the list of rights that can never be suspended. Ev
 ## Further reading
 
 - Shetreet, Shimon, and Sophie Turenne. *Judges on Trial: The Independence and Accountability of the English Judiciary*. 2nd ed. Cambridge University Press, 2013.
-- Related topics: [Rights and the rule of law](rights-and-rule-of-law), [Judiciary and courts](../institutions/judiciary-and-courts), [Transitional justice](transitional-justice).
+- Related topics: [Rights and the rule of law](rights-and-rule-of-law), [Judiciary and courts](../institutions/judiciary-and-courts), [Transitional justice](transitional-justice), [Emergency powers](../institutions/emergency-powers).
