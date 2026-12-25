@@ -67,4 +67,4 @@ Support does not come only from non-believers. Religious minorities may see a se
 
 - Bhargava, Rajeev, ed. *Secularism and Its Critics*. Oxford University Press, 1998.
 - Bilgrami, Akeel, ed. *Beyond the Secular West*. Columbia University Press, 2016.
-- Related topics: [Religion and politics](religion-and-politics), [Rights and the rule of law](../rights/rights-and-rule-of-law).
+- Related topics: [Religion and politics](religion-and-politics), [Rights and the rule of law](../rights/rights-and-rule-of-law), [Political Islam (Islamism)](islamism).

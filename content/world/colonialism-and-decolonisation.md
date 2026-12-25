@@ -36,7 +36,7 @@ The decolonisation of British India in 1947 illustrates both mass nonviolent res
 
 In Africa, Algeria's War of Independence (1954–1962) against France showed the violence of settler decolonisation, ending with the 1962 Évian Accords after hundreds of thousands of deaths. Meanwhile, Ghana under Kwame Nkrumah, often described as the first sub-Saharan African colony to win independence, did so in 1957 through constitutional mobilisation.
 
-Iran was never formally colonised, yet experienced intense "semi-colonial" imperial rivalry between Britain and Russia in the 19th and early 20th centuries. The 1907 Anglo-Russian Convention divided Iran into spheres of influence without Iranian consent, while the British-controlled Anglo-Persian Oil Company dominated Iran's oil wealth until Prime Minister Mohammad Mossadegh nationalised the oil industry in 1951—leading to a US- and UK-backed coup d'état in 1953 that restored royal autocracy and shaped Iranian anti-imperial politics for decades.
+Iran was never formally colonised, yet experienced intense "semi-colonial" imperial rivalry between Britain and Russia in the 19th and early 20th centuries. The 1907 Anglo-Russian Convention divided Iran into spheres of influence without Iranian consent, while the British-controlled Anglo-Persian Oil Company dominated Iran's oil wealth until Iran nationalised the oil industry in March 1951, in a movement led by Mohammad Mossadegh, who became prime minister the following month—leading to a US- and UK-backed coup d'état in 1953 that restored royal autocracy and shaped Iranian anti-imperial politics for decades.
 
 Decolonisation is not only history. In 2019 the International Court of Justice advised that the United Kingdom had not lawfully completed the decolonisation of Mauritius, because it separated the Chagos Islands in 1965, and that British rule there should end as soon as possible; many islanders had been removed to make way for the US–UK base on Diego Garcia. In May 2025 the two governments signed a treaty giving Mauritius sovereignty while Britain kept the base for an initial 99 years. As of November 2026 it had not entered into force. Britain did not treat the advisory opinion as binding, and Chagossians themselves are divided about the deal.
 
@@ -48,6 +48,7 @@ Decolonisation is not only history. In 2019 the International Court of Justice a
 - Abrahamian, Ervand. *The Coup: 1953, the CIA, and the Roots of Modern U.S.-Iranian Relations*. New York: The New Press, 2013.
 - Wikipedia. "Partition of India." https://en.wikipedia.org/wiki/Partition_of_India (Accessed 19 December 2026).
 - Wikipedia. "Chagos Archipelago sovereignty dispute." https://en.wikipedia.org/wiki/Chagos_Archipelago_sovereignty_dispute (Accessed 19 December 2026).
+- Wikipedia. "Nationalization of the Iranian oil industry." https://en.wikipedia.org/wiki/Nationalization_of_the_Iranian_oil_industry (Accessed 25 December 2026).
 
 ## Further reading
 - Osterhammel, Jürgen. *Colonialism: A Theoretical Overview*. Princeton: Markus Wiener Publishers, 2005.

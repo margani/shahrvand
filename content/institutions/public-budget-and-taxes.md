@@ -74,4 +74,4 @@ Openness matters too. The International Budget Partnership's Open Budget Survey 
 
 - Rubin, Irene S. *The Politics of Public Budgeting: Getting and Spending, Borrowing and Balancing*. 9th ed. CQ Press, 2019.
 - Piketty, Thomas. *Capital in the Twenty-First Century*. Harvard University Press, 2014.
-- Related topics: [Parliaments and legislatures](parliaments-and-legislatures), [Socialism and social democracy](../foundations/socialism-and-social-democracy).
+- Related topics: [Parliaments and legislatures](parliaments-and-legislatures), [Socialism and social democracy](../foundations/socialism-and-social-democracy), [Public debt](../economy/public-debt).

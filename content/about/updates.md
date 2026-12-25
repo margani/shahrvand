@@ -5,6 +5,14 @@ description: The version of the documents you are reading and what changed in ea
 
 The box above shows which version of the documents this page was built from. Below, each change links to the pull request that made it.
 
+## 25 December 2026
+
+- Five new topics with Persian twins: emergency powers, money in politics, public debt, communism, and political Islam. ([#48](https://github.com/margani/shahrvand/pull/48))
+- Democracy and most other topics that were on no learning path are now stations on one; the two pages on Iran's history stay outside the general paths. ([#48](https://github.com/margani/shahrvand/pull/48))
+- Current-affairs claims were checked against their sources and dated, and a few broken or weak sources were replaced. ([#48](https://github.com/margani/shahrvand/pull/48))
+- The Persian pages were reread against the English ones: mistranslations fixed, missing sentences added, terms and spelling made consistent. ([#48](https://github.com/margani/shahrvand/pull/48))
+- Sign-in by email is harder to abuse, and old sign-in codes and expired sessions are now deleted every day. ([#48](https://github.com/margani/shahrvand/pull/48))
+
 ## 19 December 2026
 
 - 23 new topics with Persian twins, among them freedom, justice, sovereignty, election integrity, fair trial, freedom of religion, conspiracy theories, AI and synthetic media, money and central banks, climate politics, nuclear weapons and the Cold War. ([#37](https://github.com/margani/shahrvand/pull/37))

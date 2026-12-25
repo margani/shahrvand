@@ -10,7 +10,6 @@ configuration:
   ignorePatterns:
     - private
     - templates
-    - _report.md
     - _coverage.md
     - .obsidian
   theme:
@@ -44,7 +43,7 @@ configuration:
         secondary: "#8ea6ff"
         tertiary: "#b9c8ff"
         highlight: "#25304f"
-        textHighlight: "#b3aa0288"
+        textHighlight: "#b3aa0255"
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -95,8 +94,9 @@ plugins:
   - source: "@quartz-community/description"
     enabled: true
     order: 70
+  # Off: no page has a formula, and it loaded KaTeX from a CDN on every page.
   - source: "@quartz-community/latex"
-    enabled: true
+    enabled: false
     options:
       renderEngine: katex
     order: 80
@@ -147,8 +147,9 @@ plugins:
     enabled: true
   - source: "@quartz-community/content-page"
     enabled: true
+  # Off: section lists are ours (quartz/plugins/pageTypes/section.tsx), one for each language.
   - source: "@quartz-community/folder-page"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"
@@ -302,7 +303,6 @@ layout:
     "404":
       positions:
         beforeBody: []
-        left: []
         right: []
     content: {}
     folder:

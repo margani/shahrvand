@@ -29,6 +29,8 @@ export declare global {
     }
     /** Absolute URL of the site's static/ folder (renderPage.tsx) */
     quartzStaticUrl?: string
+    /** Titles by slug, without loading the full content index (renderPage.tsx) */
+    sitePages?: () => Promise<Record<string, string>>
     /** Prefetch settings, written by componentResources.ts ahead of prefetch.inline.ts */
     __quartzPrefetchMode?: "viewport" | "hover"
     __quartzSpa?: boolean

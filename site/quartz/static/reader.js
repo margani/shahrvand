@@ -5,6 +5,17 @@
 ;(function () {
   var KEY = "shahrvand.reader.v1"
   var DEFAULTS = { theme: "warm", width: "medium", size: "0", screen: "screen" }
+  // The panel is built after load, so the build cannot translate it: it was English on Persian pages.
+  var FA = {
+    Site: "سایت", Warm: "گرم", Cool: "سرد", Narrow: "باریک", Medium: "متوسط", Wide: "پهن", Full: "کامل",
+    Window: "پنجره", Screen: "صفحه", Display: "نمایش", Width: "عرض", Theme: "رنگ", Text: "متن", Exit: "خروج",
+    "Smaller text": "متن کوچک‌تر", "Larger text": "متن بزرگ‌تر", "Normal size": "اندازهٔ معمولی",
+    "Reading settings": "تنظیمات خواندن", "Leave reader mode (Esc)": "خروج از حالت مطالعه (Esc)",
+    "Reader mode": "حالت مطالعه",
+  }
+  function isFa() { return document.documentElement.lang === "fa" }
+  function t(s) { return (isFa() && FA[s]) || s }
+  function digits(n) { return isFa() ? n.toLocaleString("fa-IR") : String(n) }
   var THEMES = [["site", "Site"], ["warm", "Warm"], ["cool", "Cool"]]
   var WIDTHS = [["narrow", "Narrow"], ["medium", "Medium"], ["wide", "Wide"], ["full", "Full"]]
   var SCREENS = [["window", "Window"], ["screen", "Screen"]]
@@ -38,7 +49,10 @@
     var p = document.getElementById("ps-reader-panel")
     if (!p) return
     var n = parseInt(cfg.size, 10)
-    p.querySelector(".ps-rd-level").textContent = n > 0 ? "+" + n : n < 0 ? "−" + -n : "0"
+    p.querySelector(".ps-rd-level").textContent = "\u2066" + (n > 0 ? "+" + digits(n) : n < 0 ? "−" + digits(-n) : digits(0)) + "\u2069"
+    // The bare level read out as "0"; the name says what pressing it does.
+    var lvl = p.querySelector(".ps-rd-level")
+    lvl.setAttribute("aria-label", t("Normal size") + " (" + lvl.textContent + ")")
     p.querySelector("button[data-step='-1']").disabled = n <= -MAXSTEP
     p.querySelector("button[data-step='1']").disabled = n >= MAXSTEP
     p.querySelectorAll("button[data-k]").forEach(function (b) {
@@ -48,10 +62,10 @@
   }
 
   function group(label, key, items) {
-    var row = el("div", "ps-rd-row"); row.appendChild(el("span", "ps-rd-label", label))
-    var box = el("div", "ps-rd-group")
+    var row = el("div", "ps-rd-row"); row.appendChild(el("span", "ps-rd-label", t(label)))
+    var box = el("div", "ps-rd-group"); box.setAttribute("role", "group"); box.setAttribute("aria-label", t(label))
     items.forEach(function (it) {
-      var b = el("button", "ps-rd-opt", it[1]); b.type = "button"
+      var b = el("button", "ps-rd-opt", t(it[1])); b.type = "button"
       b.setAttribute("data-k", key); b.setAttribute("data-v", it[0])
       b.addEventListener("click", function () { cfg[key] = it[0]; save(); apply(); if (key === "screen") syncFullscreen() })
       box.appendChild(b)
@@ -60,22 +74,22 @@
   }
   // Text size: three steps smaller and three larger; a click on the level goes back to normal.
   function stepper() {
-    var row = el("div", "ps-rd-row"); row.appendChild(el("span", "ps-rd-label", "Text"))
-    var box = el("div", "ps-rd-group")
+    var row = el("div", "ps-rd-row"); row.appendChild(el("span", "ps-rd-label", t("Text")))
+    var box = el("div", "ps-rd-group"); box.setAttribute("role", "group"); box.setAttribute("aria-label", t("Text"))
     function step(by) { var n = Math.max(-MAXSTEP, Math.min(MAXSTEP, parseInt(cfg.size, 10) + by)); cfg.size = String(n); save(); apply() }
-    var less = el("button", "ps-rd-opt", "A−"); less.type = "button"; less.setAttribute("data-step", "-1"); less.title = "Smaller text"
-    var more = el("button", "ps-rd-opt", "A+"); more.type = "button"; more.setAttribute("data-step", "1"); more.title = "Larger text"
-    var lvl = el("button", "ps-rd-opt ps-rd-level"); lvl.type = "button"; lvl.title = "Normal size"
+    var less = el("button", "ps-rd-opt", "A−"); less.type = "button"; less.setAttribute("data-step", "-1"); less.title = t("Smaller text"); less.setAttribute("aria-label", less.title)
+    var more = el("button", "ps-rd-opt", "A+"); more.type = "button"; more.setAttribute("data-step", "1"); more.title = t("Larger text"); more.setAttribute("aria-label", more.title)
+    var lvl = el("button", "ps-rd-opt ps-rd-level"); lvl.type = "button"; lvl.title = t("Normal size")
     less.addEventListener("click", function () { step(-1) }); more.addEventListener("click", function () { step(1) })
     lvl.addEventListener("click", function () { cfg.size = "0"; save(); apply() })
     box.appendChild(less); box.appendChild(lvl); box.appendChild(more); row.appendChild(box); return row
   }
   function panel() {
     var old = document.getElementById("ps-reader-panel"); if (old) return old
-    var p = el("div", "ps-ui"); p.id = "ps-reader-panel"
+    var p = el("div", "ps-ui"); p.id = "ps-reader-panel"; p.dir = isFa() ? "rtl" : "ltr"; p.setAttribute("role", "region"); p.setAttribute("aria-label", t("Reader mode"))
     var top = el("div", "ps-rd-top")
-    var gear = el("button", "ps-rd-btn", "Aa"); gear.type = "button"; gear.title = "Reading settings"; gear.setAttribute("aria-expanded", "false")
-    var exit = el("button", "ps-rd-btn", "Exit"); exit.type = "button"; exit.title = "Leave reader mode (Esc)"
+    var gear = el("button", "ps-rd-btn", "Aa"); gear.type = "button"; gear.title = t("Reading settings"); gear.setAttribute("aria-label", "Aa " + gear.title); gear.setAttribute("aria-expanded", "false")
+    var exit = el("button", "ps-rd-btn", t("Exit")); exit.type = "button"; exit.title = t("Leave reader mode (Esc)")
     var opts = el("div", "ps-rd-opts"); opts.hidden = true
     opts.appendChild(group("Display", "screen", SCREENS)); opts.appendChild(group("Width", "width", WIDTHS)); opts.appendChild(group("Theme", "theme", THEMES)); opts.appendChild(stepper())
     gear.addEventListener("click", function () { opts.hidden = !opts.hidden; gear.setAttribute("aria-expanded", String(!opts.hidden)) })

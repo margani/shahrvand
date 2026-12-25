@@ -144,7 +144,7 @@ article {
     color: var(--light);
   }
   &.danger {
-    color: #c0392b;
+    color: var(--danger);
   }
   &.small {
     font-size: 0.75rem;
@@ -479,10 +479,10 @@ html {
 html.ps-reader[data-ps-theme="warm"] {
   --light: #f4ecd8;
   --lightgray: #e3d6b6;
-  --gray: #b3a587;
+  --gray: #6f6044;
   --darkgray: #5a4636;
   --dark: #3a2d22;
-  --secondary: #8a5424;
+  --secondary: #85501f;
   --tertiary: #b07a42;
   --highlight: rgba(138, 84, 36, 0.12);
   --textHighlight: #f0d98a88;
@@ -490,7 +490,7 @@ html.ps-reader[data-ps-theme="warm"] {
 html.ps-reader[data-ps-theme="cool"] {
   --light: #edf1f6;
   --lightgray: #d3dce8;
-  --gray: #9aa7b8;
+  --gray: #566474;
   --darkgray: #3c4959;
   --dark: #1e2935;
   --secondary: #2c5d8c;
@@ -582,7 +582,7 @@ html.ps-reader {
   .ps-rd-top {
     display: flex;
     gap: 0.4rem;
-    opacity: 0.55;
+    opacity: 0.8;
     transition: opacity 0.15s;
   }
   &:hover .ps-rd-top,
@@ -629,7 +629,7 @@ html.ps-reader {
   }
   .ps-rd-label {
     font-size: 0.8rem;
-    color: var(--gray);
+    color: var(--darkgray);
   }
   .ps-rd-group {
     display: flex;
@@ -702,11 +702,29 @@ html[lang="fa"] #quartz-body {
   position: fixed;
   inset: 0;
   z-index: 200;
-  display: flex;
+  // A native <dialog>: undo the browser's own box, so that the form in it is the box.
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
   align-items: center;
   justify-content: center;
   background: rgba(0, 0, 0, 0.45);
   padding: 1rem;
+  // Only while open: a display value of its own would show a closed dialog.
+  &[open] {
+    display: flex;
+  }
+  &::backdrop {
+    background: none;
+  }
+}
+.ps-dialog-h {
+  margin: 0;
+  font-size: 1.2rem;
 }
 .ps-dialog {
   background: var(--light);
@@ -727,7 +745,7 @@ html[lang="fa"] #quartz-body {
     opacity: 0.8;
   }
   .ps-dialog-err {
-    color: #c0392b;
+    color: var(--danger);
     font-size: 0.9rem;
     min-height: 1.2em;
   }
@@ -828,4 +846,140 @@ html[lang="fa"] article ol {
 .page > #quartz-body > footer {
   opacity: 1;
   color: var(--gray);
+}
+
+// ---- Accessibility audit, 2026-12-25 ----
+// One red cannot be read on both backgrounds.
+:root {
+  --danger: #b03024;
+}
+:root[saved-theme="dark"] {
+  --danger: #ff9d92;
+}
+html.ps-reader[data-ps-theme="warm"],
+html.ps-reader[data-ps-theme="cool"] {
+  --danger: #a02a1f;
+}
+
+// First stop of the Tab key; out of sight until then.
+.ps-skip {
+  position: fixed;
+  top: 0.5rem;
+  inset-inline-start: 0.5rem;
+  z-index: 300;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  background: var(--secondary);
+  color: var(--light);
+  &:not(:focus) {
+    clip-path: inset(50%);
+    pointer-events: none;
+  }
+}
+main:focus {
+  outline: none;
+}
+
+// Links to the parts not on screen were at 35%, 1.9:1.
+.toc .toc-content li > a {
+  opacity: 0.8;
+  &.in-view {
+    opacity: 1;
+    font-weight: 600;
+  }
+}
+
+// Links inside a yellow highlight were unreadable on the dark page.
+:root[saved-theme="dark"] mark.ps-mark.ps-yellow {
+  background: rgba(255, 213, 0, 0.18);
+}
+mark.ps-mark:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 2px;
+}
+
+// Search. The theme marked matches with 60% of the link colour, close to the text's own.
+.page .search {
+  .search-container .highlight {
+    background: var(--textHighlight);
+    color: var(--dark);
+    box-shadow: none;
+  }
+  .search-container .result-card {
+    text-align: start;
+    > p {
+      color: var(--darkgray);
+    }
+  }
+  .search-status {
+    margin: 0;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    background: var(--light);
+    color: var(--darkgray);
+    &:empty {
+      display: none;
+    }
+  }
+}
+
+// The floating notes button covered the last line of the page (Sign out on a Persian phone).
+@media all and (max-width: 800px) {
+  .page > #quartz-body > footer {
+    padding-bottom: 4.5rem;
+  }
+}
+
+.rm-404 {
+  section + section {
+    margin-top: 2rem;
+  }
+  ul {
+    padding-inline: 1.5rem 0;
+  }
+  // The list has dir="auto", which skips its items (they have a dir of their own) and falls back to
+  // left-to-right: the Persian bullets hung off the screen.
+  [dir="rtl"] ul {
+    direction: rtl;
+  }
+}
+// "1 minute read" says nothing about a list of links.
+.page:has(.rm-section) .content-meta {
+  display: none;
+}
+.rm-section-intro {
+  font-size: 1.1rem;
+}
+.rm-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  li {
+    margin: 0;
+    padding: 0.8rem 0;
+    border-top: 1px solid var(--lightgray);
+  }
+  li:first-child {
+    border-top: 0;
+  }
+  a.internal {
+    font-weight: 700;
+    background: none;
+    padding: 0;
+  }
+  p {
+    margin: 0.2rem 0 0;
+    color: var(--darkgray);
+  }
+}
+.rm-more-section {
+  margin: 20px 0;
+  h2 {
+    margin-top: 0;
+  }
+}
+
+// Every row of a tag list carried the date of the same edit.
+.page-listing .meta {
+  display: none;
 }

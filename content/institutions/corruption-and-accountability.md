@@ -71,4 +71,4 @@ Useful safeguards include open budgets and public contracting, asset declaration
 
 - Rose-Ackerman, Susan, and Bonnie J. Palifka. *Corruption and Government: Causes, Consequences, and Reform*. 2nd ed. Cambridge University Press, 2016.
 - Mungiu-Pippidi, Alina. *The Quest for Good Governance: How Societies Develop Control of Corruption*. Cambridge University Press, 2015.
-- Related topics: [Rights and the rule of law](../rights/rights-and-rule-of-law), [The judiciary and courts](judiciary-and-courts).
+- Related topics: [Rights and the rule of law](../rights/rights-and-rule-of-law), [The judiciary and courts](judiciary-and-courts), [Money in politics](money-in-politics).

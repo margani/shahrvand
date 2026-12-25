@@ -501,7 +501,7 @@ html[lang="fa"] .page-listing li:has(h3 a:not([href$=".fa"])),
   display: none;
 }
 
-body[data-slug$="/index"] .article-title::first-letter {
+body[data-slug^="tags/"] .article-title::first-letter {
   text-transform: uppercase;
 }
 

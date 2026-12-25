@@ -38,6 +38,8 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] foundations/justice-and-equality: Justice and equality / عدالت و برابری
 - [x] foundations/sovereignty: Sovereignty / حاکمیت
 - [x] foundations/political-participation: Political participation / مشارکت سیاسی
+- [x] foundations/communism: Communism / کمونیسم
+- [x] foundations/islamism: Political Islam (Islamism) / اسلام سیاسی (اسلام‌گرایی)
 
 ## institutions
 
@@ -61,6 +63,8 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] institutions/monarchies-and-republics: Monarchies and republics / پادشاهی و جمهوری
 - [x] institutions/how-laws-and-policies-are-made: How laws and policies are made / قانون و سیاست عمومی چگونه ساخته می‌شوند
 - [x] institutions/election-integrity: Election integrity / سلامت انتخابات
+- [x] institutions/emergency-powers: Emergency powers / اختیارات اضطراری
+- [x] institutions/money-in-politics: Money in politics / پول در سیاست
 
 ## rights
 
@@ -108,6 +112,7 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] economy/resource-curse-and-rentier-states: Resource curse and rentier states / نفرین منابع و دولت رانتیر
 - [x] economy/money-and-central-banks: Money and central banks / پول و بانک مرکزی
 - [x] economy/development-and-poverty: Development and poverty / توسعه و فقر
+- [x] economy/public-debt: Public debt / بدهی عمومی
 
 ## world
 

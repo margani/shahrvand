@@ -53,7 +53,7 @@ A common pattern in political misinformation is the recycled image: a genuine ph
 - Caulfield, Mike, and Sam Wineburg. *Verified: How to Think Straight, Get Duped Less, and Make Better Decisions about What to Believe Online*. Chicago: University of Chicago Press, 2023.
 - International Fact-Checking Network. *The Commitments of the Code of Principles*. Poynter Institute. https://ifcncodeofprinciples.poynter.org/the-commitments (Accessed 13 December 2026).
 - Meta. *More Speech and Fewer Mistakes*. 7 January 2025. https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/ (Accessed 13 December 2026).
-- Duke Reporters' Lab. *2026 census: Fact-checking losses continue amid funding pressure, but most projects persist*. 12 June 2026. https://reporterslab.org/latest-news/ (Accessed 13 December 2026).
+- Duke Reporters' Lab. *2026 census: Fact-checking losses continue amid funding pressure, but most projects persist*. 12 June 2026. https://reporterslab.org/2026/06/12/2026-census-fact-checking-losses-continue-amid-funding-pressure-but-most-projects-persist/ (Accessed 25 December 2026).
 - Factnameh. *About*. https://factnameh.com/en/about (Accessed 13 December 2026).
 
 ## Further reading

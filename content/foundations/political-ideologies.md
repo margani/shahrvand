@@ -69,4 +69,4 @@ Take a dispute over whether a city should run its own water supply. One side may
 
 - Heywood, Andrew. *Political Ideologies: An Introduction*. 7th ed. Red Globe Press, 2021: a widely used student introduction.
 - Freeden, Michael. *Ideology: A Very Short Introduction*. Oxford University Press, 2003.
-- Related topics: [Left and right](left-and-right), [Political culture](political-culture), [Classic political thinkers](political-theory-classics).
+- Related topics: [Left and right](left-and-right), [Political culture](political-culture), [Classic political thinkers](political-theory-classics), [Communism](communism), [Political Islam (Islamism)](islamism).

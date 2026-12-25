@@ -66,4 +66,4 @@ Fear is only one tool. Rulers also reward loyal elites, deliver services or grow
 
 - Linz, Juan J. *Totalitarian and Authoritarian Regimes*. Lynne Rienner Publishers, 2000 — the standard theoretical work.
 - Applebaum, Anne. *Twilight of Democracy: The Seductive Lure of Authoritarianism*. Doubleday, 2020.
-- Related topics: [Types of political systems](../institutions/political-regimes), [Democracy](democracy), [Rights and the rule of law](../rights/rights-and-rule-of-law).
+- Related topics: [Types of political systems](../institutions/political-regimes), [Democracy](democracy), [Rights and the rule of law](../rights/rights-and-rule-of-law), [Communism](communism).

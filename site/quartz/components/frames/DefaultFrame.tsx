@@ -1,6 +1,6 @@
 import { PageFrame, PageFrameProps } from "./types"
 import HeaderConstructor from "../Header"
-import { Home, TopicHead, TopicNav, TopNav, isHome } from "../roadmap"
+import { Home, TopicHead, TopicNav, TopNav, isFa, isHome } from "../roadmap"
 
 const Header = HeaderConstructor()
 
@@ -24,15 +24,26 @@ export const DefaultFrame: PageFrame = {
     // A render with no page data (the frame's own tests) gets the plain frame.
     const slug = (componentData.fileData?.slug ?? "") as string
     const home = isHome(slug)
+    const fa = isFa(slug)
+    // The brand comes first, then the site links, then search and the switches: the order on screen,
+    // so that Tab moves along the bar instead of jumping back.
+    const [Brand, ...tools] = left
+    const side = home ? [] : right
     return (
       <>
-        <div class="left sidebar" data-sidebar-mode={sidebars?.left ?? "fit"}>
-          {left.map((BodyComponent) => (
+        {slug && (
+          <a class="ps-skip" href="#ps-main" data-en="Skip to content" data-fa="رفتن به متن">
+            {fa ? "رفتن به متن" : "Skip to content"}
+          </a>
+        )}
+        <div class="left sidebar" data-sidebar-mode={sidebars?.left ?? "fit"} role="banner">
+          {Brand && <Brand {...componentData} />}
+          {slug && <TopNav {...componentData} />}
+          {tools.map((BodyComponent) => (
             <BodyComponent {...componentData} />
           ))}
-          {slug && <TopNav {...componentData} />}
         </div>
-        <main class={home ? "center rm-is-home" : "center"}>
+        <main id="ps-main" tabIndex={-1} class={home ? "center rm-is-home" : "center"}>
           {home ? (
             <Home {...componentData} />
           ) : (
@@ -60,8 +71,15 @@ export const DefaultFrame: PageFrame = {
             </>
           )}
         </main>
-        <div class="right sidebar" data-sidebar-mode={sidebars?.right ?? "fit"}>
-          {!home && right.map((BodyComponent) => <BodyComponent {...componentData} />)}
+        <div
+          class="right sidebar"
+          data-sidebar-mode={sidebars?.right ?? "fit"}
+          role={side.length ? "complementary" : undefined}
+          aria-label={side.length ? (fa ? "دربارهٔ این صفحه" : "About this page") : undefined}
+        >
+          {side.map((BodyComponent) => (
+            <BodyComponent {...componentData} />
+          ))}
         </div>
         {footer.map((FooterComponent) => (
           <FooterComponent {...componentData} />

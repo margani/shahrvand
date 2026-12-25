@@ -69,4 +69,4 @@ The rivalry also shaped politics at home. In the United States, the campaign ass
 
 - Westad, Odd Arne. *The Cold War: A World History*. Basic Books, 2017.
 - Judt, Tony. *Postwar: A History of Europe Since 1945*. Penguin Press, 2005.
-- Related topics: [Politics in the twentieth century](twentieth-century-politics), [International relations](../world/international-relations).
+- Related topics: [Politics in the twentieth century](twentieth-century-politics), [International relations](../world/international-relations), [Communism](../foundations/communism).

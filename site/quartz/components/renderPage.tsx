@@ -96,10 +96,21 @@ export function pageResources(
   // static/contentIndex.json is emitted by the content-index plugin, which may be disabled.
   // Resolve to an empty index instead of rejecting so consumers (search, explorer, graph, …)
   // degrade gracefully rather than throwing uncaught errors on every page.
+  // The index holds the full text of the site (660 KB compressed) and was fetched on every first
+  // page view, though only search reads the text. So it is a promise that starts on its first use;
+  // the scripts that only need titles use sitePages(), from a small file written by postbuild.mjs.
+  const pagesPath = joinSegments(baseDir, "static/pages.json")
   const contentIndexScript =
-    `const fetchData = fetch("${contentIndexPath}")` +
+    // Kept from the first page: by the time of a lazy fetch an in-site link has changed the address.
+    `const pageBase = location.href;` +
+    `const fetchData = (() => { let p; const start = () => p ??= fetch(new URL("${contentIndexPath}", pageBase))` +
     `.then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json() })` +
-    `.catch(e => { console.warn("[Quartz] Could not load ${contentIndexPath} (" + e.message + "); is configuration.contentIndex disabled?"); return {} });` +
+    `.catch(e => { console.warn("[Quartz] Could not load ${contentIndexPath} (" + e.message + "); is configuration.contentIndex disabled?"); p = undefined; return {} });` +
+    `return { then: (a, b) => start().then(a, b), catch: (a) => start().catch(a), finally: (a) => start().finally(a) } })();` +
+    // {slug: title}. Without postbuild (quartz --serve) the file is missing, so read the index.
+    `window.sitePages = (() => { let p; return () => p ??= fetch(new URL("${pagesPath}", pageBase))` +
+    `.then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json() })` +
+    `.catch(() => fetchData.then(d => Object.fromEntries(Object.entries(d.content || d).map(([k, v]) => [k, v.title])))) })();` +
     // Absolute URL of static/ (plugin assets live in static/plugins/<to>). Resolved once on the
     // first page, so it stays valid across SPA navigations.
     `window.quartzStaticUrl = new URL(${JSON.stringify(joinSegments(baseDir, "static") + "/")}, location.href).href`

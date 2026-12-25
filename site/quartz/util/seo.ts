@@ -1,40 +1,14 @@
 // What a search engine or a link preview is told about one page. Every absolute address is built
 // from baseUrl, so moving to the final domain changes one line of quartz.config.yaml.
 
-// Section and tag lists have no file of their own: Quartz titles them with the folder slug and
-// "No description provided".
-const SECTIONS: Record<string, [string, string]> = {
-  paths: [
-    "Learning paths",
-    "Ordered reading routes through politics, from the first page to the last.",
-  ],
-  foundations: [
-    "Foundations",
-    "The basic ideas and words of politics: power, the state, ideologies, justice and freedom.",
-  ],
-  institutions: [
-    "Institutions",
-    "Constitutions, parliaments, courts, parties and elections: how decisions are made and checked.",
-  ],
-  rights: [
-    "Rights",
-    "Human rights and civil liberties: what they are, where they come from and how they are contested.",
-  ],
-  media: [
-    "Media literacy",
-    "How to read political news critically: sources, propaganda, polls and misinformation.",
-  ],
-  economy: [
-    "Political economy",
-    "Money, markets, inequality, welfare and trade, and the political choices behind them.",
-  ],
-  world: [
-    "World politics",
-    "States, international organisations, war, peace and the rules between countries.",
-  ],
-  history: ["History", "The events and movements that shaped the politics of today."],
-  about: ["About", "About Shahrvand, a free bilingual site on political literacy."],
-}
+import sections from "./sections.json"
+
+// Section lists have no file of their own. Their names and descriptions, in both languages, are
+// also read by the section pages (plugins/pageTypes/section.tsx) and scripts/postbuild.mjs.
+export const SECTION_TEXT = sections as unknown as Record<
+  string,
+  Record<"en" | "fa", [name: string, description: string]>
+>
 
 export interface SeoInput {
   baseUrl: string
@@ -55,15 +29,17 @@ export function seo({ baseUrl, siteName, slug, title, description, modified, all
   const fa = slug.endsWith(".fa")
   const en = slug.replace(/\.fa$/, "")
   const home = en === "index"
-  const folder = slug.endsWith("/index") ? slug.slice(0, -"/index".length) : undefined
+  const folder = en.endsWith("/index") ? en.slice(0, -"/index".length) : undefined
   const noindex = slug === "404" || slug === "tags" || slug.startsWith("tags/")
 
-  const section = folder !== undefined ? SECTIONS[folder] : undefined
+  const section = folder !== undefined ? SECTION_TEXT[folder]?.[fa ? "fa" : "en"] : undefined
   // "all topics": a section and its first topic can share a name (Political economy).
   const name = section
     ? folder === "paths" || folder === "about"
       ? section[0]
-      : `${section[0]}: all topics`
+      : fa
+        ? `${section[0]}: همهٔ موضوع‌ها`
+        : `${section[0]}: all topics`
     : title
   const desc = section?.[1] ?? description
   const brand = fa ? SITE_FA : siteName
@@ -85,7 +61,19 @@ export function seo({ baseUrl, siteName, slug, title, description, modified, all
 
   const canonical = urlOf(slug)
   const [sectionSlug, rest] = slug.split("/")
-  const article = !home && rest !== undefined && rest !== "index" && sectionSlug !== "tags"
+  const article = !home && rest !== undefined && folder === undefined && sectionSlug !== "tags"
+
+  // Search engines show this trail, so a Persian page names its section in Persian and leads to the
+  // Persian list.
+  const breadcrumbs = (last: [name: string, item: string][]) => ({
+    "@type": "BreadcrumbList",
+    itemListElement: [[brand, urlOf(fa ? "index.fa" : "index")], ...last].map(([n, item], i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: n,
+      item,
+    })),
+  })
 
   const graph: object[] = []
   if (home) {
@@ -111,20 +99,26 @@ export function seo({ baseUrl, siteName, slug, title, description, modified, all
       isAccessibleForFree: true,
       license: "https://creativecommons.org/licenses/by-sa/4.0/",
     })
-    const crumbs = [
-      [brand, urlOf(fa ? "index.fa" : "index")],
-      [SECTIONS[sectionSlug]?.[0] ?? sectionSlug, `${base}/${sectionSlug}`],
-      [name, canonical],
-    ]
-    graph.push({
-      "@type": "BreadcrumbList",
-      itemListElement: crumbs.map(([n, item], i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        name: n,
-        item,
-      })),
-    })
+    graph.push(
+      breadcrumbs([
+        [
+          SECTION_TEXT[sectionSlug]?.[fa ? "fa" : "en"][0] ?? sectionSlug,
+          urlOf(`${sectionSlug}/index${fa ? ".fa" : ""}`),
+        ],
+        [name, canonical],
+      ]),
+    )
+  } else if (section) {
+    graph.push(
+      {
+        "@type": "CollectionPage",
+        name,
+        description: desc,
+        url: canonical,
+        inLanguage: fa ? "fa" : "en",
+      },
+      breadcrumbs([[section[0], canonical]]),
+    )
   }
 
   return {

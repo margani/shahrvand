@@ -57,7 +57,7 @@ These claims can be tested, but results depend on the country, outlet, period an
 - Tversky, Amos, and Daniel Kahneman. "The Framing of Decisions and the Psychology of Choice." *Science* 211, no. 4481 (1981): 453–458.
 - Vallone, Robert P., Lee Ross, and Mark R. Lepper. "The Hostile Media Phenomenon." *Journal of Personality and Social Psychology* 49, no. 3 (1985): 577–585.
 - Herman, Edward S., and Noam Chomsky. *Manufacturing Consent: The Political Economy of the Mass Media*. New York: Pantheon Books, 1988.
-- Graetz, Michael J., and Ian Shapiro. *Death by a Thousand Cuts: The Fight over Taxing Inherited Wealth*. Princeton: Princeton University Press, 2005. https://press.princeton.edu/books/hardcover/9780691121932/death-by-a-thousand-cuts (Accessed 24 November 2026).
+- Graetz, Michael J., and Ian Shapiro. *Death by a Thousand Cuts: The Fight over Taxing Inherited Wealth*. Princeton: Princeton University Press, 2005. https://press.princeton.edu/node/22649 (publisher's page for the 2006 paperback; Accessed 25 December 2026).
 - Human Rights Watch. *A Threshold Crossed: Israeli Authorities and the Crimes of Apartheid and Persecution*. April 2021.
 - Amnesty International. "Israel's apartheid against Palestinians." February 2022. https://www.amnesty.org/en/latest/news/2022/02/israels-apartheid-against-palestinians/ (Accessed 19 December 2026).
 - NPR. Report on Israel's rejection of Amnesty's apartheid finding. 1 February 2022. https://www.npr.org/2022/02/01/1077291879/israel-apartheid-state-amnesty-international (Accessed 19 December 2026).

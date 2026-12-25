@@ -15,15 +15,20 @@
   // even offline and even if a newer one is already waiting. A sidebar box on every page was
   // noise for readers and stayed English in the Persian UI.
   var T = {
-    en: { h: "Documents version", topics: " topics", fa: " in Persian", built: "built ", utc: " UTC" },
-    fa: { h: "نسخهٔ مستندات", topics: " موضوع", fa: " ترجمهٔ فارسی", built: "ساخت ", utc: " UTC" },
+    en: { h: "Documents version", topics: " topics", fa: " in Persian", built: "built ", utc: " UTC", id: "version " },
+    fa: { h: "نسخهٔ مستندات", topics: " موضوع", fa: " ترجمهٔ فارسی", built: "ساخت ", utc: " UTC", id: "شناسهٔ نسخه: " },
   }
   function stamp() {
     var slug = document.body.dataset.slug || ""
     if (!/^about\/updates(\.fa)?$/.test(slug)) return
     var article = document.querySelector("article")
     if (!article || article.querySelector(".ps-version")) return
-    var t = /\.fa$/.test(slug) ? T.fa : T.en
+    var fa = /\.fa$/.test(slug)
+    var t = fa ? T.fa : T.en
+    // Digits only, so the date keeps its order and gets no thousands separators.
+    function num(x) {
+      return fa ? String(x).replace(/\d/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹"[d] }) : String(x)
+    }
     fetch("/version.json")
       .then(function (r) {
         return r.json()
@@ -35,11 +40,12 @@
         box.appendChild(el("h3", null, t.h))
         var ul = el("ul")
         ;[
-          v.version,
-          v.documents + t.topics,
-          v.persian ? v.persian + t.fa : null,
+          num(v.documents) + t.topics,
+          v.persian ? num(v.persian) + t.fa : null,
           // The isolate keeps the left-to-right date in one piece inside a right-to-left line.
-          t.built + "\u2066" + (isNaN(d) ? v.built : d.toISOString().slice(0, 16).replace("T", " ") + t.utc) + "\u2069",
+          t.built + "\u2066" + (isNaN(d) ? v.built : num(d.toISOString().slice(0, 16).replace("T", " ")) + t.utc) + "\u2069",
+          // Last: the hash is for reporting a problem, not for reading.
+          t.id + "\u2066" + v.version + "\u2069",
         ].forEach(function (x) {
           if (x) ul.appendChild(el("li", null, x))
         })

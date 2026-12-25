@@ -55,7 +55,7 @@ The overthrow of Prime Minister Mohammad Mosaddeq involved secret foreign action
 Political and religious leaders in several northern states halted polio vaccination, claiming the vaccine was contaminated to cause infertility or spread disease. The claim was not proven. Ayodele Jegede's study links the fear to distrust fed by a disputed 1996 Pfizer drug trial in Kano, to conflict between state and federal politicians and to international tensions. Vaccination resumed in 2004 after dialogue, further testing and a change of supplier.
 
 ### Protest as foreign plot
-In October 2022, Iran's Supreme Leader blamed the United States and Israel for the protests that followed the death of Mahsa (Jina) Amini. Claims that a domestic protest movement is wholly staged from abroad appear in many countries. Foreign governments may well comment or try to influence events, but that alone does not show they caused them.
+In October 2022, Ali Khamenei, then Iran's Supreme Leader, blamed the United States and Israel for the protests that followed the death of Mahsa (Jina) Amini. Claims that a domestic protest movement is wholly staged from abroad appear in many countries. Foreign governments may well comment or try to influence events, but that alone does not show they caused them.
 
 ### Questions to ask
 1. What exactly is claimed, and who would have had to take part and stay silent?

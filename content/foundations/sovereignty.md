@@ -65,4 +65,4 @@ Practice has never matched the ideal fully. Stephen Krasner called sovereignty "
 ## Further reading
 
 - Hinsley, F. H. *Sovereignty*. 2nd ed. Cambridge: Cambridge University Press, 1986.
-- Related topics: [The state](the-state), [Nation and nationalism](nation-and-nationalism), [International law and courts](../world/international-law-and-courts), [United Nations](../world/united-nations).
+- Related topics: [The state](the-state), [Nation and nationalism](nation-and-nationalism), [International law and courts](../world/international-law-and-courts), [United Nations](../world/united-nations), [Emergency powers](../institutions/emergency-powers).

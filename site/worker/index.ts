@@ -29,15 +29,42 @@ const CODE_TTL_MS = 10 * 60 * 1000
 const SESSION_TTL_MS = 60 * 24 * 3600 * 1000
 const MAX_ATTEMPTS = 5
 const PER_EMAIL_PER_HOUR = 5
+// Every code allows MAX_ATTEMPTS guesses, so codes per day is what bounds guessing at one address.
+const PER_EMAIL_PER_DAY = 10
 const PER_IP_PER_HOUR = 20
+// Request rows hold an address, so they go as soon as no limit needs them.
+const CODE_KEEP_MS = 24 * 3600 * 1000
+// Per reader. Without these one account could fill the database for everybody.
+const MAX_MARKS = 1000
+const MAX_ANNOTATIONS = 2000
+const MAX_ANNOTATION_BYTES = 5_000_000
+// The largest valid note, fully escaped as \uXXXX, is about 75 KB.
+const MAX_BODY_BYTES = 128 * 1024
 const COOKIE = "__Host-shahrvand"
 
-class BadRequest extends Error {}
+const LOCAL_HOSTS = new Set(["localhost", "127.0.0.1", "[::1]"])
+
+class BadRequest extends Error {
+  constructor(
+    message: string,
+    readonly status = 400,
+  ) {
+    super(message)
+  }
+}
 
 const json = (data: unknown, status = 200, headers: Record<string, string> = {}) =>
   new Response(JSON.stringify(data), {
     status,
-    headers: { "content-type": "application/json", "cache-control": "no-store", ...headers },
+    // public/_headers covers static files only, so the API states its own.
+    headers: {
+      "content-type": "application/json",
+      "cache-control": "no-store",
+      "x-content-type-options": "nosniff",
+      "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+      "referrer-policy": "no-referrer",
+      ...headers,
+    },
   })
 
 const hex = (b: ArrayBuffer) =>
@@ -70,6 +97,21 @@ async function hmac(key: string, s: string) {
   )
   return hex(await crypto.subtle.sign("HMAC", k, new TextEncoder().encode(s)))
 }
+// One IPv6 customer holds at least a /64, so counting whole addresses would limit nobody.
+function ipBucket(ip: string) {
+  if (!ip.includes(":")) return ip
+  const [head, tail] = ip.split("::")
+  const groups = head ? head.split(":") : []
+  if (tail !== undefined) {
+    const end = tail ? tail.split(":") : []
+    while (groups.length + end.length < 8) groups.push("0")
+    groups.push(...end)
+  }
+  return groups
+    .slice(0, 4)
+    .map((g) => parseInt(g, 16).toString(16))
+    .join(":")
+}
 function equal(a: string, b: string) {
   if (a.length !== b.length) return false
   let d = 0
@@ -85,6 +127,12 @@ function newCode() {
   } while (buf[0] >= limit)
   return String(buf[0] % 1000000).padStart(6, "0")
 }
+// A Persian or Arabic keyboard types its own digits, and a code pasted from the mail can bring spaces
+// or invisible direction marks with it.
+const plainDigits = (s: string) =>
+  s
+    .replace(/[\s\u200B-\u200F\u202A-\u202E\u2066-\u2069]/g, "")
+    .replace(/[\u06F0-\u06F9\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) & 15))
 const newToken = () => hex(crypto.getRandomValues(new Uint8Array(32)).buffer)
 
 function slugOf(v: unknown): string {
@@ -100,7 +148,23 @@ function text(v: unknown, field: string, max: number, required = false): string 
 async function body(request: Request): Promise<Record<string, unknown>> {
   if (!(request.headers.get("content-type") ?? "").startsWith("application/json"))
     throw new BadRequest("JSON body required")
-  const data = await request.json().catch(() => null)
+  // Counted while reading: content-length may be missing.
+  const decoder = new TextDecoder()
+  let raw = "",
+    size = 0
+  if (request.body) {
+    for await (const chunk of request.body as unknown as AsyncIterable<Uint8Array>) {
+      size += chunk.byteLength
+      if (size > MAX_BODY_BYTES) throw new BadRequest("Body too large", 413)
+      raw += decoder.decode(chunk, { stream: true })
+    }
+  }
+  let data: unknown = null
+  try {
+    data = JSON.parse(raw + decoder.decode())
+  } catch {
+    // Reported as a bad body below.
+  }
   if (typeof data !== "object" || data === null || Array.isArray(data))
     throw new BadRequest("Bad body")
   return data as Record<string, unknown>
@@ -142,6 +206,18 @@ async function startSession(env: Env, userId: string) {
   return token
 }
 
+// Also run daily by the cron trigger: with cleanup only on sign-in requests, addresses stayed
+// stored for as long as nobody else asked for a code.
+async function sweep(env: Env) {
+  const now = Date.now()
+  await env.DB.batch([
+    env.DB.prepare("DELETE FROM login_codes WHERE created_at < ?").bind(
+      new Date(now - CODE_KEEP_MS).toISOString(),
+    ),
+    env.DB.prepare("DELETE FROM sessions WHERE expires_at < ?").bind(new Date(now).toISOString()),
+  ])
+}
+
 async function authRoute(request: Request, env: Env, url: URL): Promise<Response> {
   const now = new Date()
   const iso = now.toISOString()
@@ -153,23 +229,19 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
     const b = await body(request)
     const email = text(b.email, "email", 320, true).trim().toLowerCase()
     if (!EMAIL.test(email)) throw new BadRequest("Bad email")
-    const ip = request.headers.get("cf-connecting-ip") ?? ""
-    const since = new Date(now.getTime() - 3600_000).toISOString()
-    const [perEmail, perIp] = await Promise.all([
-      env.DB.prepare("SELECT COUNT(*) AS n FROM login_codes WHERE email = ? AND created_at > ?")
-        .bind(email, since)
-        .first<{ n: number }>(),
-      env.DB.prepare("SELECT COUNT(*) AS n FROM login_codes WHERE ip = ? AND created_at > ?")
-        .bind(ip, since)
-        .first<{ n: number }>(),
-    ])
-    if ((perEmail?.n ?? 0) >= PER_EMAIL_PER_HOUR || (ip && (perIp?.n ?? 0) >= PER_IP_PER_HOUR)) {
-      return json({ error: "Too many codes requested. Try again later." }, 429)
-    }
+    const address = request.headers.get("cf-connecting-ip") ?? ""
+    // Keyed hash: enough to count requests, and no reader's IP address is stored.
+    const ip = address && (await hmac(env.CODE_KEY, `ip:${ipBucket(address)}`))
+    const ago = (ms: number) => new Date(now.getTime() - ms).toISOString()
     const code = newCode()
     const id = crypto.randomUUID()
-    await env.DB.prepare(
-      "INSERT INTO login_codes (id, email, code_hash, ip, expires_at, created_at) VALUES (?, ?, ?, ?, ?, ?)",
+    // Counting and inserting are one statement, or parallel requests all pass the count.
+    const added = await env.DB.prepare(
+      `INSERT INTO login_codes (id, email, code_hash, ip, expires_at, created_at)
+       SELECT ?1, ?2, ?3, ?4, ?5, ?6
+       WHERE (SELECT COUNT(*) FROM login_codes WHERE email = ?2 AND created_at > ?7) < ${PER_EMAIL_PER_HOUR}
+         AND (SELECT COUNT(*) FROM login_codes WHERE email = ?2 AND created_at > ?8) < ${PER_EMAIL_PER_DAY}
+         AND (?4 = '' OR (SELECT COUNT(*) FROM login_codes WHERE ip = ?4 AND created_at > ?7) < ${PER_IP_PER_HOUR})`,
     )
       .bind(
         id,
@@ -178,9 +250,16 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
         ip,
         new Date(now.getTime() + CODE_TTL_MS).toISOString(),
         iso,
+        ago(3600_000),
+        ago(24 * 3600_000),
       )
       .run()
-    if (env.DEV_RETURN_CODE === "1") return json({ sent: true, devCode: code })
+    if (!added.meta.changes)
+      return json({ error: "Too many codes requested. Try again later." }, 429)
+    await sweep(env)
+    // Local hosts only: deploying wrangler.dev.jsonc by mistake must not hand out anyone's code.
+    if (env.DEV_RETURN_CODE === "1" && LOCAL_HOSTS.has(url.hostname))
+      return json({ sent: true, devCode: code })
     if (!env.EMAIL) return json({ error: "Email sending is not configured on this server." }, 503)
     try {
       await env.EMAIL.send({
@@ -190,7 +269,8 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
         ...signInMail(code),
       })
     } catch (e) {
-      await env.DB.prepare("DELETE FROM login_codes WHERE id = ?").bind(id).run()
+      // A failed send does not use up the reader's own limit, but still counts against the sender's.
+      await env.DB.prepare("UPDATE login_codes SET email = '' WHERE id = ?").bind(id).run()
       console.error("send failed", e instanceof Error ? e.message : e)
       return json(
         {
@@ -208,23 +288,28 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
       return json({ error: "Sign-in is not configured on this server (CODE_KEY missing)." }, 503)
     const b = await body(request)
     const email = text(b.email, "email", 320, true).trim().toLowerCase()
-    const code = text(b.code, "code", 6, true)
+    const code = plainDigits(text(b.code, "code", 64, true))
+    if (!EMAIL.test(email)) throw new BadRequest("Bad email")
     if (!/^\d{6}$/.test(code)) throw new BadRequest("Bad code")
+    // The attempt is taken before the code is compared, in one statement: reading the count first let
+    // parallel guesses all see 0. Only the newest code counts, so a used one never revives an older.
     const row = await env.DB.prepare(
-      "SELECT id, code_hash, attempts FROM login_codes WHERE email = ? AND expires_at > ? ORDER BY created_at DESC LIMIT 1",
+      `UPDATE login_codes SET attempts = attempts + 1
+       WHERE id = (SELECT id FROM login_codes WHERE email = ?1 ORDER BY created_at DESC, rowid DESC LIMIT 1)
+         AND expires_at > ?2 AND attempts < ${MAX_ATTEMPTS}
+       RETURNING id, code_hash`,
     )
       .bind(email, iso)
-      .first<{ id: string; code_hash: string; attempts: number }>()
+      .first<{ id: string; code_hash: string }>()
     const bad = () => json({ error: "That code is wrong or expired." }, 400)
-    if (!row || row.attempts >= MAX_ATTEMPTS) return bad()
-    if (!equal(row.code_hash, await hmac(env.CODE_KEY, `${email}:${code}`))) {
-      await env.DB.prepare("UPDATE login_codes SET attempts = attempts + 1 WHERE id = ?")
-        .bind(row.id)
-        .run()
-      return bad()
-    }
-    // Single use: delete before issuing the session, and only continue if this call deleted it.
-    const used = await env.DB.prepare("DELETE FROM login_codes WHERE id = ?").bind(row.id).run()
+    if (!row || !equal(row.code_hash, await hmac(env.CODE_KEY, `${email}:${code}`))) return bad()
+    // Single use: only the call that expires the code continues. The row stays so that it still
+    // counts towards the request limits.
+    const used = await env.DB.prepare(
+      "UPDATE login_codes SET expires_at = '' WHERE id = ? AND expires_at <> ''",
+    )
+      .bind(row.id)
+      .run()
     if (!used.meta.changes) return bad()
     await env.DB.prepare("INSERT OR IGNORE INTO users (id, email, created_at) VALUES (?, ?, ?)")
       .bind(crypto.randomUUID(), email, iso)
@@ -317,17 +402,28 @@ async function route(
     return json({ ok: true }, 200, { "set-cookie": setCookie("", 0) })
   }
 
+  const full = () => json({ error: "Your account is full. Delete something first." }, 409)
+  // Bytes, not LENGTH(text): that stops at a NUL character, which would hide the rest of a note.
+  const bytes = (col: string) => `LENGTH(CAST(${col} AS BLOB))`
+  const stored = `SELECT COALESCE(SUM(${["quote", "prefix", "suffix", "note"].map(bytes).join(" + ")}), 0) FROM annotations`
+
   const flag = (table: "read_topics" | "favorites", col: "read_at" | "created_at") => async () => {
     const b = await body(request)
     const slug = slugOf(b.slug)
     if (typeof b.value !== "boolean") throw new BadRequest("Bad value")
-    await (
-      b.value
-        ? env.DB.prepare(
-            `INSERT OR REPLACE INTO ${table} (user_id, slug, ${col}) VALUES (?, ?, ?)`,
-          ).bind(uid, slug, now)
-        : env.DB.prepare(`DELETE FROM ${table} WHERE user_id = ? AND slug = ?`).bind(uid, slug)
-    ).run()
+    if (b.value) {
+      const res = await env.DB.prepare(
+        `INSERT OR REPLACE INTO ${table} (user_id, slug, ${col}) SELECT ?1, ?2, ?3
+         WHERE (SELECT COUNT(*) FROM ${table} WHERE user_id = ?1 AND slug <> ?2) < ${MAX_MARKS}`,
+      )
+        .bind(uid, slug, now)
+        .run()
+      if (!res.meta.changes) return full()
+    } else {
+      await env.DB.prepare(`DELETE FROM ${table} WHERE user_id = ? AND slug = ?`)
+        .bind(uid, slug)
+        .run()
+    }
     return json({ slug, value: b.value })
   }
   if (method === "PUT" && url.pathname === "/api/read") return flag("read_topics", "read_at")()
@@ -345,11 +441,15 @@ async function route(
       note: text(b.note, "note", MAX_NOTE),
       color,
     }
-    await env.DB.prepare(
-      "INSERT INTO annotations (id, user_id, slug, quote, prefix, suffix, note, color, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+    const res = await env.DB.prepare(
+      `INSERT INTO annotations (id, user_id, slug, quote, prefix, suffix, note, color, created_at, updated_at)
+       SELECT ?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?9
+       WHERE (SELECT COUNT(*) FROM annotations WHERE user_id = ?2) < ${MAX_ANNOTATIONS}
+         AND (${stored} WHERE user_id = ?2) + ${["?4", "?5", "?6", "?7"].map(bytes).join(" + ")} <= ${MAX_ANNOTATION_BYTES}`,
     )
-      .bind(row.id, uid, slug, row.quote, row.prefix, row.suffix, row.note, row.color, now, now)
+      .bind(row.id, uid, slug, row.quote, row.prefix, row.suffix, row.note, row.color, now)
       .run()
+    if (!res.meta.changes) return full()
     return json({ ...row, created_at: now, updated_at: now }, 201)
   }
   const one = /^\/api\/annotations\/([0-9a-f-]{36})$/.exec(url.pathname)
@@ -357,14 +457,20 @@ async function route(
     const b = await body(request)
     const note = text(b.note, "note", MAX_NOTE)
     const color = typeof b.color === "string" && COLORS.has(b.color) ? b.color : null
+    // Shortening is always allowed, or a full account could not be brought back under the limit.
     const res = await env.DB.prepare(
-      "UPDATE annotations SET note = ?, color = COALESCE(?, color), updated_at = ? WHERE id = ? AND user_id = ?",
+      `UPDATE annotations SET note = ?1, color = COALESCE(?2, color), updated_at = ?3
+       WHERE id = ?4 AND user_id = ?5
+         AND (${bytes("?1")} <= ${bytes("note")}
+           OR (${stored} WHERE user_id = ?5) - ${bytes("note")} + ${bytes("?1")} <= ${MAX_ANNOTATION_BYTES})`,
     )
       .bind(note, color, now, one[1], uid)
       .run()
-    return res.meta.changes
-      ? json({ id: one[1], note, updated_at: now })
-      : json({ error: "Not found" }, 404)
+    if (res.meta.changes) return json({ id: one[1], note, updated_at: now })
+    const exists = await env.DB.prepare("SELECT 1 FROM annotations WHERE id = ? AND user_id = ?")
+      .bind(one[1], uid)
+      .first()
+    return exists ? full() : json({ error: "Not found" }, 404)
   }
   if (one && method === "DELETE") {
     const res = await env.DB.prepare("DELETE FROM annotations WHERE id = ? AND user_id = ?")
@@ -376,6 +482,9 @@ async function route(
 }
 
 export default {
+  async scheduled(_: unknown, env: Env) {
+    await sweep(env)
+  },
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url)
     // The address before shahrvand.app. sw.js is served as it is: a redirected worker script fails
@@ -395,7 +504,7 @@ export default {
       if (!user) return json({ error: "Sign in required" }, 401)
       return await route(request, env, url, user.id, user.email)
     } catch (e) {
-      if (e instanceof BadRequest) return json({ error: e.message }, 400)
+      if (e instanceof BadRequest) return json({ error: e.message }, e.status)
       console.error("shahrvand api error", e instanceof Error ? e.stack : e)
       return json({ error: "Server error" }, 500)
     }
