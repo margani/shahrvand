@@ -8,7 +8,7 @@ The box above shows which version of the documents this page was built from. Bel
 ## 25 December 2026
 
 - Five new topics with Persian twins: emergency powers, money in politics, public debt, communism, and political Islam. ([#48](https://github.com/margani/shahrvand/pull/48))
-- Democracy and other topics that were on no learning path are now stations on one. ([#48](https://github.com/margani/shahrvand/pull/48))
+- Democracy and most other topics that were on no learning path are now stations on one; the two pages on Iran's history stay outside the general paths. ([#48](https://github.com/margani/shahrvand/pull/48))
 - Current-affairs claims were checked against their sources and dated, and a few broken or weak sources were replaced. ([#48](https://github.com/margani/shahrvand/pull/48))
 - The Persian pages were reread against the English ones: mistranslations fixed, missing sentences added, terms and spelling made consistent. ([#48](https://github.com/margani/shahrvand/pull/48))
 - Sign-in by email is harder to abuse, and old sign-in codes and expired sessions are now deleted every day. ([#48](https://github.com/margani/shahrvand/pull/48))

@@ -15,7 +15,7 @@ description: "The idea of a classless society without private ownership of produ
 
 ## Why it matters
 
-For much of the twentieth century more than a third of the world's people lived under communist governments. The rivalry between them and the capitalist West shaped the [Cold War](../history/cold-war), wars of independence and politics in countries that never had a communist government. Five states are still ruled by communist parties: China, Cuba, Laos, North Korea and Vietnam. The word also lives on as an insult for almost any left-wing policy, so it helps to know what it means.
+At their height in the twentieth century, communist governments ruled about a third of the world's people. The rivalry between them and the capitalist West shaped the [Cold War](../history/cold-war), wars of independence and politics in countries that never had a communist government. Five states are still ruled by communist parties: China, Cuba, Laos, North Korea and Vietnam. The word also lives on as an insult for almost any left-wing policy, so it helps to know what it means.
 
 ## How it works
 
