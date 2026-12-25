@@ -30,6 +30,9 @@
     "Something went wrong. Try again.": "مشکلی پیش آمد. دوباره تلاش کنید.",
     "Too many codes requested. Try again later.": "درخواست کد بیش از حد شد. بعداً دوباره تلاش کنید.",
     "That code is wrong or expired.": "کد نادرست است یا مهلتش گذشته.",
+    "The bot check failed. Try again.": "بررسی ربات نبودن ناموفق بود. دوباره تلاش کنید.",
+    "Could not load the bot check. Check your connection.": "بررسی ربات نبودن بارگذاری نشد. اتصال اینترنت را بررسی کنید.",
+    "Cloudflare Turnstile checks that you are not a bot.": "کلادفلر ترن‌استایل بررسی می‌کند که ربات نباشید.",
     "Bad email": "نشانی ایمیل درست نیست.", "Bad code": "کد باید شش رقم باشد.",
     Yellow: "زرد", Green: "سبز", Blue: "آبی", Pink: "صورتی",
     "Highlight colour": "رنگ هایلایت", "Edit highlight": "ویرایش هایلایت", "Highlight the selected text": "هایلایت متن انتخاب‌شده",
@@ -553,6 +556,41 @@
       .replace(/[٠-٩]/g, function (c) { return String(c.charCodeAt(0) - 0x660) })
       .replace(/[^0-9]/g, "").slice(0, 6)
   }
+  // Cloudflare's script is fetched only when somebody opens the dialog on a server that asks for the
+  // check, so reading the site never contacts it.
+  var turnstileLoad
+  function loadTurnstile() {
+    if (window.turnstile) return Promise.resolve()
+    return turnstileLoad || (turnstileLoad = new Promise(function (ok, fail) {
+      var s = document.createElement("script")
+      s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
+      s.onload = function () { ok() }
+      s.onerror = function () { s.remove(); turnstileLoad = null; fail() }
+      document.head.appendChild(s)
+    }))
+  }
+  // Resolves to null when the server asks for no check.
+  function botCheck(holder, onToken, onFail) {
+    return fetch("/auth/config", { credentials: "same-origin" })
+      .then(function (r) { return r.ok ? r.json() : {} })
+      .then(function (c) {
+        if (!c.turnstile) return null
+        return loadTurnstile().then(function () {
+          if (!holder.isConnected) return null
+          holder.appendChild(el("p", "ps-dialog-small", T("Cloudflare Turnstile checks that you are not a bot.")))
+          var at = el("div"); holder.appendChild(at)
+          var id = window.turnstile.render(at, {
+            sitekey: c.turnstile, size: "flexible",
+            theme: document.documentElement.getAttribute("saved-theme") || "auto",
+            language: document.documentElement.lang === "fa" ? "fa" : "en",
+            callback: onToken,
+            "expired-callback": function () { onToken("") },
+            "error-callback": function () { onToken(""); onFail(T("The bot check failed. Try again.")) },
+          })
+          return { reset: function () { onToken(""); window.turnstile.reset(id) } }
+        })
+      })
+  }
   // Two steps in one dialog: email, then the six-digit code. Text only goes in via textContent.
   // A native modal <dialog> keeps the keyboard inside and hides the page from screen readers.
   function openDialog() {
@@ -573,11 +611,21 @@
       box.appendChild(el("p", "ps-dialog-small", T("We only store your email address. No password: we send a six-digit code.")))
       var inp = el("input", "ps-input"); inp.type = "email"; inp.required = true; inp.autocomplete = "email"; inp.placeholder = T("Email"); inp.setAttribute("aria-label", T("Email")); inp.dir = "ltr"
       var go = el("button", "ps-btn ps-go", T("Send code")); go.type = "submit"
-      box.appendChild(inp); box.appendChild(go); box.appendChild(err)
+      var holder = el("div", "ps-botcheck")
+      box.appendChild(inp); box.appendChild(holder); box.appendChild(go); box.appendChild(err)
+      // Sending waits until it is known whether a check is needed, and then for its token.
+      var token = "", check = null, needs = true
+      go.disabled = true
+      function ready() { go.disabled = needs && !token }
+      botCheck(holder, function (t) { token = t; ready() }, msg).then(function (c) {
+        check = c; needs = !!c; ready()
+      }, function () { msg(T("Could not load the bot check. Check your connection.")) })
       box.onsubmit = function (e) {
-        e.preventDefault(); msg(""); go.disabled = true
-        post("/auth/request", { email: inp.value }).then(function () { stepCode(inp.value.trim().toLowerCase()) })
-          .catch(function (x) { msg(x.message); go.disabled = false })
+        e.preventDefault(); if (go.disabled) return
+        msg(""); go.disabled = true
+        post("/auth/request", { email: inp.value, turnstile: token }).then(function () { stepCode(inp.value.trim().toLowerCase()) })
+          // A token works once, so a refused request needs a new one.
+          .catch(function (x) { msg(x.message); if (check) check.reset(); ready() })
       }
       inp.focus()
     }

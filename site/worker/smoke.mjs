@@ -76,7 +76,27 @@ const login = async (c, email) => {
   return { r, v }
 }
 
-let r = await anon("GET", "/api/state")
+// A server started with Turnstile's test keys gets only the bot check tests:
+//   --var TURNSTILE_SITEKEY:1x00000000000000000000AA --var TURNSTILE_SECRET:1x0000000000000000000000000000000AA
+// (TURNSTILE_SECRET 2x0000000000000000000000000000000AA always refuses.) It needs the network.
+let r = await anon("GET", "/auth/config")
+if (r.data?.turnstile) {
+  const email = "bot@example.com"
+  r = await anon("POST", "/auth/request", { email })
+  check("a code request without a token is refused", r.status === 403, String(r.status))
+  r = await anon("POST", "/auth/request", { email, turnstile: "x".repeat(3000) })
+  check("an oversized token is refused", r.status === 403, String(r.status))
+  r = await anon("POST", "/auth/request", { email, turnstile: "XXXX.DUMMY.TOKEN.XXXX" })
+  const expected = Number(process.env.EXPECT_STATUS ?? 200)
+  check(`a code request with a token answers ${expected}`, r.status === expected, String(r.status))
+  const n = sql(`SELECT COUNT(*) AS n FROM login_codes WHERE email = '${email}'`)[0].n
+  check("only a passed check issues a code", n === (expected === 200 ? 1 : 0), String(n))
+  console.log(`${ran - failed}/${ran} passed (bot check)`)
+  process.exit(failed ? 1 : 0)
+}
+check("no bot check without keys", r.status === 200 && r.data.turnstile === null)
+
+r = await anon("GET", "/api/state")
 check("anonymous state is 401", r.status === 401, JSON.stringify(r.data))
 r = await anon("POST", "/auth/request", { email: "not-an-email" })
 check("bad email rejected", r.status === 400)
@@ -379,5 +399,14 @@ r = await B("PATCH", `/api/annotations/${own.data.id}`, { note: "s" })
 check("a full reader can still shorten a note", r.status === 200, String(r.status))
 
 if (!ran) process.exit(2)
+// Last, because it fills the day's allowance for everybody.
+sql(
+  `WITH RECURSIVE s(i) AS (SELECT 1 UNION ALL SELECT i + 1 FROM s WHERE i < 200)
+   INSERT INTO login_codes (id, email, code_hash, ip, expires_at, created_at)
+   SELECT 'cap' || i, 'cap' || i || '@example.com', 'x', '', '', strftime('%Y-%m-%dT%H:%M:%fZ', 'now') FROM s`,
+)
+r = await ask("fresh@example.com", "192.0.2.200")
+check("daily cap across all addresses", r.status === 429, String(r.status))
+
 console.log(`${ran - failed}/${ran} passed`)
 process.exit(failed ? 1 : 0)
