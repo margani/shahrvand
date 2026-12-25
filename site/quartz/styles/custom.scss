@@ -482,7 +482,7 @@ html.ps-reader[data-ps-theme="warm"] {
   --gray: #6f6044;
   --darkgray: #5a4636;
   --dark: #3a2d22;
-  --secondary: #8a5424;
+  --secondary: #85501f;
   --tertiary: #b07a42;
   --highlight: rgba(138, 84, 36, 0.12);
   --textHighlight: #f0d98a88;
@@ -930,8 +930,22 @@ mark.ps-mark:focus-visible {
   }
 }
 
-.rm-404 section + section {
-  margin-top: 2rem;
+.rm-404 {
+  section + section {
+    margin-top: 2rem;
+  }
+  ul {
+    padding-inline: 1.5rem 0;
+  }
+  // The list has dir="auto", which skips its items (they have a dir of their own) and falls back to
+  // left-to-right: the Persian bullets hung off the screen.
+  [dir="rtl"] ul {
+    direction: rtl;
+  }
+}
+// "1 minute read" says nothing about a list of links.
+.page:has(.rm-section) .content-meta {
+  display: none;
 }
 .rm-section-intro {
   font-size: 1.1rem;
@@ -948,8 +962,10 @@ mark.ps-mark:focus-visible {
   li:first-child {
     border-top: 0;
   }
-  a {
+  a.internal {
     font-weight: 700;
+    background: none;
+    padding: 0;
   }
   p {
     margin: 0.2rem 0 0;

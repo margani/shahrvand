@@ -135,10 +135,19 @@ const searchPatches = [
       "try{await Si()}catch{shSay(n,A.trim()?shT(`Search could not load. Check your connection and try again.`,`جستجو بار نشد. اتصال اینترنت را بررسی کنید و دوباره بنویسید.`):``);return}if(A!==_.target.value)return;",
   ],
   // Everything below: Persian spelling, ranking, and names for screen readers (search-text.mjs).
-  [/Ci=t=>\{let e=\[\],n=-1,r=-1,i=t\.toLowerCase\(\).*?e\.push\(i\.slice\(n\)\),e\},le=/, "Ci=t=>shEncode(t),le="],
+  [
+    /Ci=t=>\{let e=\[\],n=-1,r=-1,i=t\.toLowerCase\(\).*?e\.push\(i\.slice\(n\)\),e\},le=/,
+    "Ci=t=>shEncode(t),le=",
+  ],
   [/function Ln\(t\)\{.*?\}function vi\(/, "function Ln(t){return shTerms(t)}function vi("],
-  ['i=n.map(h=>h.replace(/[.*+?^${}()|[\\]\\\\]/g,"\\\\$&")).join("|")', 'i=n.map(shPattern).join("|")'],
-  [/function Sn\(t,e,n\)\{.*?\}function xi\(/, "function Sn(t,e,n){return shMark(t,e,n)}function xi("],
+  [
+    'i=n.map(h=>h.replace(/[.*+?^${}()|[\\]\\\\]/g,"\\\\$&")).join("|")',
+    'i=n.map(shPattern).join("|")',
+  ],
+  [
+    /function Sn\(t,e,n\)\{.*?\}function xi\(/,
+    "function Sn(t,e,n){return shMark(t,e,n)}function xi(",
+  ],
   // Eight arbitrary matches were kept and shown in the index's order; rank them all, then cut.
   [
     "{query:L.query,limit:L.tags.length>0?1e4:kn,index:",
@@ -153,18 +162,23 @@ const searchPatches = [
     /if\(tt\(f\),_\.length===0\)\{let A=document\.createElement\("a"\);A\.className="result-card no-match";.*?f\.appendChild\(A\),y=null,/,
     "if(tt(f),i.setAttribute(`aria-expanded`,String(_.length>0)),s.classList.toggle(`display-results`,_.length>0),shSay(n,_.length?``:shT(`No results. Try another word.`,`نتیجه‌ای پیدا نشد. واژهٔ دیگری را امتحان کنید.`)),_.length===0){y=null,",
   ],
-  ["!Y){tt(f),", "!Y){shSay(n,``),i.setAttribute(`aria-expanded`,`false`),i.removeAttribute(`aria-activedescendant`),tt(f),"],
+  [
+    "!Y){tt(f),",
+    "!Y){shSay(n,``),i.setAttribute(`aria-expanded`,`false`),i.removeAttribute(`aria-activedescendant`),tt(f),",
+  ],
   [
     'M.className="result-card",M.id=A.slug,',
     'M.className="result-card",M.setAttribute("role","option"),M.setAttribute("aria-selected","false"),M.tabIndex=-1,M.lang=M.dir="",/\\.fa$/.test(A.slug)?(M.lang="fa",M.dir="rtl"):(M.lang="en",M.dir="ltr"),M.id=A.slug,',
   ],
-  ['y&&y.classList.remove("focus"),y=_,y&&(y.classList.add("focus"),', 'y&&(y.classList.remove("focus"),y.setAttribute("aria-selected","false")),y=_,y?i.setAttribute("aria-activedescendant",y.id):i.removeAttribute("aria-activedescendant"),y&&(y.classList.add("focus"),y.setAttribute("aria-selected","true"),'],
+  [
+    'y&&y.classList.remove("focus"),y=_,y&&(y.classList.add("focus"),',
+    'y&&(y.classList.remove("focus"),y.setAttribute("aria-selected","false")),y=_,y?i.setAttribute("aria-activedescendant",y.id):i.removeAttribute("aria-activedescendant"),y&&(y.classList.add("focus"),y.setAttribute("aria-selected","true"),',
+  ],
   // On the opened page: find the words as they are written there, not as they were typed.
   [
     'l=(u.textContent??"").toLowerCase().indexOf(t.toLowerCase());',
     'l=(()=>{let w=shWords(t).join(" "),q=w&&new RegExp(shPattern(w),"i").exec(u.textContent??"");return q?(t=q[0],q.index):-1})();',
   ],
-
 ]
 const searchScript = readdirSync(scriptDir)
   .map((n) => join(scriptDir, n))
@@ -236,29 +250,45 @@ const pageFixes = {
   // Folder names came out raw ("foundations"), in English on Persian pages too, and led there to the
   // English list.
   breadcrumbs: (html, file) =>
-    html.replace(/<nav class="breadcrumb-container" aria-label="breadcrumbs"[\s\S]*?<\/nav>/, (nav) => {
-      const fa = file.endsWith(".fa.html")
-      return nav
-        .replace('aria-label="breadcrumbs"', `aria-label="${fa ? "مسیر صفحه" : "Breadcrumbs"}"`)
-        .replace(/<a href="[^"]*">Home<\/a>/, `<a href="${fa ? "/index.fa" : "/"}">${fa ? "خانه" : "Home"}</a>`)
-        .replace(/<a href="[./]*\/([a-z]+)\/(?:index(?:\.fa)?)?">[^<]*<\/a>/g, (link, folder) => {
-          const names = SECTIONS[folder]
-          return names
-            ? `<a href="/${folder}${fa ? "/index.fa" : ""}">${names[fa ? "fa" : "en"][0]}</a>`
-            : link
-        })
-        // The last item on a section list is the section itself.
-        .replace(/<a href>([a-z]+)<\/a>/, (link, folder) =>
-          SECTIONS[folder] ? `<a href>${SECTIONS[folder][fa ? "fa" : "en"][0]}</a>` : link,
+    html.replace(
+      /<nav class="breadcrumb-container" aria-label="breadcrumbs"[\s\S]*?<\/nav>/,
+      (nav) => {
+        const fa = file.endsWith(".fa.html")
+        return (
+          nav
+            .replace('aria-label="breadcrumbs"', `aria-label="${fa ? "مسیر صفحه" : "Breadcrumbs"}"`)
+            .replace(
+              /<a href="[^"]*">Home<\/a>/,
+              `<a href="${fa ? "/index.fa" : "/"}">${fa ? "خانه" : "Home"}</a>`,
+            )
+            .replace(
+              /<a href="[./]*\/([a-z]+)\/(?:index(?:\.fa)?)?">[^<]*<\/a>/g,
+              (link, folder) => {
+                const names = SECTIONS[folder]
+                return names
+                  ? `<a href="/${folder}${fa ? "/index.fa" : ""}">${names[fa ? "fa" : "en"][0]}</a>`
+                  : link
+              },
+            )
+            // The last item on a section list is the section itself.
+            .replace(/<a href>([a-z]+)<\/a>/, (link, folder) =>
+              SECTIONS[folder] ? `<a href>${SECTIONS[folder][fa ? "fa" : "en"][0]}</a>` : link,
+            )
         )
-    }),
+      },
+    ),
   // The 404 page answers at any address, where "." is some other folder.
   "404 home link": (html, file) =>
-    rel(publicDir, file) === "404.html" ? html.replace(/(<div class="page-title"[^>]*><a href=)"\."/, '$1"/"') : html,
+    rel(publicDir, file) === "404.html"
+      ? html.replace(/(<div class="page-title"[^>]*><a href=)"\."/, '$1"/"')
+      : html,
   // "(#37)" at the end of a Persian line was shown as "37#", with the brackets swapped.
   "pull request numbers": (html, file) =>
     file.endsWith(".fa.html")
-      ? html.replace(/\(<a [^>]*>#\d+(?:(?!<\/a>)[\s\S])*<\/a>\)/g, (m) => `<bdi dir="ltr">${m}</bdi>`)
+      ? html.replace(
+          /\(<a [^>]*>#\d+(?:(?!<\/a>)[\s\S])*<\/a>\)/g,
+          (m) => `<bdi dir="ltr">${m}</bdi>`,
+        )
       : html,
 }
 const fixedPages = Object.fromEntries(Object.keys(pageFixes).map((k) => [k, 0]))

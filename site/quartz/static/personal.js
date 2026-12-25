@@ -31,6 +31,13 @@
     Yellow: "زرد", Green: "سبز", Blue: "آبی", Pink: "صورتی",
     "Highlight colour": "رنگ هایلایت", "Edit highlight": "ویرایش هایلایت", "Highlight the selected text": "هایلایت متن انتخاب‌شده",
   }
+  // The page itself stays dir="ltr" in Persian, so a box in <body> must ask for its own direction:
+  // without it a Persian sentence had its full stop on the wrong side.
+  function uiBox(tag, cls) {
+    var e = document.createElement(tag); e.className = cls + " ps-ui"
+    e.dir = document.documentElement.lang === "fa" ? "rtl" : "ltr"
+    return e
+  }
   function T(k) { return document.documentElement.lang === "fa" && FA[k] ? FA[k] : k }
   var colors = ["yellow", "green", "blue", "pink"]
   var COLOR_NAMES = { yellow: "Yellow", green: "Green", blue: "Blue", pink: "Pink" }
@@ -317,6 +324,8 @@
   }
   function place(box, rect) {
     document.body.appendChild(box)
+    // Measured from the left edge: near the right one the box is squeezed and looks narrower than it is.
+    box.style.left = "0"
     var w = box.offsetWidth
     var left = Math.min(Math.max(8, rect.left + rect.width / 2 - w / 2 + window.scrollX), window.scrollX + document.documentElement.clientWidth - w - 8)
     box.style.left = left + "px"
@@ -363,7 +372,7 @@
     if (pop && popKey === key) return // already open for this selection, perhaps with a note half typed
     var rect = range.getBoundingClientRect()
     closePop(); popKey = key
-    pop = el("div", "ps-pop ps-ui"); pop.setAttribute("role", "dialog"); pop.setAttribute("aria-label", T("Highlight the selected text"))
+    pop = uiBox("div", "ps-pop"); pop.setAttribute("role", "dialog"); pop.setAttribute("aria-label", T("Highlight the selected text"))
     var hl = el("button", "ps-btn", T("Highlight")); hl.type = "button"
     var nt = el("button", "ps-btn", T("Note")); nt.type = "button"
     function save(note, color) {
@@ -382,7 +391,9 @@
       })
       var ok = el("button", "ps-btn", T("Save")); ok.type = "button"
       ok.addEventListener("click", function () { save(ta.value, color) })
-      pop.appendChild(ta); pop.appendChild(row); pop.appendChild(ok); ta.focus()
+      pop.appendChild(ta); pop.appendChild(row); pop.appendChild(ok)
+      // Wider than the two buttons it replaces: placed again, or it touches the edge of a phone.
+      place(pop, rect); ta.focus()
     })
     pop.appendChild(hl); pop.appendChild(nt)
     place(pop, rect)
@@ -390,7 +401,7 @@
   function markPopup(mk) {
     var a = notes.filter(function (n) { return n.id === mk.getAttribute("data-ann") })[0]; if (!a) return
     closePop()
-    pop = el("div", "ps-pop ps-ui"); pop.setAttribute("role", "dialog"); pop.setAttribute("aria-label", T("Edit highlight"))
+    pop = uiBox("div", "ps-pop"); pop.setAttribute("role", "dialog"); pop.setAttribute("aria-label", T("Edit highlight"))
     pop.setAttribute("data-for", a.id)
     var ta = el("textarea", "ps-text"); ta.rows = 3; ta.value = a.note; ta.placeholder = ta.ariaLabel = T("Note"); ta.setAttribute("dir", "auto")
     var color = a.color
@@ -457,7 +468,7 @@
   }
   function openPanel() {
     closePanel()
-    var box = el("aside", "ps-all ps-ui"); box.id = "ps-panel-all"; box.setAttribute("aria-label", T("Notes and highlights"))
+    var box = uiBox("aside", "ps-all"); box.id = "ps-panel-all"; box.setAttribute("aria-label", T("Notes and highlights"))
     var head = el("div", "ps-all-head")
     head.appendChild(el("strong", null, T("Notes and highlights")))
     var close = el("button", "ps-btn ps-icon", "×"); close.type = "button"; close.title = close.ariaLabel = T("Close")
@@ -539,7 +550,7 @@
   // A native modal <dialog> keeps the keyboard inside and hides the page from screen readers.
   function openDialog() {
     closeDialog()
-    var wrap = el("dialog", "ps-dialog-bg ps-ui"); wrap.id = "ps-dialog"; wrap.setAttribute("aria-labelledby", "ps-dialog-h")
+    var wrap = uiBox("dialog", "ps-dialog-bg"); wrap.id = "ps-dialog"; wrap.setAttribute("aria-labelledby", "ps-dialog-h")
     var h = el("h2", "ps-dialog-h", T("Sign in")); h.id = "ps-dialog-h"
     var box = el("form", "ps-dialog"); wrap.appendChild(box)
     wrap.addEventListener("mousedown", function (e) { if (e.target === wrap) closeDialog() })
