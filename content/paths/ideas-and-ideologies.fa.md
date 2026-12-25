@@ -23,3 +23,5 @@ description: مسیری آموزشی در میان سنت‌های اصلی ان
 16. [اسلام سیاسی (اسلام‌گرایی)](../foundations/islamism)
 17. [سکولاریسم](../foundations/secularism)
 18. [متفکران کلاسیک سیاست](../foundations/political-theory-classics)
+19. [اندیشه‌ی سیاسی باستان](../history/ancient-political-thought)
+20. [روشنگری و انقلاب‌های بزرگ](../history/enlightenment-and-revolutions)

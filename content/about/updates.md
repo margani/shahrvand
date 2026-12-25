@@ -8,6 +8,7 @@ The box above shows which version of the documents this page was built from. Bel
 ## 25 December 2026
 
 - Five new topics with Persian twins: emergency powers, money in politics, public debt, communism, and political Islam. ([#PRNUM](https://github.com/margani/shahrvand/pull/PRNUM))
+- Democracy and other topics that were on no learning path are now stations on one. ([#PRNUM](https://github.com/margani/shahrvand/pull/PRNUM))
 - Current-affairs claims were checked against their sources and dated, and a few broken or weak sources were replaced. ([#PRNUM](https://github.com/margani/shahrvand/pull/PRNUM))
 - The Persian pages were reread against the English ones: mistranslations fixed, missing sentences added, terms and spelling made consistent. ([#PRNUM](https://github.com/margani/shahrvand/pull/PRNUM))
 - Sign-in by email is harder to abuse, and old sign-in codes and expired sessions are now deleted every day. ([#PRNUM](https://github.com/margani/shahrvand/pull/PRNUM))

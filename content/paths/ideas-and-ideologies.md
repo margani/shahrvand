@@ -23,3 +23,5 @@ description: A learning path through the main political traditions, each explain
 16. [Political Islam (Islamism)](../foundations/islamism)
 17. [Secularism](../foundations/secularism)
 18. [Classic political thinkers](../foundations/political-theory-classics)
+19. [Ancient political thought](../history/ancient-political-thought)
+20. [The Enlightenment and the great revolutions](../history/enlightenment-and-revolutions)
