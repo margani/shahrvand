@@ -71,4 +71,4 @@ description: لیبرالیسم سنتی سیاسی است که بر آزادی 
 
 - Gray, John. *Liberalism*. 2nd ed. University of Minnesota Press, 1995 — مروری فشرده.
 - Rawls, John. *Political Liberalism*. Columbia University Press, 1993.
-- موضوعات مرتبط: [سوسیالیسم و سوسیال‌دموکراسی](socialism-and-social-democracy)، [محافظه‌کاری](conservatism)، [سکولاریسم](secularism)، [آزادی بیان](../rights/freedom-of-expression).
+- موضوعات مرتبط: [سوسیالیسم و سوسیال‌دموکراسی](socialism-and-social-democracy)، [محافظه‌کاری](conservatism)، [سکولاریسم](secularism)، [آزادی بیان](../rights/freedom-of-expression)، [لیبرتاریانیسم](libertarianism).

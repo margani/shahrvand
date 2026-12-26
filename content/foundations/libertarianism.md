@@ -63,8 +63,8 @@ Then look at the whole programme. A politician who cuts taxes but widens police 
 
 ## Sources
 
-- Nozick, Robert. *Anarchy, State, and Utopia*. New York: Basic Books, 1974.
-- Hayek, F. A. "The Use of Knowledge in Society." *American Economic Review* 35 (1945): 519–530.
+- Nozick, Robert. *Anarchy, State, and Utopia*. New York: Basic Books, 1974. https://lccn.loc.gov/73091081. Accessed 26 December 2026.
+- Hayek, F. A. "The Use of Knowledge in Society." *American Economic Review* 35 (1945): 519–530. https://www.kysq.org/docs/Hayek_45.pdf. Accessed 26 December 2026.
 - van der Vossen, Bas, and Billy Christmas. "Libertarianism." *Stanford Encyclopedia of Philosophy*. 2002, revised 2023. https://plato.stanford.edu/entries/libertarianism/. Accessed 26 December 2026.
 - Zwolinski, Matt. "Libertarianism." *Internet Encyclopedia of Philosophy*. n.d. https://iep.utm.edu/libertar/. Accessed 26 December 2026.
 - Carter, Ian, and Ilkin Huseynli. "Positive and Negative Liberty." *Stanford Encyclopedia of Philosophy*. 2003, revised 2026. https://plato.stanford.edu/entries/liberty-positive-negative/. Accessed 26 December 2026.

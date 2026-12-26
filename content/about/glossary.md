@@ -6,6 +6,7 @@ description: Short meanings of common political words, with the Persian term and
 Each word has a short definition and a link to the page that explains it, with sources and the disagreements. Many of these definitions are contested.
 
 - **[Accountability](../institutions/corruption-and-accountability)** (پاسخ‌گویی): The duty of officials to explain and justify what they do, and to face consequences for it.
+- **[Anarchism](../foundations/anarchism)** (آنارشیسم): A tradition that rejects the state and other imposed hierarchies in favour of voluntary cooperation.
 - **[Authoritarianism](../foundations/authoritarianism-and-totalitarianism)** (اقتدارگرایی): Rule that is not accountable through free and fair competition and that restricts or crushes real opposition.
 - **[Authority](../foundations/power-and-authority)** (اقتدار): Power that people accept as rightful.
 - **[Bias](../media/bias-and-framing)** (سوگیری): A systematic lean for or against a person, group or idea.
@@ -17,6 +18,8 @@ Each word has a short definition and a link to the page that explains it, with s
 - **[Civil disobedience](../rights/protest-and-civil-disobedience)** (نافرمانی مدنی): Public, deliberate, nonviolent breaking of a law seen as unjust, accepting the legal penalty.
 - **[Civil society](../foundations/civil-society)** (جامعه‌ی مدنی): The space where people organise voluntarily, outside the state, the family and profit-making.
 - **[Colonialism](../world/colonialism-and-decolonisation)** (استعمار): Conquest, settlement or direct rule of a foreign territory and its people for the ruling power's benefit.
+- **[Communism](../foundations/communism)** (کمونیسم): The goal of a society without classes, where the means of production are owned in common; the word is also used for movements and states that claimed that goal.
+- **[Conservatism](../foundations/conservatism)** (محافظه‌کاری): A tradition that values inherited institutions and prefers gradual, tested change to redesigning society from first principles.
 - **[Constitution](../institutions/constitutions)** (قانون اساسی): The basic rules for how a state is organised, how power is divided and what government may not do.
 - **[Corruption](../institutions/corruption-and-accountability)** (فساد): Abuse of entrusted public power or office for private or partisan gain.
 - **[Democracy](../foundations/democracy)** (دموکراسی): A system in which power ultimately rests with citizens, who govern directly or through representatives they can choose and peacefully remove.
@@ -27,12 +30,19 @@ Each word has a short definition and a link to the page that explains it, with s
 - **[Electoral system](../institutions/elections-and-voting-systems)** (نظام انتخاباتی): The rules for how people vote, how votes are counted and how they become seats or offices.
 - **[Factual claim](../media/fact-and-opinion)** (ادعای واقعی): A statement about the world that evidence can settle, at least in principle. It can be false.
 - **[Fallacy](../media/arguments-and-fallacies)** (مغالطه): A flaw in reasoning: a step that looks convincing but does not support the conclusion.
+- **[Fascism](../foundations/fascism)** (فاشیسم): A far-right, ultranationalist movement and form of rule that seeks national rebirth through dictatorship, mass mobilisation and violence.
 - **[Federalism](../institutions/federalism-and-unitary-states)** (فدرالیسم): A constitutional division of power between a central government and units that each have powers the other cannot simply take away.
+- **[Feminism](../foundations/feminism-and-politics)** (فمینیسم): Movements and theories that criticise the subordination of women and unequal treatment based on sex and gender, and seek to end it.
 - **[Framing](../media/bias-and-framing)** (چارچوب‌بندی): Presenting an issue so that some parts stand out and others fade.
 - **[Genocide](../world/genocide-and-atrocity-crimes)** (نسل‌کشی): Listed acts committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group, as such (1948 Convention).
+- **[Human rights law](../rights/human-rights-law)** (حقوق بین‌الملل بشر): Treaties, customary rules and institutions that legally bind states to respect, protect and fulfil people's basic rights.
+- **[Ideology](../foundations/political-ideologies)** (ایدئولوژی): A connected set of ideas that describes how society works, judges it, and says what should be done with political power.
 - **[Inflation](../economy/inflation-and-unemployment)** (تورم): A sustained, broad rise in prices.
+- **[Islamism](../foundations/islamism)** (اسلام‌گرایی): Movements and ideas holding that Islam should guide politics, law and society, not only private faith.
 - **[Judicial independence](../institutions/judiciary-and-courts)** (استقلال قضایی): Judges deciding on the law and the facts, free from pressure, reward or threats.
+- **[Left and right](../foundations/left-and-right)** (چپ و راست): A shorthand that places political ideas and parties along a line; its meaning changes across time and place.
 - **[Legitimacy](../foundations/legitimacy)** (مشروعیت): The right to rule: the sense that a government, law or institution is entitled to make decisions that should normally be followed.
+- **[Liberalism](../foundations/liberalism)** (لیبرالیسم): A family of political ideas that puts the individual and individual liberty near the centre, with limits on political authority.
 - **[Libertarianism](../foundations/libertarianism)** (لیبرتاریانیسم): A family of views that treats individual freedom as the highest political value and sees coercion as its opposite.
 - **[Lobbying](../institutions/interest-groups-and-lobbying)** (لابی‌گری): Communicating directly with law-makers and officials to persuade them for or against a law, policy or contract.
 - **[Misinformation](../media/propaganda-and-disinformation)** (اطلاعات غلط): False information shared without meaning harm.
@@ -56,7 +66,9 @@ Each word has a short definition and a link to the page that explains it, with s
 - **[Sanctions](../economy/sanctions)** (تحریم): Restrictions that states or organisations impose to press a government, group or person without armed force.
 - **[Secularism](../foundations/secularism)** (سکولاریسم): The principle that state institutions should be separate from religious authority.
 - **[Separation of powers](../institutions/separation-of-powers)** (تفکیک قوا): Dividing government among distinct institutions, usually legislature, executive and judiciary, so that no one holds all three.
+- **[Social democracy](../foundations/socialism-and-social-democracy)** (سوسیال‌دموکراسی): The pursuit of greater equality within democracy and a market economy.
 - **[Social movement](../rights/social-movements)** (جنبش اجتماعی): A sustained, organised effort by many people to bring about or prevent change by pressing their claims in public.
+- **[Socialism](../foundations/socialism-and-social-democracy)** (سوسیالیسم): A family of ideas that criticises the inequality and insecurity of capitalism and wants far more social control over how wealth is produced and shared.
 - **[Sovereignty](../foundations/sovereignty)** (حاکمیت): Supreme authority within a territory, and independence from outside orders.
 - **[State](../foundations/the-state)** (دولت): A political organisation claiming supreme authority over a territory and its people; also the lasting institutions that exercise it.
 - **[State of emergency](../institutions/emergency-powers)** (وضعیت اضطراری): A limited period in which government may use extra powers against a grave threat.

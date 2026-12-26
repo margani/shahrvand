@@ -71,4 +71,4 @@ It also helps to separate three things that news stories often blend: liberal in
 
 - Gray, John. *Liberalism*. 2nd ed. University of Minnesota Press, 1995: a concise overview.
 - Rawls, John. *Political Liberalism*. Columbia University Press, 1993.
-- Related topics: [Socialism and social democracy](socialism-and-social-democracy), [Conservatism](conservatism), [Secularism](secularism), [Freedom of expression](../rights/freedom-of-expression).
+- Related topics: [Socialism and social democracy](socialism-and-social-democracy), [Conservatism](conservatism), [Secularism](secularism), [Freedom of expression](../rights/freedom-of-expression), [Libertarianism](libertarianism).
