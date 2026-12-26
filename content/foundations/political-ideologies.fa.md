@@ -58,12 +58,14 @@ description: ایدئولوژی سیاسی مجموعه‌ای به‌هم‌پ�
 
 ## منابع
 
-- Freeden, Michael. *Ideologies and Political Theory: A Conceptual Approach*. Oxford: Clarendon Press, 1996.
-- Heywood, Andrew. *Political Ideologies: An Introduction*. 7th ed. London: Red Globe Press, 2021.
-- Popper, Karl. *The Open Society and Its Enemies*. London: Routledge, 1945.
-- Bell, Daniel. *The End of Ideology: On the Exhaustion of Political Ideas in the Fifties*. Glencoe, IL: Free Press, 1960.
-- Fukuyama, Francis. *The End of History and the Last Man*. New York: Free Press, 1992.
-- Abrahamian, Ervand. *Iran Between Two Revolutions*. Princeton: Princeton University Press, 1982.
+- Freeden, Michael. *Ideologies and Political Theory: A Conceptual Approach*. Oxford: Clarendon Press, 1996. https://doi.org/10.1093/019829414X.001.0001. Accessed 26 December 2026.
+- Heywood, Andrew. *Political Ideologies: An Introduction*. 7th ed. London: Red Globe Press, 2021. https://books.google.com/books?vid=ISBN9781352011838. Accessed 26 December 2026.
+- Popper, Karl. *The Open Society and Its Enemies*. London: Routledge, 1945. https://lccn.loc.gov/46000913. Accessed 26 December 2026.
+- Bell, Daniel. *The End of Ideology: On the Exhaustion of Political Ideas in the Fifties*. Glencoe, IL: Free Press, 1960. https://lccn.loc.gov/59012186. Accessed 26 December 2026.
+- Fukuyama, Francis. *The End of History and the Last Man*. New York: Free Press, 1992. https://lccn.loc.gov/91029677. Accessed 26 December 2026.
+- Abrahamian, Ervand. *Iran Between Two Revolutions*. Princeton: Princeton University Press, 1982. https://doi.org/10.1515/9781400844098. Accessed 26 December 2026.
+- Roberts, William Clare. "Ideology." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/ideology/. Accessed 26 December 2026.
+- Thornton, Stephen. "Karl Popper." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/popper/. Accessed 26 December 2026.
 
 ## مطالعه‌ی بیشتر
 

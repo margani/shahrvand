@@ -23,7 +23,7 @@ description: سوگیری تأیید، استدلال باانگیزه، اثر 
 آموس تورسکی و دنیل کانمن نشان دادند که مردم فراوانی یک پدیده را اغلب از روی آسانیِ به‌یادآوردن نمونه‌هایش حدس می‌زنند. نام این میان‌بر «دسترس‌پذیری» است. جنایتی تکان‌دهنده که زیاد درباره‌اش گزارش شده می‌تواند جرم را رایج‌تر از آنچه آمار نشان می‌دهد جلوه دهد. [نظرسنجی و آمار](../media/reading-polls-and-statistics) یکی از راه‌های تصحیح این برداشت است.
 
 ### سخت‌گیری بیشتر با شواهد ناخوشایند
-در پژوهشی معروف در سال ۱۹۷۹، چارلز لرد، لی راس و مارک لپر پژوهش‌هایی با نتایج ناهمسو را به موافقان و مخالفان مجازات اعدام دادند. هر گروه پژوهش همسو با نظر خود را قانع‌کننده‌تر دانست و از دیگری ایراد گرفت، و فاصله‌ی دو گروه بیشتر شد. چارلز تیبر و میلتون لاج در سال ۲۰۰۶ الگوی مشابهی را درباره‌ی کنترل سلاح و تبعیض مثبت گزارش کردند، به‌ویژه میان کسانی که نظر محکم‌تر و دانش سیاسی بیشتری داشتند.
+در پژوهشی معروف در سال ۱۹۷۹، چارلز لرد، لی راس و مارک لپر پژوهش‌هایی با نتایج ناهمسو را به موافقان و مخالفان مجازات اعدام دادند. هر گروه پژوهش همسو با نظر خود را قانع‌کننده‌تر دانست و از دیگری ایراد گرفت، و بنا بر گفته‌ی خود شرکت‌کنندگان، نظر دو گروه از هم دورتر شد. چارلز تیبر و میلتون لاج در سال ۲۰۰۶ الگوی مشابهی را درباره‌ی کنترل سلاح و تبعیض مثبت گزارش کردند، به‌ویژه میان کسانی که نظر محکم‌تر و دانش سیاسی بیشتری داشتند.
 
 ### محافظت از هویت
 دن کاهان و همکارانش جدولی از اعداد به مردم دادند که درست‌خواندنش آسان نبود. وقتی جدول به‌عنوان آزمایش یک کرم پوست معرفی شد، کسانی که مهارت عددی بیشتری داشتند بهتر پاسخ دادند. وقتی همان اعداد شاهدی درباره‌ی کنترل سلاح معرفی شدند، پاسخ‌ها بر اساس گرایش سیاسی دو دسته شد و این شکاف میان ماهرترها بزرگ‌تر بود. توضیح پژوهشگران این است که مردم توانایی‌شان را برای دفاع از مواضعی به کار می‌برند که نشانه‌ی عضویت در گروهشان است.
@@ -61,17 +61,18 @@ description: سوگیری تأیید، استدلال باانگیزه، اثر 
 هیچ‌یک از این‌ها آدمی را بی‌سوگیری نمی‌کند. نهادهای خوب، مانند دادگاه مستقل، مطبوعات آزاد و پژوهش باز، از این رو مهم‌اند که دیگران می‌توانند آنچه را ما نمی‌بینیم ببینند.
 
 ## منابع
-- Tversky, Amos, and Daniel Kahneman. "Judgment under Uncertainty: Heuristics and Biases." *Science*, Vol. 185, No. 4157, 1974, pp. 1124–1131.
-- Nickerson, Raymond S. "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises." *Review of General Psychology*, Vol. 2, No. 2, 1998, pp. 175–220.
-- Kunda, Ziva. "The Case for Motivated Reasoning." *Psychological Bulletin*, Vol. 108, No. 3, 1990, pp. 480–498.
-- Lord, Charles G., Lee Ross, and Mark R. Lepper. "Biased Assimilation and Attitude Polarization." *Journal of Personality and Social Psychology*, Vol. 37, No. 11, 1979, pp. 2098–2109.
-- Taber, Charles S., and Milton Lodge. "Motivated Skepticism in the Evaluation of Political Beliefs." *American Journal of Political Science*, Vol. 50, No. 3, 2006, pp. 755–769.
-- Kahan, Dan M., Ellen Peters, Erica Cantrell Dawson, and Paul Slovic. "Motivated Numeracy and Enlightened Self-Government." *Behavioural Public Policy*, Vol. 1, No. 1, 2017, pp. 54–86.
-- Fazio, Lisa K., Nadia M. Brashier, B. Keith Payne, and Elizabeth J. Marsh. "Knowledge Does Not Protect Against Illusory Truth." *Journal of Experimental Psychology: General*, Vol. 144, No. 5, 2015, pp. 993–1002.
-- Pennycook, Gordon, and David G. Rand. "Lazy, Not Biased." *Cognition*, Vol. 188, 2019, pp. 39–50.
-- Nyhan, Brendan, and Jason Reifler. "When Corrections Fail: The Persistence of Political Misperceptions." *Political Behavior*, Vol. 32, No. 2, 2010, pp. 303–330.
-- Wood, Thomas, and Ethan Porter. "The Elusive Backfire Effect." *Political Behavior*, Vol. 41, No. 1, 2019, pp. 135–163.
-- Roozenbeek, Jon, et al. "Psychological Inoculation Improves Resilience against Misinformation on Social Media." *Science Advances*, Vol. 8, No. 34, 2022.
+- Tversky, Amos, and Daniel Kahneman. "Judgment under Uncertainty: Heuristics and Biases." *Science*, Vol. 185, No. 4157, 1974, pp. 1124–1131. https://doi.org/10.1126/science.185.4157.1124. Accessed 26 December 2026.
+- Nickerson, Raymond S. "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises." *Review of General Psychology*, Vol. 2, No. 2, 1998, pp. 175–220. https://doi.org/10.1037/1089-2680.2.2.175. Full text: https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf. Accessed 26 December 2026.
+- Kunda, Ziva. "The Case for Motivated Reasoning." *Psychological Bulletin*, Vol. 108, No. 3, 1990, pp. 480–498. https://doi.org/10.1037/0033-2909.108.3.480. Accessed 26 December 2026.
+- Lord, Charles G., Lee Ross, and Mark R. Lepper. "Biased Assimilation and Attitude Polarization: The Effects of Prior Theories on Subsequently Considered Evidence." *Journal of Personality and Social Psychology*, Vol. 37, No. 11, 1979, pp. 2098–2109. https://doi.org/10.1037/0022-3514.37.11.2098. Accessed 26 December 2026.
+- Taber, Charles S., and Milton Lodge. "Motivated Skepticism in the Evaluation of Political Beliefs." *American Journal of Political Science*, Vol. 50, No. 3, 2006, pp. 755–769. https://doi.org/10.1111/j.1540-5907.2006.00214.x. Accessed 26 December 2026.
+- Kahan, Dan M., Ellen Peters, Erica Cantrell Dawson, and Paul Slovic. "Motivated Numeracy and Enlightened Self-Government." *Behavioural Public Policy*, Vol. 1, No. 1, 2017, pp. 54–86. https://doi.org/10.1017/bpp.2016.2. Accessed 26 December 2026.
+- Fazio, Lisa K., Nadia M. Brashier, B. Keith Payne, and Elizabeth J. Marsh. "Knowledge Does Not Protect Against Illusory Truth." *Journal of Experimental Psychology: General*, Vol. 144, No. 5, 2015, pp. 993–1002. https://doi.org/10.1037/xge0000098. Accessed 26 December 2026.
+- Pennycook, Gordon, and David G. Rand. "Lazy, Not Biased: Susceptibility to Partisan Fake News Is Better Explained by Lack of Reasoning Than by Motivated Reasoning." *Cognition*, Vol. 188, 2019, pp. 39–50. https://doi.org/10.1016/j.cognition.2018.06.011. Accessed 26 December 2026.
+- Nyhan, Brendan, and Jason Reifler. "When Corrections Fail: The Persistence of Political Misperceptions." *Political Behavior*, Vol. 32, No. 2, 2010, pp. 303–330. https://doi.org/10.1007/s11109-010-9112-2. Accessed 26 December 2026.
+- Wood, Thomas, and Ethan Porter. "The Elusive Backfire Effect: Mass Attitudes' Steadfast Factual Adherence." *Political Behavior*, Vol. 41, No. 1, 2019, pp. 135–163. https://doi.org/10.1007/s11109-018-9443-y. Accessed 26 December 2026.
+- Roozenbeek, Jon, Sander van der Linden, Beth Goldberg, Steve Rathje, and Stephan Lewandowsky. "Psychological Inoculation Improves Resilience against Misinformation on Social Media." *Science Advances*, Vol. 8, No. 34, 2022, eabo6254. https://doi.org/10.1126/sciadv.abo6254. Accessed 26 December 2026.
+- Nyhan, Brendan. "Why the Backfire Effect Does Not Explain the Durability of Political Misperceptions." *Proceedings of the National Academy of Sciences*, Vol. 118, No. 15, 2021, e1912440117. https://doi.org/10.1073/pnas.1912440117. Accessed 26 December 2026.
 
 ## مطالعه‌ی بیشتر
 - Kahneman, Daniel. *Thinking, Fast and Slow*. New York: Farrar, Straus and Giroux, 2011.
