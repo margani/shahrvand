@@ -51,4 +51,4 @@ description: چگونگی به چالش کشیدن قدرت و پیشبرد تغ
 - Arendt, Hannah. "Civil Disobedience." In *Crises of the Republic*. New York: Harcourt Brace Jovanovich, 1972.
 - Chenoweth, Erica, and Maria J. Stephan. *Why Civil Resistance Works: The Strategic Logic of Nonviolent Conflict*. New York: Columbia University Press, 2011 — نشان می‌دهد از ۱۹۰۰ تا ۲۰۰۶ احتمال پیروزی کارزارهای غیرخشونت‌آمیز بیش از دو برابر کارزارهای مسلحانه بوده است.
 - Habermas, Jürgen. "Civil Disobedience: Litmus Test for the Democratic Constitutional State." *Berkeley Journal of Sociology* 30 (1985): 95–116.
-- موضوعات مرتبط: [جامعه‌ی مدنی](../foundations/civil-society)، [آزادی بیان](freedom-of-expression)، [مشارکت سیاسی](../foundations/political-participation)، [دادرسی عادلانه](fair-trial-and-due-process)، [عدالت انتقالی](transitional-justice).
+- موضوعات مرتبط: [جامعه‌ی مدنی](../foundations/civil-society)، [آزادی بیان](freedom-of-expression)، [مشارکت سیاسی](../foundations/political-participation)، [دادرسی عادلانه](fair-trial-and-due-process)، [عدالت انتقالی](transitional-justice)، [جنبش‌های اجتماعی](social-movements).

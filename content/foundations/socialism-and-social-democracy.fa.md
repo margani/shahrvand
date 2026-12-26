@@ -54,14 +54,17 @@ description: سوسیالیسم خانواده‌ای از اندیشه‌هاس
 
 ## منابع
 
-- Marx, Karl, and Friedrich Engels. *The Communist Manifesto*. 1848. Edited by Gareth Stedman Jones. London: Penguin Books, 2002.
-- Bernstein, Eduard. *The Preconditions of Socialism*. 1899. Edited by Henry Tudor. Cambridge: Cambridge University Press, 1993.
-- Crosland, Anthony. *The Future of Socialism*. London: Jonathan Cape, 1956.
-- Hayek, Friedrich A. *The Road to Serfdom*. London: Routledge, 1944.
-- Hayek, Friedrich A. "The Use of Knowledge in Society." *American Economic Review* 35, no. 4 (1945): 519–530.
-- Esping-Andersen, Gøsta. *The Three Worlds of Welfare Capitalism*. Cambridge: Polity Press, 1990.
-- Berman, Sheri. *The Primacy of Politics: Social Democracy and the Making of Europe's Twentieth Century*. Cambridge: Cambridge University Press, 2006.
-- Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
+- Marx, Karl, and Friedrich Engels. *The Communist Manifesto*. 1848. Edited by Gareth Stedman Jones. London: Penguin Books, 2002. https://lccn.loc.gov/2003265747. Accessed 26 December 2026.
+- Bernstein, Eduard. *The Preconditions of Socialism*. 1899. Edited by Henry Tudor. Cambridge: Cambridge University Press, 1993. https://doi.org/10.1017/CBO9780511802584. Accessed 26 December 2026.
+- Crosland, Anthony. *The Future of Socialism*. London: Jonathan Cape, 1956. https://lccn.loc.gov/56014698. Accessed 26 December 2026.
+- Hayek, Friedrich A. *The Road to Serfdom*. London: Routledge, 1944. https://lccn.loc.gov/44004911. Accessed 26 December 2026.
+- Hayek, Friedrich A. "The Use of Knowledge in Society." *American Economic Review* 35, no. 4 (1945): 519–530. https://www.kysq.org/docs/Hayek_45.pdf. Accessed 26 December 2026.
+- Esping-Andersen, Gøsta. *The Three Worlds of Welfare Capitalism*. Cambridge: Polity Press, 1990. https://lccn.loc.gov/90157198. Accessed 26 December 2026.
+- Berman, Sheri. *The Primacy of Politics: Social Democracy and the Making of Europe's Twentieth Century*. Cambridge: Cambridge University Press, 2006. https://doi.org/10.1017/CBO9780511791109. Accessed 26 December 2026.
+- Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008. https://doi.org/10.1017/CBO9780511984402. Accessed 26 December 2026.
+- Gilabert, Pablo, and Martin O'Neill. "Socialism." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/socialism/. Accessed 26 December 2026.
+- Luxemburg, Rosa. *The Russian Revolution*, chapter 6. Written 1918. https://www.marxists.org/archive/luxemburg/1918/russian-revolution/ch06.htm. Accessed 26 December 2026.
+- UK Government. "Clement Attlee." *Past Prime Ministers*. https://www.gov.uk/government/history/past-prime-ministers/clement-attlee. Accessed 26 December 2026.
 
 ## مطالعه‌ی بیشتر
 

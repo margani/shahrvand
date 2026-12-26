@@ -76,4 +76,4 @@ Before repeating a poll result, look for: who carried it out and who paid; the d
 - Huff, Darrell. *How to Lie with Statistics*. New York: W. W. Norton, 1954.
 - Spiegelhalter, David. *The Art of Statistics: Learning from Data*. London: Pelican, 2019.
 - Zaller, John R. *The Nature and Origins of Mass Opinion*. Cambridge: Cambridge University Press, 1992.
-- Related topics: [Evaluating sources](evaluating-sources), [Verifying claims](verifying-claims), [Elections and voting systems](../institutions/elections-and-voting-systems).
+- Related topics: [Evaluating sources](evaluating-sources), [Verifying claims](verifying-claims), [Elections and voting systems](../institutions/elections-and-voting-systems), [Public opinion](public-opinion).
