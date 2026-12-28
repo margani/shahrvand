@@ -68,4 +68,4 @@ description: حقوق اقلیت‌ها مجموعه‌ی ضمانت‌های ح
 
 - Kymlicka, Will. *Multicultural Citizenship*. Oxford University Press, 1995 — اثر بنیادین فلسفی در تبیین حقوق اقلیت‌ها در جامعه‌ی آزاد.
 - Lijphart, Arend. *Thinking About Democracy*. Routledge, 2008.
-- موضوعات مرتبط: [آزادی دین و عقیده](freedom-of-religion-and-belief)، [حقوق بشر و حقوق بین‌الملل](human-rights-law)، [فدرالیسم و دولت‌های یکپارچه](../institutions/federalism-and-unitary-states).
+- موضوعات مرتبط: [آزادی دین و عقیده](freedom-of-religion-and-belief)، [حقوق بشر و حقوق بین‌الملل](human-rights-law)، [فدرالیسم و دولت‌های یکپارچه](../institutions/federalism-and-unitary-states)، [نژادپرستی و تبعیض](racism-and-discrimination).

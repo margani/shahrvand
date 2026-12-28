@@ -20,6 +20,7 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] foundations/civil-society: Civil society and public participation / جامعهٔ مدنی و مشارکت عمومی
 - [x] foundations/political-ideologies: Political ideologies / ایدئولوژی‌های سیاسی
 - [x] foundations/liberalism: Liberalism / لیبرالیسم
+- [x] foundations/libertarianism: Libertarianism / لیبرتاریانیسم
 - [x] foundations/conservatism: Conservatism / محافظه‌کاری
 - [x] foundations/socialism-and-social-democracy: Socialism and social democracy / سوسیالیسم و سوسیال‌دموکراسی
 - [x] foundations/nation-and-nationalism: Nation and nationalism / ملت و ناسیونالیسم
@@ -72,9 +73,11 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] rights/human-rights-law: Human rights and international law / حقوق بشر و حقوق بین‌الملل
 - [x] rights/freedom-of-expression: Freedom of expression / آزادی بیان
 - [x] rights/minority-rights: Minority rights / حقوق اقلیت‌ها
+- [x] rights/racism-and-discrimination: Racism and discrimination / نژادپرستی و تبعیض
 - [x] rights/gender-equality-and-law: Gender equality and the law / برابری جنسیتی و قانون
 - [x] rights/citizenship: Citizenship / شهروندی
 - [x] rights/protest-and-civil-disobedience: Protest and civil disobedience / اعتراض و نافرمانی مدنی
+- [x] rights/social-movements: Social movements / جنبش‌های اجتماعی
 - [x] rights/privacy-and-surveillance: Privacy and surveillance / حریم خصوصی و نظارت
 - [x] rights/labour-rights-and-unions: Labour rights and trade unions / حقوق کار و اتحادیه‌های کارگری
 - [x] rights/asylum-migration-and-refugees: Migration, asylum and refugees / مهاجرت، پناهندگی و آوارگان
@@ -93,6 +96,7 @@ How it works, Contested points, Examples, Sources, Further reading. Frontmatter:
 - [x] media/bias-and-framing: Bias and framing / سوگیری و چارچوب‌بندی
 - [x] media/propaganda-and-disinformation: Propaganda and disinformation / پروپاگاندا و اطلاعات نادرست
 - [x] media/reading-polls-and-statistics: Reading polls and statistics / خواندن نظرسنجی‌ها و آمار
+- [x] media/public-opinion: Public opinion / افکار عمومی
 - [x] media/social-media-and-politics: Social media and politics / شبکه‌های اجتماعی و سیاست
 - [x] media/press-freedom: Press freedom and censorship / آزادی مطبوعات و سانسور
 - [x] media/reading-a-political-speech: Reading a political speech / خواندن یک سخنرانی سیاسی

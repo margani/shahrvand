@@ -68,4 +68,4 @@ Political scientist Arend Lijphart argued that deeply divided societies can main
 
 - Kymlicka, Will. *Multicultural Citizenship*. Oxford University Press, 1995 — the seminal philosophical defense of minority rights.
 - Lijphart, Arend. *Thinking About Democracy: Power Sharing and Majority Rule in Theory and Practice*. Routledge, 2008.
-- Related topics: [Freedom of religion and belief](freedom-of-religion-and-belief), [Human rights law](human-rights-law), [Federalism and unitary states](../institutions/federalism-and-unitary-states).
+- Related topics: [Freedom of religion and belief](freedom-of-religion-and-belief), [Human rights law](human-rights-law), [Federalism and unitary states](../institutions/federalism-and-unitary-states), [Racism and discrimination](racism-and-discrimination).

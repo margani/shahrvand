@@ -57,14 +57,15 @@ Promising lower prices or criticising officials is not enough on either count; o
 
 ## Sources
 
-- Mudde, Cas. "The Populist Zeitgeist." *Government and Opposition* 39, no. 4 (2004): 541–563.
-- Mudde, Cas, and Cristóbal Rovira Kaltwasser. *Populism: A Very Short Introduction*. Oxford: Oxford University Press, 2017.
-- Canovan, Margaret. "Trust the People! Populism and the Two Faces of Democracy." *Political Studies* 47, no. 1 (1999): 2–16.
-- Laclau, Ernesto. *On Populist Reason*. London: Verso, 2005.
-- Müller, Jan-Werner. *What Is Populism?* Philadelphia: University of Pennsylvania Press, 2016.
-- Mouffe, Chantal. *For a Left Populism*. London: Verso, 2018.
-- Levitsky, Steven, and Daniel Ziblatt. *How Democracies Die*. New York: Crown, 2018.
-- Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
+- Mudde, Cas. "The Populist Zeitgeist." *Government and Opposition* 39, no. 4 (2004): 541–563. https://doi.org/10.1111/j.1477-7053.2004.00135.x. Accessed 26 December 2026.
+- Mudde, Cas, and Cristóbal Rovira Kaltwasser. *Populism: A Very Short Introduction*. Oxford: Oxford University Press, 2017. https://doi.org/10.1093/actrade/9780190234874.001.0001. Accessed 26 December 2026.
+- Canovan, Margaret. "Trust the People! Populism and the Two Faces of Democracy." *Political Studies* 47, no. 1 (1999): 2–16. https://doi.org/10.1111/1467-9248.00184. Accessed 26 December 2026.
+- Laclau, Ernesto. *On Populist Reason*. London: Verso, 2005. https://lccn.loc.gov/2005017441. Accessed 26 December 2026.
+- Müller, Jan-Werner. *What Is Populism?* Philadelphia: University of Pennsylvania Press, 2016. https://lccn.loc.gov/2016498872. Accessed 26 December 2026.
+- Mouffe, Chantal. *For a Left Populism*. London: Verso, 2018. https://lccn.loc.gov/2018008657. Accessed 26 December 2026.
+- Levitsky, Steven, and Daniel Ziblatt. *How Democracies Die*. New York: Crown, 2018. https://lccn.loc.gov/2017045872. Accessed 26 December 2026.
+- Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008. https://doi.org/10.1017/CBO9780511984402. Accessed 26 December 2026.
+- People's Party. "Omaha Platform." 1892. Wikisource. https://en.wikisource.org/wiki/Omaha_Platform. Accessed 26 December 2026.
 
 ## Further reading
 

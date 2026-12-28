@@ -57,13 +57,16 @@ The second is how change is being proposed. A conservative in Burke's sense can 
 
 ## Sources
 
-- Burke, Edmund. *Reflections on the Revolution in France*. 1790. Edited by J. C. D. Clark. Stanford: Stanford University Press, 2001.
-- Oakeshott, Michael. *Rationalism in Politics and Other Essays*. London: Methuen, 1962.
-- Huntington, Samuel P. "Conservatism as an Ideology." *American Political Science Review* 51, no. 2 (1957): 454–473.
-- Scruton, Roger. *The Meaning of Conservatism*. 3rd ed. London: Palgrave Macmillan, 2001.
-- Kirk, Russell. *The Conservative Mind: From Burke to Santayana*. Chicago: Henry Regnery, 1953.
-- Ziblatt, Daniel. *Conservative Parties and the Birth of Democracy*. Cambridge: Cambridge University Press, 2017.
-- Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008.
+- Burke, Edmund. *Reflections on the Revolution in France*. 1790. Edited by J. C. D. Clark. Stanford: Stanford University Press, 2001. https://lccn.loc.gov/00063732. Accessed 26 December 2026.
+- Oakeshott, Michael. *Rationalism in Politics and Other Essays*. London: Methuen, 1962. https://openlibrary.org/books/OL14947354M. Accessed 26 December 2026.
+- Huntington, Samuel P. "Conservatism as an Ideology." *American Political Science Review* 51, no. 2 (1957): 454–473. https://doi.org/10.2307/1952202. Accessed 26 December 2026.
+- Scruton, Roger. *The Meaning of Conservatism*. 3rd ed. London: Palgrave Macmillan, 2001. https://doi.org/10.1057/9780230377929. Accessed 26 December 2026.
+- Kirk, Russell. *The Conservative Mind: From Burke to Santayana*. Chicago: Henry Regnery, 1953. https://lccn.loc.gov/53005777. Accessed 26 December 2026.
+- Ziblatt, Daniel. *Conservative Parties and the Birth of Democracy*. Cambridge: Cambridge University Press, 2017. https://doi.org/10.1017/9781139030335. Accessed 26 December 2026.
+- Abrahamian, Ervand. *A History of Modern Iran*. Cambridge: Cambridge University Press, 2008. https://doi.org/10.1017/CBO9780511984402. Accessed 26 December 2026.
+- Hamilton, Andy. "Conservatism." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/conservatism/. Accessed 26 December 2026.
+- Burke, Edmund. *The Works of the Right Honourable Edmund Burke*, vol. 3 (includes *Reflections on the Revolution in France*, full text). Project Gutenberg. https://www.gutenberg.org/cache/epub/15679/pg15679.txt. Accessed 26 December 2026.
+- UK House of Commons. "National Health Service Bill" (second reading debate and division list). *Hansard*, 2 May 1946. https://api.parliament.uk/historic-hansard/commons/1946/may/02/national-health-service-bill. Accessed 26 December 2026.
 
 ## Further reading
 

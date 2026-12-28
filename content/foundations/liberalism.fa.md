@@ -56,16 +56,19 @@ description: لیبرالیسم سنتی سیاسی است که بر آزادی 
 
 ## منابع
 
-- Locke, John. *Two Treatises of Government*. 1689. Edited by Peter Laslett. Cambridge: Cambridge University Press, 1988.
-- Mill, John Stuart. *On Liberty*. 1859. Edited by Stefan Collini. Cambridge: Cambridge University Press, 1989.
-- Berlin, Isaiah. *Two Concepts of Liberty*. Oxford: Clarendon Press, 1958.
-- Rawls, John. *A Theory of Justice*. Cambridge, MA: Harvard University Press, 1971.
-- Nozick, Robert. *Anarchy, State, and Utopia*. New York: Basic Books, 1974.
-- Sandel, Michael J. *Liberalism and the Limits of Justice*. Cambridge: Cambridge University Press, 1982.
-- Abrahamian, Ervand. *Iran Between Two Revolutions*. Princeton: Princeton University Press, 1982.
+- Locke, John. *Two Treatises of Government*. 1689. Edited by Peter Laslett. Cambridge: Cambridge University Press, 1988. https://doi.org/10.1017/CBO9780511810268. Accessed 26 December 2026.
+- Mill, John Stuart. *On Liberty*. 1859. In *On Liberty and Other Writings*, edited by Stefan Collini. Cambridge: Cambridge University Press, 1989. https://lccn.loc.gov/88038426. Accessed 26 December 2026.
+- Berlin, Isaiah. *Two Concepts of Liberty*. Oxford: Clarendon Press, 1958. https://lccn.loc.gov/59002289. Accessed 26 December 2026.
+- Rawls, John. *A Theory of Justice*. Cambridge, MA: Harvard University Press, 1971. https://lccn.loc.gov/73168432. Accessed 26 December 2026.
+- Nozick, Robert. *Anarchy, State, and Utopia*. New York: Basic Books, 1974. https://lccn.loc.gov/73091081. Accessed 26 December 2026.
+- Sandel, Michael J. *Liberalism and the Limits of Justice*. Cambridge: Cambridge University Press, 1982. https://lccn.loc.gov/82004394. Accessed 26 December 2026.
+- Abrahamian, Ervand. *Iran Between Two Revolutions*. Princeton: Princeton University Press, 1982. https://doi.org/10.1515/9781400844098. Accessed 26 December 2026.
+- Courtland, Shane D., Gerald Gaus, and David Schmidtz. "Liberalism." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/liberalism/. Accessed 26 December 2026.
+- Uzgalis, William. "John Locke." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/locke/. Accessed 26 December 2026.
+- *English Bill of Rights*. 1689. Avalon Project, Yale Law School. https://avalon.law.yale.edu/17th_century/england.asp. Accessed 26 December 2026.
 
 ## مطالعه‌ی بیشتر
 
 - Gray, John. *Liberalism*. 2nd ed. University of Minnesota Press, 1995 — مروری فشرده.
 - Rawls, John. *Political Liberalism*. Columbia University Press, 1993.
-- موضوعات مرتبط: [سوسیالیسم و سوسیال‌دموکراسی](socialism-and-social-democracy)، [محافظه‌کاری](conservatism)، [سکولاریسم](secularism)، [آزادی بیان](../rights/freedom-of-expression).
+- موضوعات مرتبط: [سوسیالیسم و سوسیال‌دموکراسی](socialism-and-social-democracy)، [محافظه‌کاری](conservatism)، [سکولاریسم](secularism)، [آزادی بیان](../rights/freedom-of-expression)، [لیبرتاریانیسم](libertarianism).

@@ -76,4 +76,4 @@ description: چگونه یک نظرسنجی یا عدد سیاسی را بخوا
 - Huff, Darrell. *How to Lie with Statistics*. New York: W. W. Norton, 1954.
 - Spiegelhalter, David. *The Art of Statistics: Learning from Data*. London: Pelican, 2019.
 - Zaller, John R. *The Nature and Origins of Mass Opinion*. Cambridge: Cambridge University Press, 1992.
-- موضوعات مرتبط: [ارزیابی منابع](evaluating-sources)، [راستی‌آزمایی ادعاها](verifying-claims)، [انتخابات و نظام‌های رأی‌گیری](../institutions/elections-and-voting-systems).
+- موضوعات مرتبط: [ارزیابی منابع](evaluating-sources)، [راستی‌آزمایی ادعاها](verifying-claims)، [انتخابات و نظام‌های رأی‌گیری](../institutions/elections-and-voting-systems)، [افکار عمومی](public-opinion).
