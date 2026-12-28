@@ -623,13 +623,13 @@
       box.onsubmit = function (e) {
         e.preventDefault(); if (go.disabled) return
         msg(""); go.disabled = true
-        post("/auth/request", { email: inp.value, turnstile: token }).then(function () { stepCode(inp.value.trim().toLowerCase()) })
+        post("/auth/request", { email: inp.value, turnstile: token }).then(function (r) { stepCode(inp.value.trim().toLowerCase(), r.request) })
           // A token works once, so a refused request needs a new one.
           .catch(function (x) { msg(x.message); if (check) check.reset(); ready() })
       }
       inp.focus()
     }
-    function stepCode(email) {
+    function stepCode(email, request) {
       box.textContent = ""; box.appendChild(h)
       var p = el("p"); p.appendChild(document.createTextNode(T("We sent a code to") + " ")); p.appendChild(el("bdi", null, email)); box.appendChild(p)
       var inp = el("input", "ps-input"); inp.inputMode = "numeric"; inp.autocomplete = "one-time-code"; inp.required = true; inp.placeholder = T("Code"); inp.setAttribute("aria-label", T("Code")); inp.dir = "ltr"
@@ -642,7 +642,7 @@
       box.appendChild(inp); box.appendChild(go); box.appendChild(back); box.appendChild(err)
       box.onsubmit = function (e) {
         e.preventDefault(); msg(""); go.disabled = true
-        post("/auth/verify", { email: email, code: digits(inp.value) }).then(function () { location.reload() })
+        post("/auth/verify", { email: email, code: digits(inp.value), request: request }).then(function () { location.reload() })
           .catch(function (x) { msg(x.message); go.disabled = false })
       }
       inp.focus()

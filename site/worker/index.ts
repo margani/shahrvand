@@ -32,10 +32,15 @@ const MAX_QUOTE = 2000,
 const CODE_TTL_MS = 10 * 60 * 1000
 const SESSION_TTL_MS = 60 * 24 * 3600 * 1000
 const MAX_ATTEMPTS = 5
+// Counted per address and sender: counted per address alone, anybody who knew a reader's address
+// could use these up and lock the reader out.
 const PER_EMAIL_PER_HOUR = 5
-// Every code allows MAX_ATTEMPTS guesses, so codes per day is what bounds guessing at one address.
 const PER_EMAIL_PER_DAY = 10
+// Per address across all senders. Every code allows MAX_ATTEMPTS guesses, so this bounds guessing at
+// one address and the mail it can be sent.
+const PER_EMAIL_PER_DAY_ALL = 30
 const PER_IP_PER_HOUR = 20
+const PER_IP_PER_DAY = 40
 // Across everybody. The limits above are per address and per sender, so many of each could send mail
 // without end; this bounds what a bad day can cost and what it does to the sending domain.
 const PER_DAY_TOTAL = 200
@@ -224,7 +229,10 @@ async function passedBotCheck(env: Env, token: unknown, ip: string) {
       body: JSON.stringify({ secret: env.TURNSTILE_SECRET, response: token, remoteip: ip }),
       signal: AbortSignal.timeout(5000),
     })
-    return ((await res.json()) as { success?: unknown }).success === true
+    const out = (await res.json()) as { success?: unknown; "error-codes"?: unknown }
+    // A wrong secret refuses everybody and looks like a bot from outside; the codes tell them apart.
+    if (out.success !== true) console.warn("bot check refused", String(out["error-codes"]))
+    return out.success === true
   } catch (e) {
     // Closed on failure: an unreachable check must not switch the protection off.
     console.error("bot check failed", e instanceof Error ? e.message : e)
@@ -269,9 +277,11 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
     const added = await env.DB.prepare(
       `INSERT INTO login_codes (id, email, code_hash, ip, expires_at, created_at)
        SELECT ?1, ?2, ?3, ?4, ?5, ?6
-       WHERE (SELECT COUNT(*) FROM login_codes WHERE email = ?2 AND created_at > ?7) < ${PER_EMAIL_PER_HOUR}
-         AND (SELECT COUNT(*) FROM login_codes WHERE email = ?2 AND created_at > ?8) < ${PER_EMAIL_PER_DAY}
+       WHERE (SELECT COUNT(*) FROM login_codes WHERE email = ?2 AND ip = ?4 AND created_at > ?7) < ${PER_EMAIL_PER_HOUR}
+         AND (SELECT COUNT(*) FROM login_codes WHERE email = ?2 AND ip = ?4 AND created_at > ?8) < ${PER_EMAIL_PER_DAY}
+         AND (SELECT COUNT(*) FROM login_codes WHERE email = ?2 AND created_at > ?8) < ${PER_EMAIL_PER_DAY_ALL}
          AND (?4 = '' OR (SELECT COUNT(*) FROM login_codes WHERE ip = ?4 AND created_at > ?7) < ${PER_IP_PER_HOUR})
+         AND (?4 = '' OR (SELECT COUNT(*) FROM login_codes WHERE ip = ?4 AND created_at > ?8) < ${PER_IP_PER_DAY})
          AND (SELECT COUNT(*) FROM login_codes WHERE created_at > ?8) < ${PER_DAY_TOTAL}`,
     )
       .bind(
@@ -285,12 +295,18 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
         ago(24 * 3600_000),
       )
       .run()
-    if (!added.meta.changes)
+    if (!added.meta.changes) {
+      const all = await env.DB.prepare("SELECT COUNT(*) AS n FROM login_codes WHERE created_at > ?")
+        .bind(ago(24 * 3600_000))
+        .first<{ n: number }>()
+      // Nobody can sign in while this holds, so it must show in the logs.
+      if ((all?.n ?? 0) >= PER_DAY_TOTAL) console.error("daily sign-in code cap reached")
       return json({ error: "Too many codes requested. Try again later." }, 429)
+    }
     await sweep(env)
     // Local hosts only: deploying wrangler.dev.jsonc by mistake must not hand out anyone's code.
     if (env.DEV_RETURN_CODE === "1" && LOCAL_HOSTS.has(url.hostname))
-      return json({ sent: true, devCode: code })
+      return json({ sent: true, request: id, devCode: code })
     if (!env.EMAIL) return json({ error: "Email sending is not configured on this server." }, 503)
     try {
       await env.EMAIL.send({
@@ -311,7 +327,7 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
       )
     }
     // Same answer whether or not the address already has an account.
-    return json({ sent: true })
+    return json({ sent: true, request: id })
   }
 
   if (url.pathname === "/auth/verify") {
@@ -322,15 +338,17 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
     const code = plainDigits(text(b.code, "code", 64, true))
     if (!EMAIL.test(email)) throw new BadRequest("Bad email")
     if (!/^\d{6}$/.test(code)) throw new BadRequest("Bad code")
+    // Names the code being tried, and only whoever asked for it knows the name. Trying "the newest
+    // code of this address" let a stranger burn a reader's code with five wrong guesses.
+    const asked = text(b.request, "request", 64)
     // The attempt is taken before the code is compared, in one statement: reading the count first let
-    // parallel guesses all see 0. Only the newest code counts, so a used one never revives an older.
+    // parallel guesses all see 0.
     const row = await env.DB.prepare(
       `UPDATE login_codes SET attempts = attempts + 1
-       WHERE id = (SELECT id FROM login_codes WHERE email = ?1 ORDER BY created_at DESC, rowid DESC LIMIT 1)
-         AND expires_at > ?2 AND attempts < ${MAX_ATTEMPTS}
+       WHERE id = ?3 AND email = ?1 AND expires_at > ?2 AND attempts < ${MAX_ATTEMPTS}
        RETURNING id, code_hash`,
     )
-      .bind(email, iso)
+      .bind(email, iso, asked)
       .first<{ id: string; code_hash: string }>()
     const bad = () => json({ error: "That code is wrong or expired." }, 400)
     if (!row || !equal(row.code_hash, await hmac(env.CODE_KEY, `${email}:${code}`))) return bad()
@@ -342,6 +360,8 @@ async function authRoute(request: Request, env: Env, url: URL): Promise<Response
       .bind(row.id)
       .run()
     if (!used.meta.changes) return bad()
+    // Signing in ends the address's other codes too.
+    await env.DB.prepare("UPDATE login_codes SET expires_at = '' WHERE email = ?").bind(email).run()
     await env.DB.prepare("INSERT OR IGNORE INTO users (id, email, created_at) VALUES (?, ?, ?)")
       .bind(crypto.randomUUID(), email, iso)
       .run()
