@@ -72,7 +72,7 @@ const A = client("a"),
   anon = client("anon")
 const login = async (c, email) => {
   const r = await c("POST", "/auth/request", { email })
-  const v = await c("POST", "/auth/verify", { email, code: r.data.devCode })
+  const v = await c("POST", "/auth/verify", { email, code: r.data.devCode, request: r.data.request })
   return { r, v }
 }
 
@@ -116,14 +116,18 @@ check(
   ck,
 )
 const req2 = await anon("POST", "/auth/request", { email: "carol@example.com" })
-await anon("POST", "/auth/verify", { email: "carol@example.com", code: req2.data.devCode })
-r = await anon("POST", "/auth/verify", { email: "carol@example.com", code: req2.data.devCode })
+await anon("POST", "/auth/verify", { email: "carol@example.com", code: req2.data.devCode, request: req2.data.request })
+r = await anon("POST", "/auth/verify", { email: "carol@example.com", code: req2.data.devCode, request: req2.data.request })
 check("a code works once", r.status === 400)
 const bad = await anon("POST", "/auth/request", { email: "dave@example.com" })
 const wrong = bad.data.devCode === "000000" ? "111111" : "000000"
 for (let i = 0; i < 5; i++)
-  await anon("POST", "/auth/verify", { email: "dave@example.com", code: wrong })
-r = await anon("POST", "/auth/verify", { email: "dave@example.com", code: bad.data.devCode })
+  await anon("POST", "/auth/verify", { email: "dave@example.com", code: wrong, request: bad.data.request })
+r = await anon("POST", "/auth/verify", {
+  email: "dave@example.com",
+  code: bad.data.devCode,
+  request: bad.data.request,
+})
 check("5 wrong tries lock the code", r.status === 400)
 
 r = await A("PUT", "/api/read", { slug: "foundations/the-state", value: true })
@@ -227,10 +231,14 @@ check(
 
 // Four rounds of 100: with 20 guesses the unfixed race did not always show on a local server.
 for (let k = 0; k < 4; k++) {
-  await ask(`guess${k}@example.com`, "198.51.100.2")
+  const { request } = await (await ask(`guess${k}@example.com`, "198.51.100.2")).json()
   await Promise.all(
     Array.from({ length: 100 }, (_, i) =>
-      post("/auth/verify", { email: `guess${k}@example.com`, code: String(i).padStart(6, "0") }),
+      post("/auth/verify", {
+        email: `guess${k}@example.com`,
+        code: String(i).padStart(6, "0"),
+        request,
+      }),
     ),
   )
 }
@@ -244,8 +252,16 @@ check(
 const older = await (await ask("older@example.com", "198.51.100.3")).json()
 await new Promise((done) => setTimeout(done, 5))
 const newer = await (await ask("older@example.com", "198.51.100.3")).json()
-r = await post("/auth/verify", { email: "older@example.com", code: newer.devCode })
-const revived = await post("/auth/verify", { email: "older@example.com", code: older.devCode })
+r = await post("/auth/verify", {
+  email: "older@example.com",
+  code: newer.devCode,
+  request: newer.request,
+})
+const revived = await post("/auth/verify", {
+  email: "older@example.com",
+  code: older.devCode,
+  request: older.request,
+})
 check(
   "using a code does not revive an older one",
   r.status === 200 && (revived.status === 400 || older.devCode === newer.devCode),
@@ -259,10 +275,14 @@ for (const [name, zero] of [
   ["Latin", 0x30],
 ]) {
   const email = `digits-${name.toLowerCase()}@example.com`
-  const { devCode } = await (await ask(email, "198.51.100.8")).json()
+  const { devCode, request } = await (await ask(email, "198.51.100.8")).json()
   const own = [...devCode].map((d) => String.fromCharCode(zero + Number(d))).join("")
   typed[name] = (
-    await post("/auth/verify", { email, code: ` \u200f${own.slice(0, 3)} ${own.slice(3)} ` })
+    await post("/auth/verify", {
+      email,
+      code: ` \u200f${own.slice(0, 3)} ${own.slice(3)} `,
+      request,
+    })
   ).status
 }
 check(
@@ -273,11 +293,41 @@ check(
 r = await post("/auth/verify", { email: "digits-latin@example.com", code: "12a456" })
 check("a code with a letter is still refused", r.status === 400, String(r.status))
 
-sql(
-  "INSERT INTO login_codes (id, email, code_hash, ip, expires_at, created_at) WITH RECURSIVE n(i) AS (SELECT 1 UNION ALL SELECT i + 1 FROM n WHERE i < 10) SELECT 'day-' || i, 'daily@example.com', 'x', '', '', strftime('%Y-%m-%dT%H:%M:%fZ', 'now', '-3 hours') FROM n",
-)
+// What a stranger who knows a reader's address must not be able to do.
+const mine = await (await ask("victim@example.com", "198.51.100.20")).json()
+await new Promise((done) => setTimeout(done, 5))
+for (let i = 0; i < 4; i++) await ask("victim@example.com", "198.51.100.21")
+const miss = mine.devCode === "000000" ? "111111" : "000000"
+for (let i = 0; i < 6; i++) {
+  await post("/auth/verify", { email: "victim@example.com", code: miss })
+  await post("/auth/verify", { email: "victim@example.com", code: miss, request: "guess" })
+}
+r = await post("/auth/verify", {
+  email: "victim@example.com",
+  code: mine.devCode,
+  request: mine.request,
+})
+check("a stranger cannot spoil a reader's code", r.status === 200, String(r.status))
+for (let i = 0; i < 6; i++) await ask("target@example.com", "198.51.100.22")
+r = await ask("target@example.com", "198.51.100.23")
+check("one sender cannot use up a reader's codes", r.status === 200, String(r.status))
+
+// Rows as old as the daily limits count, carrying the sender hash of a real request.
+const past = (email, ipFrom, tag, n) =>
+  sql(
+    `WITH RECURSIVE n(i) AS (SELECT 1 UNION ALL SELECT i + 1 FROM n WHERE i < ${n}) INSERT INTO login_codes (id, email, code_hash, ip, expires_at, created_at) SELECT '${tag}-' || i, '${email}', 'x', (SELECT ip FROM login_codes WHERE email = '${ipFrom}' LIMIT 1), '', strftime('%Y-%m-%dT%H:%M:%fZ', 'now', '-3 hours') FROM n`,
+  )
+await ask("daily@example.com", "198.51.100.4")
+past("daily@example.com", "daily@example.com", "day", 9)
 r = await ask("daily@example.com", "198.51.100.4")
-check("daily limit per address", r.status === 429, String(r.status))
+check("daily limit per address from one sender", r.status === 429, String(r.status))
+past("daily@example.com", "daily@example.com", "more", 20)
+r = await ask("daily@example.com", "198.51.100.24")
+check("daily limit per address from all senders", r.status === 429, String(r.status))
+await ask("sender@example.com", "198.51.100.25")
+past("sender-old@example.com", "sender@example.com", "ip", 39)
+r = await ask("sender-new@example.com", "198.51.100.25")
+check("daily limit per sender", r.status === 429, String(r.status))
 
 many = []
 for (let i = 0; i < 21; i++)
@@ -300,7 +350,11 @@ check(
 
 for (let i = 0; i < 21; i++) {
   const c = await (await ask(`used${i}@example.com`, "198.51.100.5")).json()
-  if (c.devCode) await post("/auth/verify", { email: `used${i}@example.com`, code: c.devCode })
+  if (c.devCode) await post("/auth/verify", {
+      email: `used${i}@example.com`,
+      code: c.devCode,
+      request: c.request,
+    })
   else r = c
 }
 rows = sql("SELECT COUNT(*) AS n FROM users WHERE email LIKE 'used%'")
