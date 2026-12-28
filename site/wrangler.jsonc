@@ -27,7 +27,8 @@
   // Sign-in codes are emailed through Cloudflare Email Sending; mail.shahrvand.app is onboarded.
   // Secret (never in this file): CODE_KEY, the key for the code hash (wrangler secret put CODE_KEY).
   "send_email": [{ "name": "EMAIL" }],
-  "vars": { "MAIL_FROM": "shahrvand@mail.shahrvand.app" },
+  // The Turnstile site key is public. Its secret is TURNSTILE_SECRET (wrangler secret put).
+  "vars": { "MAIL_FROM": "shahrvand@mail.shahrvand.app", "TURNSTILE_SITEKEY": "0x4AAAAAAHF81sE4VUPlTb8-" },
   "assets": {
     "binding": "ASSETS",
     // Everything, so the old address can redirect. Static files skip the Worker.

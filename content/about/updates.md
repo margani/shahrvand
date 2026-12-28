@@ -5,8 +5,9 @@ description: The version of the documents you are reading and what changed in ea
 
 The box above shows which version of the documents this page was built from. Below, each change links to the pull request that made it.
 
-## 26 December 2026
+## 28 December 2026
 
+- The sign-in form now runs a Cloudflare Turnstile check that you are not a bot, which makes it much harder to send code emails in bulk. ([#54](https://github.com/margani/shahrvand/pull/54))
 - Four new topics with Persian twins: social movements, racism and discrimination, public opinion, and libertarianism, each a station on a learning path. ([#53](https://github.com/margani/shahrvand/pull/53))
 - A new [glossary of political words](glossary) in both languages, each word linked to the page that explains it. ([#53](https://github.com/margani/shahrvand/pull/53))
 - Six earlier topics whose sources could not be clicked now link to them, and a few citations and one claim were corrected. ([#53](https://github.com/margani/shahrvand/pull/53))
