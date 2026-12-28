@@ -5,6 +5,10 @@ description: The version of the documents you are reading and what changed in ea
 
 The box above shows which version of the documents this page was built from. Below, each change links to the pull request that made it.
 
+## 28 December 2026
+
+- The sign-in form now runs a Cloudflare Turnstile check that you are not a bot, so nobody can send code emails in bulk. ([#54](https://github.com/margani/shahrvand/pull/54))
+
 ## 25 December 2026
 
 - Five new topics with Persian twins: emergency powers, money in politics, public debt, communism, and political Islam. ([#48](https://github.com/margani/shahrvand/pull/48))
